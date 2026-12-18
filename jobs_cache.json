@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:09:57.549995+00:00",
+  "updated_at": "2026-12-18T13:46:48.128920+00:00",
   "jobs": {
     "7175503": {
       "id": "7175503",
@@ -11,7 +11,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "7942731": {
@@ -24,33 +24,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
-      "analysis": {}
-    },
-    "8704938002": {
-      "id": "8704938002",
-      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-      "company": "Databricks",
-      "location": "London, United Kingdom",
-      "description": "<p>At Databricks, we are passionate about enabling data teams to solve the world's toughest problems. Our customers leverage the Databricks Data Intelligence Platform to power their mission critical Data and AI applications to improve how their organisations leverage data and insights to make better decisions, faster. Customers rely on Databricks for the full range of data workloads, including data engineering, ETL, near real-time streaming, machine learning, SQL analytics, and advanced analytics.</p>\n<p>The Solutions Architect (EDW Migrations) executes on Databricks’ strategic product lines to develop, establish and drive product adoption and product market fit to grow customer adoption across EMEA. By working with leadership, product and direct account teams, you will jointly engage customers, foster the necessary relationships and position <em>in-depth</em> approaches to migrating their EDW to the Databricks Intelligence Platform. You will develop the appropriate approach, the guardrails, and the steps needed for customers to successfully deliver on their business objectives.</p>\n<p>The Solutions Architect (EDW Migrations) is paired with Product Specialists for Data and Governance. Together, you will devise and implement a strategy across key accounts, develop presentations, demos and other assets, and with account teams deliver them such that the field and customers make informed decisions on adoption strategy and its implementation.</p>\n<p>&nbsp;</p>\n<p><strong>The impact you will have</strong></p>\n<ul>\n<li><strong>Lead Regional Migration Strategy: </strong>Collaborate with EMEA GTM leadership and account teams to design and drive the technical GTM and adoption strategy for large-scale EDW migrations to the Databricks Intelligence Platform</li>\n<li><strong>Develop Programmatic and Scalable Migration Processes: </strong>Architect and continuously refine programmatic assets and detailed technical guides that enable field teams and partners to execute migrations.</li>\n<li><strong>Build and Integrate Assessment Tooling: </strong>Help<strong> </strong>maintain, enhance, and direct the development of automated assessment tools from customer engagements.</li>\n<li><strong>Drive Tier-3 Technical Championship: </strong>Act as the ultimate technical escalation point for highly complex, strategic, or stalled migrations in must-win accounts across EMEA.</li>\n<li><strong>Enable and Scale the Regional teams: </strong>Scale the presales migration practice by mentoring and coaching the EMEA community of Solutions Architects (SAs) and Specialist SAs (SSAs) to ensure scale.</li>\n<li><strong>Bridge Field Insights and Product R&amp;D: </strong>Serve as a primary technical feedback loop to Product Management and Engineering.</li>\n<li><strong>Establish Industry Thought Leadership: </strong>Author whitepapers, publish technical blogs, and deliver high-impact presentations at public forums (such as the Data + AI Summit) to position the Databricks Intelligence Platform as the premier platform for enterprise database modernization.</li>\n<li><strong>Handle the most complex technical challenges</strong> in this product line by acting as the tier-3 escalation point for the field, ensuring customer success in mission-critical environments.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>Competencies &amp; Responsibilities</strong></p>\n<ul>\n<li>8+ Years of Customer-Facing Experience in a customer-facing pre-sales, architect, or consulting role influencing technical executives (CIOs, CISOs, DBAs, and Platform Leads) and driving high-level database modernization strategy.</li>\n<li>Legacy Data Warehouse &amp; Modernization Architecture understanding of legacy EDW systems (any of Teradata, Netezza, Snowflake, Synapse, Redshift, and Exadata) and architectures required to successfully transition workloads to the Databricks Data Intelligence Platform.</li>\n<li>Mastery of migration migrations scope &amp; progression taking customers from EDW to the full capabilities of the Data Intelligence Platform.</li>\n<li>Demonstrated competence in the Lakehouse architecture including hands-on experience with Apache Spark, Python and SQL</li>\n<li>Excellent communication skills; both written and verbal</li>\n<li>Public Cloud Architecting: Hands-on experience designing and implementing big data architectures within major public cloud environments (AWS, Azure, or GCP)</li>\n<li>Strategic Enablement &amp; Community Mentorship</li>\n<li>Experience collaborating with Professional Services and Global Systems Integrators to standardize migration delivery methodologies and ensure smooth handoffs.</li>\n</ul><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p>\n<p><span style=\"font-family: arial, sans-serif;\">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p>\n<p><strong>Our Commitment to Diversity and Inclusion</strong></p>\n<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>\n<p><strong>Compliance</strong></p>\n<p><strong><span style=\"font-weight: 400;\">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-15T19:28:48-05:00",
-      "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
-      "analysis": {}
-    },
-    "8720252002": {
-      "id": "8720252002",
-      "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-      "company": "Databricks",
-      "location": "Amsterdam, Netherlands",
-      "description": "<p>At Databricks, we are passionate about enabling data teams to solve the world's toughest problems. Our customers leverage the Databricks Data Intelligence Platform to power their mission critical Data and AI applications to improve how their organisations leverage data and insights to make better decisions, faster. Customers rely on Databricks for the full range of data workloads, including data engineering, ETL, near real-time streaming, machine learning, SQL analytics, and advanced analytics.</p>\n<p>The Solutions Architect (EDW Migrations) executes on Databricks’ strategic product lines to develop, establish and drive product adoption and product market fit to grow customer adoption across EMEA. By working with leadership, product and direct account teams, you will jointly engage customers, foster the necessary relationships and position <em>in-depth</em> approaches to migrating their EDW to the Databricks Intelligence Platform. You will develop the appropriate approach, the guardrails, and the steps needed for customers to successfully deliver on their business objectives.</p>\n<p>The Solutions Architect (EDW Migrations) is paired with Product Specialists for Data and Governance. Together, you will devise and implement a strategy across key accounts, develop presentations, demos and other assets, and with account teams deliver them such that the field and customers make informed decisions on adoption strategy and its implementation.</p>\n<p>&nbsp;</p>\n<p><strong>The impact you will have</strong></p>\n<ul>\n<li><strong>Lead Regional Migration Strategy: </strong>Collaborate with EMEA GTM leadership and account teams to design and drive the technical GTM and adoption strategy for large-scale EDW migrations to the Databricks Intelligence Platform</li>\n<li><strong>Develop Programmatic and Scalable Migration Processes: </strong>Architect and continuously refine programmatic assets and detailed technical guides that enable field teams and partners to execute migrations.</li>\n<li><strong>Build and Integrate Assessment Tooling: </strong>Help<strong> </strong>maintain, enhance, and direct the development of automated assessment tools from customer engagements.</li>\n<li><strong>Drive Tier-3 Technical Championship: </strong>Act as the ultimate technical escalation point for highly complex, strategic, or stalled migrations in must-win accounts across EMEA.</li>\n<li><strong>Enable and Scale the Regional teams: </strong>Scale the presales migration practice by mentoring and coaching the EMEA community of Solutions Architects (SAs) and Specialist SAs (SSAs) to ensure scale.</li>\n<li><strong>Bridge Field Insights and Product R&amp;D: </strong>Serve as a primary technical feedback loop to Product Management and Engineering.</li>\n<li><strong>Establish Industry Thought Leadership: </strong>Author whitepapers, publish technical blogs, and deliver high-impact presentations at public forums (such as the Data + AI Summit) to position the Databricks Intelligence Platform as the premier platform for enterprise database modernization.</li>\n<li><strong>Handle the most complex technical challenges</strong> in this product line by acting as the tier-3 escalation point for the field, ensuring customer success in mission-critical environments.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>Competencies &amp; Responsibilities</strong></p>\n<ul>\n<li>8+ Years of Customer-Facing Experience in a customer-facing pre-sales, architect, or consulting role influencing technical executives (CIOs, CISOs, DBAs, and Platform Leads) and driving high-level database modernization strategy.</li>\n<li>Legacy Data Warehouse &amp; Modernization Architecture understanding of legacy EDW systems (any of Teradata, Netezza, Snowflake, Synapse, Redshift, and Exadata) and architectures required to successfully transition workloads to the Databricks Data Intelligence Platform.</li>\n<li>Mastery of migration migrations scope &amp; progression taking customers from EDW to the full capabilities of the Data Intelligence Platform.</li>\n<li>Demonstrated competence in the Lakehouse architecture including hands-on experience with Apache Spark, Python and SQL</li>\n<li>Excellent communication skills; both written and verbal</li>\n<li>Public Cloud Architecting: Hands-on experience designing and implementing big data architectures within major public cloud environments (AWS, Azure, or GCP)</li>\n<li>Strategic Enablement &amp; Community Mentorship</li>\n<li>Experience collaborating with Professional Services and Global Systems Integrators to standardize migration delivery methodologies and ensure smooth handoffs.</li>\n</ul><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p>\n<p><span style=\"font-family: arial, sans-serif;\">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p>\n<p><strong>Our Commitment to Diversity and Inclusion</strong></p>\n<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>\n<p><strong>Compliance</strong></p>\n<p><strong><span style=\"font-weight: 400;\">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720252002",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-15T19:28:48-05:00",
-      "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8656202002": {
@@ -63,7 +37,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T19:24:10-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "7996955": {
@@ -76,7 +50,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "7788552003": {
@@ -89,7 +63,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "7548628003": {
@@ -102,7 +76,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:31:08-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "7539051003": {
@@ -115,7 +89,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:30:38-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "7784638003": {
@@ -128,7 +102,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8704662002": {
@@ -141,7 +115,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T08:51:48-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8755487002": {
@@ -154,7 +128,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8245625": {
@@ -167,7 +141,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-10-19T03:20:26-04:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8836789002": {
@@ -178,9 +152,9 @@
       "description": "<p>Senior Data Engineer, Proprietary Research</p>\n<p>London</p>\n<p><strong>A Career with Point72's Market Intelligence team</strong></p>\n<p>On our proprietary research team—Market Intelligence— you will uncover insights about markets and the broader economy through deep compliant fundamental research and applying data science and engineering techniques to alternative data sets. In partnership with our investment professionals and Compliance team, our team of analysts, data scientists and engineers work together to produce compliant research and build tools that inform our firm’s investments. We look for other bright, motivated, and collaborative people to join our team and grow with us—a majority of the leaders in our group were promoted from within.</p>\n<p><strong>WHAT YOU'LL DO</strong></p>\n<ul>\n<li>Work closely with investment professionals, researchers, and data scientists to design, build, and launch robust end-to-end business solutions including data pipelines, products and tools.</li>\n</ul>\n<ul>\n<li>Design and develop big data processing pipelines including but not limited to ingestion, transformation, trends creation to deliver AI-ready data assets &amp; products.</li>\n<li>Develop reusable software components, libraries, and APIs that enable rapid experimentation and production deployment</li>\n<li>Implement data quality, lineage, and governance controls to ensure datasets are reliable, auditable, and compliant with compliance policies</li>\n<li>Build scalable AI-native cloud-based infrastructure using distributed systems techniques, to deliver efficient data-driven business solutions</li>\n<li>Optimize performance, cost, and reliability of software systems through benchmarking and iterative improvements</li>\n</ul>\n<p><strong>WHAT’S REQUIRED&nbsp;</strong>&nbsp;</p>\n<ul>\n<li>5+ years of experience in Data Engineering, Software Engineering or related field</li>\n<li>2+ years of strong experience in Python development</li>\n<li>Experience with system design and leading multi-person development efforts</li>\n<li>Experience with distributed data processing frameworks like Spark</li>\n<li>Experience with building scalable APIs, and software applications w/ focus on backend infrastructure</li>\n<li>Experience with cloud platforms and services for data storage and compute (for example AWS, Google Cloud Platform, or Azure)</li>\n<li>Experience with orchestration technologies like Airflow</li>\n<li>Knowledge of/experience with langraph/langchain or similar frameworks, embedding models, vector, graph databases is a plus</li>\n<li>A strong drive to staying current with AI advancements and translating emerging techniques into practical, real-world applications.</li>\n<li>Commitment to the highest ethical standards.</li>\n</ul>\n<p><strong>&nbsp;</strong><strong>We take care of our people</strong></p>\n<p>We invest in our people, their careers, their health, and their well-being. When you work here, we provide:</p>\n<ul>\n<li>Private Medical and Dental Insurances</li>\n<li>Generous parental and family leave policies</li>\n<li>Volunteer opportunities</li>\n<li>Support for employee-led affinity groups representing women, people of colour and the LGBQT+ community</li>\n<li>Mental and physical wellness programmes</li>\n<li>Tuition assistance</li>\n<li>Non-contributory pension and more</li>\n</ul>\n<p><strong>About Point72</strong></p>\n<p>Point72 is a leading global alternative investment firm led by Steven A. Cohen. Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and systematic investing strategies across asset classes and geographies. We aim to attract and retain the industry's brightest talent by cultivating an investor-led culture and committing to our people's long-term growth. For more information, visit https://point72.com/</p>",
       "url": "https://boards.greenhouse.io/point72/jobs/8836789002?gh_jid=8836789002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-15T03:17:28-05:00",
+      "posted_at": "2026-12-17T11:07:11-05:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8881592002": {
@@ -193,7 +167,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-10T13:33:35.104582+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8870159002": {
@@ -206,7 +180,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T19:57:36-05:00",
       "first_seen": "2026-10-15T12:38:08.369853+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8288674": {
@@ -219,7 +193,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:42:41-05:00",
       "first_seen": "2026-10-16T12:17:17.571407+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8895472002": {
@@ -232,7 +206,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:02:47-05:00",
       "first_seen": "2026-10-19T14:35:07.152630+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8885043002": {
@@ -245,7 +219,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:01:05-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8902111002": {
@@ -258,7 +232,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8324146": {
@@ -271,7 +245,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-30T04:04:08-05:00",
       "first_seen": "2026-10-26T14:08:33.492248+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8916552002": {
@@ -284,7 +258,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:10:06-05:00",
       "first_seen": "2026-10-27T13:09:29.677923+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8327098": {
@@ -297,7 +271,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-04T06:56:40-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8023162": {
@@ -310,7 +284,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8324610": {
@@ -321,9 +295,9 @@
       "description": "<p><strong>The Role</strong></p>\n<p>We are seeking a hands-on Senior Data Platform Engineer to build and scale enterprise data services centered on SingleStore Helios and PostgreSQL. You will combine database architecture and production engineering with data pipeline development, data curation, platform migrations, self-service enablement and cost optimization. You will work with teams across regions to deliver reliable, well-governed data services.</p>\n<h4>What you'll do</h4>\n<ul>\n<li>Design, develop and optimize SingleStore and PostgreSQL schemas, SQL queries, physical data models, indexing and workload performance.</li>\n<li>Build and maintain reliable batch, streaming and CDC ingestion pipelines from relational databases, object storage and other enterprise sources into SingleStore; implement validation, transformation, enrichment and data curation.</li>\n<li>Lead technical assessments and migrations of existing applications and data workloads to SingleStore, while onboarding new teams, applications and services.</li>\n<li>Build reusable self-service onboarding capabilities, including APIs, configuration templates, automated provisioning, access requests, pipeline deployment and operational guardrails.</li>\n<li>Optimize cloud database spend through workload right-sizing, consolidation, scheduling and performance tuning; develop transparent SingleStore cluster, application and team-level cost allocation and showback.</li>\n<li>Own production readiness and database reliability: monitoring, incident triage, root-cause analysis, recoverability, deployment controls and collaboration with SingleStore Helios support.</li>\n<li>Integrate data quality, lineage, ownership and access controls into delivery workflows; work with the enterprise data catalog and governance teams.</li>\n<li>Create engineering standards, CI/CD pipelines, automated tests, documentation and cross-region handoffs that reduce manual operational work.</li>\n</ul>\n<h4>What you'll bring</h4>\n<p><strong>What you need</strong></p>\n<ul>\n<li>7+ years of hands-on experience in data platform engineering, database engineering or closely related production data roles.</li>\n<li>Advanced SQL and PostgreSQL expertise, including query plans, schema design, performance tuning and operational troubleshooting.</li>\n<li>Strong Python and practical experience developing production-grade ingestion and transformation pipelines, with testing and observability.</li>\n<li>Experience with distributed or cloud-managed databases and modern data integration patterns, including batch and CDC; familiarity with cloud object storage as an ingestion and staging layer.</li>\n<li>Ability to own end-to-end technical delivery, collaborate with application teams and solve complex production issues independently.</li>\n</ul>\n<p><strong>We'd love if you had</strong></p>\n<ul>\n<li>Hands-on SingleStore (MemSQL) or SingleStore Helios experience, including pipelines, performance tuning and workload design.</li>\n<li>Kafka or similar streaming platforms, infrastructure as code, CI/CD and API-driven platform automation.</li>\n<li>Experience building self-service data platforms, data quality frameworks, metadata/catalog integrations and chargeback/showback reporting.</li>\n<li>Experience with cloud FinOps, database migrations or financial-services enterprise data.</li>\n</ul>\n<p><strong>Who We Are<br><br></strong>Schonfeld is a global multi-manager hedge fund that strives to deliver industry-leading risk-adjusted returns for our investors. We leverage both internal and external portfolio manager teams around the world, seeking to capitalize on inefficiencies and opportunities within the markets. We draw from decades of experience and a significant investment in proprietary technology, infrastructure and risk analytics to invest across four main strategies: Quant, Tactical, Fundamental Equity and Discretionary Macro &amp; Fixed Income.<br><br><strong>Our Culture <br><br></strong>At Schonfeld, we’ll invest in you. Attracting and retaining top talent is at the heart of what we do, because we believe that exceptional outcomes begin with exceptional people. We foster a culture where talent is empowered to continually learn, innovate and pursue ambitious goals. We are teamwork-oriented, collaborative and encourage ideas—at all levels—to be shared. As an organization committed to investing in our people, we provide learning and educational offerings and opportunities to make an impact. We encourage community through internal networks, external partnerships and service initiatives that promote inclusion and purpose beyond the firm’s walls.</p>\n<p>&nbsp;</p>\n<p>#LI-TJ1</p>",
       "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8324610",
       "source": "Greenhouse",
-      "posted_at": "2026-12-07T08:56:39-05:00",
+      "posted_at": "2026-12-17T14:47:25-05:00",
       "first_seen": "2026-10-30T13:59:58.209562+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8237635": {
@@ -336,7 +310,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8345848": {
@@ -349,7 +323,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T14:28:38-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8237633": {
@@ -362,7 +336,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8927390002": {
@@ -375,7 +349,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:14:19-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8156100": {
@@ -388,7 +362,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-04T15:21:08.367223+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8018513": {
@@ -401,7 +375,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T17:13:46-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8018517": {
@@ -414,7 +388,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T17:14:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8173376003": {
@@ -427,7 +401,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-09T16:58:15-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "7996584": {
@@ -440,7 +414,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T06:25:32-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8937275002": {
@@ -453,7 +427,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-03T04:21:16-05:00",
       "first_seen": "2026-11-24T18:50:30.068222+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8419310": {
@@ -466,7 +440,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T14:28:38-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8963908002": {
@@ -479,7 +453,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T06:34:04-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8963925002": {
@@ -492,7 +466,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T06:37:27-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8965091002": {
@@ -505,7 +479,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T04:48:56-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8965086002": {
@@ -518,7 +492,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8965088002": {
@@ -531,7 +505,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8288690": {
@@ -544,7 +518,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-04T03:55:33-05:00",
       "first_seen": "2026-12-04T15:49:57.839351+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8958318002": {
@@ -557,7 +531,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:22:22-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8229886003": {
@@ -570,7 +544,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T02:17:44-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8229893003": {
@@ -583,7 +557,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T02:17:46-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8960960002": {
@@ -596,7 +570,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:22:48-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8331328": {
@@ -609,7 +583,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8988323002": {
@@ -622,7 +596,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T09:13:04-05:00",
       "first_seen": "2026-12-16T17:55:35.670421+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8988324002": {
@@ -635,7 +609,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T09:13:42-05:00",
       "first_seen": "2026-12-16T17:55:35.670421+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
     "8990212002": {
@@ -648,33 +622,33 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T04:18:53-05:00",
       "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.nl/jobs/companies/priva/senior-backend-engineer-energy-optimization-platform-de-lier-404791": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/priva/senior-backend-engineer-energy-optimization-platform-de-lier-404791",
-      "title": "Senior Backend Engineer – Energy Optimization & Platform",
-      "company": "Priva",
-      "location": "De Lier, Zuid-Holland, Netherlands",
-      "description": "At Priva Energy, we build software systems that help customers manage and optimize energy in real-world environments, from greenhouses to buildings. You'll join one of our Energy Solutions teams (spanning Building Automation, Horticulture, and Energy Flexibility Trading), landing wherever the need is greatest at the time, and you'll also carry some responsibility for the cloud infrastructure and scalability that benefits teams beyond your own. You'll work at the intersection of three things: shipping features end-to-end in Priva Digital Services (touching both backend and, where needed, the front end), integrating optimization and forecasting logic into production services , and strengthening the cloud/DevOps foundation the whole department builds on. You don't need to be equally deep in all three, but you do need to be comfortable moving between them, and you should genuinely enjoy the connective, systems-level work of making things run reliably in production. Come Shape the Future of Sustainable Energy with Priva Priva Energy is working to become the leading global lifecycle partner for high-performing, sustainable buildings, horticultural operations, and energy distribution and management companies. Energy systems are transforming fast: grid congestion, dynamic pricing, decentralized production, and tightening sustainability regulation are reshaping what our customers need from us. Our Digital Twin and optimization technologies exist to meet that shift at scale, delivering measurable results such as lower energy intensity, greater flexibility and reliability, reduced operating costs, and structurally lower emissions. As a Senior Backend Engineer, you'll help turn that ambition into production reality: building the services, integrations, and cloud foundation that put our optimization and forecasting capabilities to work for customers every day. Your work will directly contribute to: Reducing and optimizing energy costs and emissions across Europe Enabling customers to participate in future energy flexibility and trading markets Optimizing multi-energy systems (heat, cold, electricity, storage, HVAC) Driving the transition toward autonomous, intelligent buildings and greenhouses Helping customers stay compliant with increasing regulatory pressure (e.g., CSRD) What You’ll Do Priva Digital Services & product engineering Design and build backend services that process data and execute optimization logic for products across Neo Heat, Neo Light, Neo Building, and Neo Smart Contribute to user-facing Priva Digital Services features end-to-end, including front-end work where it's the fastest path to shipping value Build and maintain APIs for internal and external integration Optimization & forecasting integration Implement and integrate optimization and forecasting logic into scalable, production-ready systems. You bring these models into production; you don't develop new optimization theory Work on data processing pipelines, scheduling logic, and system orchestration Cloud infrastructure & DevOps Own and improve cloud infrastructure (Azure) that supports scalability across Energy Solutions teams Strengthen CI/CD, monitoring, and deployment practices so systems are reliable, performant, and maintainable in real-world operation Collaborate with product, domain experts, and other engineers across teams to deliver end-to-end solutions Contribute to technical design decisions within your domain, and participate in the full software lifecycle: ideation → design → development → testing → deployment → monitoring What you will NOT do This is not a research or modelling role. You implement and integrate optimization and forecasting models rather than developing new theory You are not expected to be a dedicated front-end specialist or a dedicated DevOps specialist. The role spans these areas by design, so depth in every direction isn't the bar A bachelor's degree in an IT-related field Around 5 years of experience in a software engineering role, with demonstrated range across at least two of the following: backend/production systems, cloud infrastructure, front-end, or optimization integration. Versatility across these areas matters more here than deep tenure in a single one You've taken systems into production and kept them running, and can show or talk us through examples (work projects, open source, side projects) Experience with one or more of the following is a significant advantage: Python, Azure, Docker, Kubernetes/CI-CD tooling, SQL, KQL, Linux, and front-end frameworks (e.g., React/TypeScript) You are based in the Netherlands and are available to be in the office two to three days per week Strong problem-solving skills and a willingness to work with complex, unfamiliar systems A passion for creating customer value through high-quality engineering Curiosity, ownership, craftsmanship, and the drive to keep learning Good communication skills, able to explain trade-offs clearly to both engineers and non-technical stakeholders A good vibe: you bring energy to the team and make collaboration genuinely enjoyable, not just effective What We Offer You 💶 Excellent remuneration, competitive and aligned with experience 🌴 30 days holiday per year, with the option to buy 5 extra at half price 🏦 Excellent pension contribution 🎓 €1,000 education budget per year ⏰ Flexible working hours, and location. 🍱 On-site canteen (e.g., poke bowl for €2) 🏋️ Free onsite gym- with personal trainer. 🎉 A vibrant, open culture where you can be yourself 🌿 Human- and values-driven work, not corporate bureaucracy 🍻 Twice-weekly drinks on Thursdays and Fridays Find more English Speaking Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/priva/senior-backend-engineer-energy-optimization-platform-de-lier-404791",
+    "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609": {
+      "id": "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609",
+      "title": "Senior/Staff Backend Engineer (London, Hybrid)",
+      "company": "Dualentry",
+      "location": "London, UK (Hybrid)",
+      "description": "About DualEntry DualEntry is building the OS for finance. Every business needs a financial system of record, yet the world's largest fintech market ($220B+) still runs on software from the 1990s. DualEntry's AI-native ERP automates accounting from data entry to close, so finance teams move faster, spend less and incur less risk. In just 2 years we've raised $100M+ from Lightspeed, Khosla Ventures, Contrary and Google Ventures and earned the trust of customers from $5M ARR to publicly traded companies. We hire outliers - people who have achieved difficult things, in their careers or beyond. You'll find leaders, colleagues who've competed at the highest levels of sport, performed on Broadway, trained with UFC champions and founded the country’s largest Python community. Where You'll Create Impact Build! Design backend systems and APIs (Python preferred) that run real-time, business-critical accounting logic Ship features end to end - architecture, CI/CD, testing, monitoring, and beyond Integrate third-party tools and external systems, proactively managing edge cases and risk What Sets You Up for Success Hardcore work ethic and high agency 5+ years in backend engineering (language agnostic) Deep experience with complex business logic products Strong database skills: PostgreSQL, SQL, ORMs, migrations, schema design Experience deploying on AWS (or similar), with solid CI/CD and production-readiness fundamentals Bonus: Python and a modern web framework (FastAPI, Flask, or Django) Why You’ll Thrive Here Significant equity ownership in one of the top AI companies in the world You’re joining early and will grow with DualEntry Your feedback shapes the product directly High-speed, high-trust environment with high expectations Meet the Engineering Team Marcin took a non-existent tax structure and built it end to end, setting the north star for how the team keeps improving it on top of it; modular and robust, always setting the bar for the rest. Puhiza grew her team from one to full capacity, while owning our integration framework end to end; scaling it to support migrations, integrations, and bank connections. The queen of I/O on our platform. Danylo took ownership of our bank connection engine end to end and rebuilt it from scratch. How You Operate Pragmatic: you like to move forward and make decisions based in reality (not theory). We don't debate if Cassandra has the most theoretical scalability - we use Postgres until it breaks Hard working: 'You can work long, hard, or smart, but [here] you can't choose two out of three' - Jeff Bezos. Curious: you love to learn, are highly curious about new frameworks and solutions to engineering problems Fast-moving: you deploy daily, iterate quickly, and never wait for permission Benefits & Compensation Equity: £40,000 - £70,000 Base salary: £130,000 - £220,000 Private medical insurance through Freedom Elite Mental health support (Talkspace) Fertility support (Carrot) Group life insurance (Allianz) Workplace pension through Penfold (with salary sacrifice option) Flexible PTO (28 days, including public holidays) Home internet, co-working space & office setup support Unlimited AI token usage AI skills development & enablement Learning & development budget for courses, certifications & language learning Visa sponsorship and relocation support for a move to NYC (after 2 years' tenure) In-person team meetups (our last ones: Lisbon, Vienna, Warsaw, Cyprus and more!) Compensation: £130K – £220K • £40K – £70K Equity • £130K – £220K • £40K – £70K Equity Find Jobs in United Kingdom on Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609",
       "source": "www.arbeitnow.com",
-      "posted_at": "1797499908",
-      "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "posted_at": "1797576012",
+      "first_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.nl/jobs/companies/rockfeather/senior-data-engineer-consultant-rotterdam-319438": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/rockfeather/senior-data-engineer-consultant-rotterdam-319438",
-      "title": "Senior Data Engineer Consultant",
-      "company": "Rockfeather",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "description": "Data of technologie los is niet de oplossing. Je hebt eigenaarschap nodig, richting, en het vermogen om complexiteit om te zetten in helderheid. Als Senior Consultant Data Engineer bij Rockfeather bouw jij aan moderne dataplatformen die klanten echt verder helpen. Het gaat bij ons nooit om losse datapijplijnen, maar om de hele datareis van de klant. Jij zorgt dat rommelige praktijkproblemen plaatsmaken voor oplossingen die staan als een huis; oplossingen die blijven werken, ook als jij allang weer verder bent. Je werkt zelfstandig aan klantprojecten, wat betekent dat je de juiste beslissingen neemt zonder dat iemand over je schouder meekijkt. Je weet wanneer je het simpel houdt, wanneer je tegen scope in moet gaan, en wanneer je om hulp vraagt. Niet omdat iemand je werk controleert, maar omdat dat jouw standaard is. Je bent niet alleen een bouwer. Je bent een vertrouwde adviseur. Klanten kijken naar jou om te begrijpen wat \"goed\" eruitziet, en je teamgenoten kijken naar jou om de lat hoger te leggen. Je deelt wat je weet, signaleert wat je ziet, en laat elk project achter in een betere staat dan je het aantrof. Functie-eisen Minimaal drie jaar hands-on data engineering ervaring, bij voorkeur in een klantgerichte of consultancy-omgeving Sterke ervaring met de Microsoft Azure-stack, bijvoorbeeld Data Factory, Data Lake Storage, Databricks, SQL Server. Én het zelfvertrouwen om te werken met wat bij de klant past en/of aanwezig is, niet alleen met jouw voorkeur Goede SQL- en Python-vaardigheden, onderbouwd met ervaring in datamodellering Een bewezen track record in het vertalen van business-behoeften naar dataoplossingen die daadwerkelijk gebruikt worden Communicatieve vaardigheden om je staande te houden in een ruimte met een CFO én een DBA op dezelfde dag Vloeiend in Nederlands en Engels Woonachtig in Nederland Wat je op een gemiddelde dag doet Ontwerpen en bouwen van dataplatformen over de volledige keten: ingestion, transformatie, serving, orkestratie en beveiliging Direct samenwerken met klanten om hun behoeften te begrijpen, aannames uit te dagen en hun datareis te begeleiden Architecturale beslissingen nemen en daarachter staan, met de kaders en principes van Rockfeather als fundament Oplossingen opleveren die een ander teamlid kan oppakken en draaiend houden zonder jou iets te hoeven vragen Minder ervaren collega's begeleiden, bijvoorbeeld via code reviews, sparsessies en door simpelweg zichtbaar goed werk te leveren Vooruitdenken: risico's vroeg signaleren, proactief communiceren, en op tijd om hulp vragen Wat wij bieden Werkuren: 40 uur per week Salaris: €4.950 – €6.150 (afhankelijk van ervaring) Vakantietoeslag: 8% Eindejaarsbonus: Uitbetaald in maart–april, gebaseerd op FTE en bedrijfsresultaten Pensioenregeling: Volledig gedekt door Rockfeather Vakantiedagen: 25 dagen Mobiliteitsbudget: Keuze tussen een leaseauto of OV-kaart Techkeuze: Apple of Windows, naar voorkeur Werken vanuit het buitenland: Optie om maximaal 2 maanden per jaar op afstand te werken Leren & Ontwikkelen: Vrijheid om je eigen leerpad vorm te geven, ondersteund door interne coaching Flexibel werken: Flexibele werktijden en hybride werkopties Rockfeather Community: Regelmatige sociale (en sportieve) activiteiten Toegang tot OpenUp: Rockfeather geeft om jouw mentale welzijn Bedrijfscertificaten: Mogelijkheid om certificaten in het bedrijf te kopen Over Rockfeather Rockfeather is een jong en ambitieus consultancybedrijf gespecialiseerd in Data Visualisatie, Data Engineering, AI en Low-Code. Ons werk wordt geleid door vijf kernwaarden: Together : We werken samen, delen kennis en bouwen langdurige samenwerkingen. We Own It : We nemen verantwoordelijkheid en maken onze beloftes waar. We Fix It : We gaan die extra stap om slimme, betrouwbare oplossingen te vinden. We Love It : We brengen passie, energie en optimisme in alles wat we doen. No Bullshit : We zijn open, eerlijk en gefocust op wat er echt toe doet. We beweren niet dé perfecte plek voor iedereen te zijn. Zoek je rigide structuren en veel hiërarchie, dan zijn we geen match. Maar wil je impactvolle oplossingen vormgeven, snel groeien en plezier hebben terwijl je dat doet, dan voel je je hier thuis. Sollicitatieprocedure Klaar om impact te maken als onze nieuwe Data Engineer? Stuur ons je cv en je motivatie in de vorm die jou het beste past, of dat nu een video, brief, rapport of iets anders is. Ons proces bestaat doorgaans uit drie stappen: twee gesprekken (één met onze interne recruiter en één met je toekomstige teamlead), aangevuld met een technische assessment. Ook krijg je de kans om een toekomstige collega te ontmoeten voor een eerlijk beeld van hoe het is om bij ons te werken 😉. Find more English Speaking Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/senior-data-engineer-consultant-rotterdam-319438",
+    "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-technical-seo-specialist-amsterdam-463968": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-technical-seo-specialist-amsterdam-463968",
+      "title": "Senior Technical SEO Specialist",
+      "company": "Vmlenterprisesolutions",
+      "location": "Amsterdam",
+      "description": "<div class=\"content-intro\"><h4><strong>Who We Are</strong></h4>\n<p>WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platforms, commerce, consulting, content transformation, CRM, and CX work within a unified global operating unit across 40+ markets. WPP Enterprise Solutions works alongside best-in-class partners including Adobe, AWS, Braze, Google, Microsoft, Salesforce, and Shopify, as well as innovators in AI, to deliver growth solutions tailored to the needs of our clients’ businesses. VML, part of WPP, supports WPP Enterprise Solutions by helping brands activate transformation through creativity and experience.</p></div><h3><strong>About the role</strong></h3>\n<p>WPP Enterprise Solutions in Amsterdam is the central hub for SEO and GEO expertise across the WPP network. From our team, we work with major national and international organisations on complex challenges across search, websites, digital platforms and AI-driven discovery.</p>\n<p>Our team currently consists of ten SEO and GEO specialists and is growing rapidly. We are therefore looking for a <strong>Senior Technical SEO Specialist</strong> to strengthen our technical capabilities.</p>\n<p>This is explicitly not a traditional SEO role with some technical SEO added on top. We are looking for someone who approaches SEO from a technical perspective. Someone who understands how websites, platforms, JavaScript frameworks, crawlers, rendering, APIs and search engines interact, and who can independently investigate and solve complex technical problems.</p>\n<p>You are comfortable working with SEO specialists, developers, solution architects, product teams and other technical stakeholders. You are able to go deep into the technology when needed, while also translating complex findings into clear priorities, recommendations and implementations for enterprise clients.</p>\n<h3><strong>What you will do</strong></h3>\n<p>As a Senior Technical SEO Specialist, you will be responsible for the technical quality and scalability of our SEO solutions. You will work on complex websites and digital ecosystems where standard SEO checklists are simply not enough.</p>\n<p><strong>Your responsibilities will include:</strong></p>\n<ul>\n<li>Conducting advanced technical SEO audits for large and complex websites, platforms and international domain structures.</li>\n<li>Analysing crawling, indexing and rendering to identify the root causes of technical SEO and indexation issues.</li>\n<li>Working with modern JavaScript frameworks and rendering architectures, including SSR, CSR, SSG and hybrid rendering.</li>\n<li>Analysing HTML, JavaScript, HTTP requests, response headers, status codes, redirects, canonicalisation and robots directives.</li>\n<li>Investigating and optimising crawl architecture, internal linking and information architecture for websites with hundreds of thousands or millions of URLs.</li>\n<li>Advising on complex technical challenges involving migrations, replatforming, URL structures, faceted navigation, pagination, internationalisation and hreflang.</li>\n<li>Performing log file analysis to understand how Googlebot and other crawlers interact with websites and to improve crawl efficiency.</li>\n<li>Developing scripts, tooling and automation that make recurring analyses faster, more reliable and more scalable.</li>\n<li>Reviewing technical solutions, specifications and implementations from an SEO perspective before they go live.</li>\n<li>Working closely with developers and engineering teams to translate SEO recommendations into clear technical requirements and tickets.</li>\n</ul>\n<h3><strong>The technical expertise we are looking for</strong></h3>\n<p>For this role, we are looking for someone whose technical capabilities go well beyond using standard SEO tools.</p>\n<p><strong>You have a strong understanding of:</strong></p>\n<ul>\n<li>HTML, CSS and JavaScript, and can independently analyse source code and identify technical issues.</li>\n<li>HTTP and web architecture, including requests and responses, status codes, caching, redirects, headers and CDN behaviour.</li>\n<li>JavaScript SEO and the implications of client-side and server-side rendering for crawling, rendering and indexing.</li>\n<li>Technical concepts such as SSR, CSR, SSG, hydration and dynamic rendering.</li>\n<li>Crawling and indexing, and how search engines technically process websites.</li>\n<li>txt, XML sitemaps, canonical tags, meta robots, X-Robots-Tag and other crawling and indexing directives.</li>\n<li>Structured data and Schema.org.</li>\n<li>Core Web Vitals and web performance.</li>\n<li>International websites, hreflang and complex multi-market architectures.</li>\n<li>Website and platform migrations.</li>\n<li>Crawl budget and scalable website architectures.</li>\n</ul>\n<p>You do not need to be a software engineer in every area. However, we do expect you to be comfortable reading code, manipulating data, working with APIs and building scripts or technical solutions when needed.</p>\n<h3>What seniority means to us</h3>\n<p>Being senior means more than being able to independently deliver a technical SEO audit.</p>\n<p>We expect you to be able to break down complex technical problems where there is no obvious answer. You combine experience, data and technical knowledge to define your own investigative approach and develop solutions that can realistically scale within enterprise organisations.</p>\n<h3>You will also:</h3>\n<ul>\n<li>Proactively improve the way we work, using tooling and AI to increase efficiency, quality and impact.</li>\n<li>Make significant improvements to our SEO guidelines, workflows and processes.</li>\n<li>Develop innovative solutions to complex SEO challenges, including algorithm changes, large-scale site architecture, crawling and automation.</li>\n<li>Build frameworks, templates, scripts and automations that can be adopted across multiple clients and projects.</li>\n<li>Independently develop new approaches for challenges where no standard solution exists.</li>\n<li>Think beyond what needs to change and consider how solutions can be technically and organisationally implemented at scale.</li>\n<li>Help other SEO specialists grow their technical capabilities.</li>\n</ul>\n<p>Act as a senior technical sparring partner for our clients.</p>\n<h3><strong>What&nbsp;you'll&nbsp;need:</strong></h3>\n<ul>\n<li>10+ years of experience in Technical SEO, with a strong track record of solving complex technical SEO challenges for large-scale, international and/or enterprise websites.</li>\n<li>Currently based in the Netherlands and able to work from our WPP office in Amsterdam.</li>\n<li>Deep technical knowledge of how modern websites are built, crawled, rendered and indexed, including strong expertise in HTML, JavaScript, HTTP, web architecture and rendering technologies.</li>\n<li>Strong experience working with <strong>l</strong>arge and complex website architectures, including crawling and indexation, faceted navigation, internationalisation, migrations, internal linking and crawl budget optimisation.</li>\n<li>Experience with Python and/or JavaScript for scripting and automation is highly desirable, as is experience with SQL, BigQuery or comparable data environments.</li>\n<li>A proven ability to turn complex technical findings into clear, actionable recommendations for developers, product teams, architects and senior stakeholders.</li>\n<li>Experience developing scalable frameworks, tooling, templates or automations that can be applied across multiple clients or projects.</li>\n<li>An eager and proactive mindset, with a strong interest in exploring how AI, automation, emerging search technologies and GEO can improve both our work and our clients' performance.</li>\n<li>Fluent in English. Dutch is highly desirable.</li>\n</ul>\n<h3><strong>What we offer:</strong>&nbsp;</h3>\n<p>We offer a competitive salary, a vibrant and collaborative&nbsp;culture&nbsp;and&nbsp;ample opportunities&nbsp;for professional growth.&nbsp;You'll&nbsp;be part of a global network of talent, working on projects that truly make an impact.&nbsp;<br>&nbsp;<br><strong>Our compensation:</strong>&nbsp;</p>\n<ul>\n<li>A gross annual salary range of 80,000€ - 95,000€, based on experience level.</li>\n<li>Hybrid working flexibility.</li>\n<li>Access to learning platforms .</li>\n<li>Wellbeing initiatives including mental health support programs and wellness activities.&nbsp;</li>\n<li>Employee discounts and access to WPP/VML global benefits ecosystem.&nbsp;</li>\n<li>Participation in team events, agency&nbsp;gatherings&nbsp;and cross-discipline workshops.&nbsp;</li>\n<li>At WPP ES, we believe in investing in people who build long-term value for our clients and their customers. Your growth is part of our growth.&nbsp;</li>\n</ul>\n<p>&nbsp;</p><div class=\"content-conclusion\"><h4><strong>About WPP</strong></h4>\n<p class=\"p1\">WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence and world-class partnerships – all united by our agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity and deliver transformational growth. For more information, visit <a href=\"http://wpp.com/\"><span class=\"s1\">WPP.com</span></a><span class=\"s2\">.</span></p>\n<p><span class=\"normaltextrun\"><span lang=\"EN-GB\">WPP (VML/WPP Enterprise Solutions) is an equal opportunity employer and considers applicants for all positions without discrimination or regard to characteristics. We are committed to fostering a culture of respect in which everyone feels they belong and has the same opportunities to progress in their careers.</span></span><span class=\"scxw176048299\"><span lang=\"EN-GB\">&nbsp;</span></span></p>\n<p>When you click \"Submit Application\", this will send any information you add below to WPP (VML/WPP Enterprise Solutions). Before you do this, we think it's a good idea to read through our <a href=\"https://www.vml.com/recruitment-privacy-policy\">Recruitment Privacy Policy</a>. California residents should read our&nbsp;<a href=\"https://www.vml.com/california-recruitment-privacy-notice\">California Recruitment Privacy Notice</a>. This explains what we do with your personal data when you apply for a role with us, and, how you can update the information you have provided us with or how to remove it.</p></div> Find more English Speaking Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-technical-seo-specialist-amsterdam-463968",
       "source": "www.arbeitnow.com",
-      "posted_at": "1797456711",
-      "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-17T14:09:57.549995+00:00",
+      "posted_at": "1797587720",
+      "first_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-18T13:46:48.128920+00:00",
       "analysis": {}
     }
   }
