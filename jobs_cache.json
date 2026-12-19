@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:46:48.128920+00:00",
+  "updated_at": "2026-12-19T13:05:14.171481+00:00",
   "jobs": {
     "7175503": {
       "id": "7175503",
@@ -11,7 +11,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "7942731": {
@@ -24,7 +24,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8656202002": {
@@ -37,7 +37,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T19:24:10-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "7996955": {
@@ -50,7 +50,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "7788552003": {
@@ -63,7 +63,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "7548628003": {
@@ -76,7 +76,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:31:08-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "7539051003": {
@@ -89,7 +89,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:30:38-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "7784638003": {
@@ -102,7 +102,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8704662002": {
@@ -115,7 +115,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T08:51:48-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8755487002": {
@@ -128,7 +128,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8245625": {
@@ -141,7 +141,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-10-19T03:20:26-04:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8836789002": {
@@ -152,9 +152,9 @@
       "description": "<p>Senior Data Engineer, Proprietary Research</p>\n<p>London</p>\n<p><strong>A Career with Point72's Market Intelligence team</strong></p>\n<p>On our proprietary research team—Market Intelligence— you will uncover insights about markets and the broader economy through deep compliant fundamental research and applying data science and engineering techniques to alternative data sets. In partnership with our investment professionals and Compliance team, our team of analysts, data scientists and engineers work together to produce compliant research and build tools that inform our firm’s investments. We look for other bright, motivated, and collaborative people to join our team and grow with us—a majority of the leaders in our group were promoted from within.</p>\n<p><strong>WHAT YOU'LL DO</strong></p>\n<ul>\n<li>Work closely with investment professionals, researchers, and data scientists to design, build, and launch robust end-to-end business solutions including data pipelines, products and tools.</li>\n</ul>\n<ul>\n<li>Design and develop big data processing pipelines including but not limited to ingestion, transformation, trends creation to deliver AI-ready data assets &amp; products.</li>\n<li>Develop reusable software components, libraries, and APIs that enable rapid experimentation and production deployment</li>\n<li>Implement data quality, lineage, and governance controls to ensure datasets are reliable, auditable, and compliant with compliance policies</li>\n<li>Build scalable AI-native cloud-based infrastructure using distributed systems techniques, to deliver efficient data-driven business solutions</li>\n<li>Optimize performance, cost, and reliability of software systems through benchmarking and iterative improvements</li>\n</ul>\n<p><strong>WHAT’S REQUIRED&nbsp;</strong>&nbsp;</p>\n<ul>\n<li>5+ years of experience in Data Engineering, Software Engineering or related field</li>\n<li>2+ years of strong experience in Python development</li>\n<li>Experience with system design and leading multi-person development efforts</li>\n<li>Experience with distributed data processing frameworks like Spark</li>\n<li>Experience with building scalable APIs, and software applications w/ focus on backend infrastructure</li>\n<li>Experience with cloud platforms and services for data storage and compute (for example AWS, Google Cloud Platform, or Azure)</li>\n<li>Experience with orchestration technologies like Airflow</li>\n<li>Knowledge of/experience with langraph/langchain or similar frameworks, embedding models, vector, graph databases is a plus</li>\n<li>A strong drive to staying current with AI advancements and translating emerging techniques into practical, real-world applications.</li>\n<li>Commitment to the highest ethical standards.</li>\n</ul>\n<p><strong>&nbsp;</strong><strong>We take care of our people</strong></p>\n<p>We invest in our people, their careers, their health, and their well-being. When you work here, we provide:</p>\n<ul>\n<li>Private Medical and Dental Insurances</li>\n<li>Generous parental and family leave policies</li>\n<li>Volunteer opportunities</li>\n<li>Support for employee-led affinity groups representing women, people of colour and the LGBQT+ community</li>\n<li>Mental and physical wellness programmes</li>\n<li>Tuition assistance</li>\n<li>Non-contributory pension and more</li>\n</ul>\n<p><strong>About Point72</strong></p>\n<p>Point72 is a leading global alternative investment firm led by Steven A. Cohen. Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and systematic investing strategies across asset classes and geographies. We aim to attract and retain the industry's brightest talent by cultivating an investor-led culture and committing to our people's long-term growth. For more information, visit https://point72.com/</p>",
       "url": "https://boards.greenhouse.io/point72/jobs/8836789002?gh_jid=8836789002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-17T11:07:11-05:00",
+      "posted_at": "2026-12-18T11:28:55-05:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8881592002": {
@@ -167,7 +167,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-10T13:33:35.104582+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8870159002": {
@@ -180,7 +180,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T19:57:36-05:00",
       "first_seen": "2026-10-15T12:38:08.369853+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8288674": {
@@ -193,7 +193,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:42:41-05:00",
       "first_seen": "2026-10-16T12:17:17.571407+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8895472002": {
@@ -206,7 +206,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:02:47-05:00",
       "first_seen": "2026-10-19T14:35:07.152630+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8885043002": {
@@ -219,7 +219,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:01:05-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8902111002": {
@@ -232,7 +232,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8324146": {
@@ -245,7 +245,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-30T04:04:08-05:00",
       "first_seen": "2026-10-26T14:08:33.492248+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8916552002": {
@@ -258,7 +258,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:10:06-05:00",
       "first_seen": "2026-10-27T13:09:29.677923+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8327098": {
@@ -271,7 +271,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-04T06:56:40-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8023162": {
@@ -284,7 +284,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8324610": {
@@ -297,7 +297,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T14:47:25-05:00",
       "first_seen": "2026-10-30T13:59:58.209562+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8237635": {
@@ -310,7 +310,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8345848": {
@@ -323,7 +323,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T14:28:38-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8237633": {
@@ -336,7 +336,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8927390002": {
@@ -349,7 +349,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:14:19-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8156100": {
@@ -362,7 +362,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-04T15:21:08.367223+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8018513": {
@@ -375,7 +375,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T17:13:46-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8018517": {
@@ -388,7 +388,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T17:14:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8173376003": {
@@ -401,7 +401,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-09T16:58:15-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "7996584": {
@@ -414,7 +414,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T06:25:32-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8937275002": {
@@ -425,9 +425,9 @@
       "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p>\n<p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p>\n<p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2>\n<p>As a senior researcher in GitLab's Threat Research group, you'll turn emerging security threats into protection for GitLab customers. You'll lead your own research projects, taking ideas from the first question to a working proof of concept, deploying it, and analyzing the results. You'll also keep the detection systems you build running in production.</p>\n<p>Artificial intelligence (AI) is central to how we work. We build agentic workflows for research, analysis, and detection, and use AI tools every day to move faster. This is a full-stack research role: you'll combine an adversarial mindset with the software engineering skills to build and operate the systems behind your work.</p>\n<h2><strong>What you’ll do</strong></h2>\n<ul>\n<li>Lead your own research projects, from the first idea to the published result.</li>\n<li>Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.</li>\n<li>Find and responsibly disclose vulnerabilities in open source projects and developer tools.</li>\n<li>Analyze supply chain incidents and events.</li>\n<li>Build AI-powered workflows and agents that automate research, analysis, and detection.</li>\n<li>Build and maintain the cloud-based systems behind our detection and advisory work.</li>\n<li>Improve the quality and coverage of our vulnerability and malware advisories.</li>\n<li>Write up your findings as blog posts and present them at conferences.</li>\n</ul>\n<h2><strong>What you’ll bring</strong></h2>\n<ul>\n<li>Hands-on security experience in research, malware analysis, penetration testing, or security tooling, with published findings such as Common Vulnerabilities and Exposures (CVE) records, responsible disclosures, blog posts, or talks.</li>\n<li>Experience researching AI agents, large language model (LLM) applications, or Model Context Protocol (MCP) servers, and using AI in real work through LLM application programming interfaces (APIs) or agent frameworks such as LangChain, LangGraph, or agent software development kits (SDKs).</li>\n<li>The ability to build systems and assess how to break them, with strong Go or Python skills and practices including testing, code review, continuous integration and continuous delivery (CI/CD), and maintainable code.</li>\n<li>Experience deploying and running production services on a public cloud.</li>\n<li>An understanding of package ecosystems and supply chain attacks, informed by current security and AI industry trends.</li>\n<li>The ability to map attack vectors, explain trade-offs, and use data to move experiments forward while balancing quality, speed, and customer outcomes.</li>\n<li>Clear writing that explains findings to both engineers and a general audience.</li>\n<li>Helpful but not required: Google Cloud Platform (GCP) experience, infrastructure as code with Terraform or OpenTofu, databases or data pipelines at scale, and reverse engineering.</li>\n</ul>\n<p>You don't need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough.</p>\n<p>You don't have to match every listed requirement exactly to be considered. If you're excited about this role, we encourage you to apply.</p>\n<h2><strong>About the team</strong></h2>\n<p>The Threat Research group at GitLab researches security threats as they emerge and turns what we learn into protection for GitLab customers. We maintain the <a href=\"https://advisories.gitlab.com\">GitLab Advisory Database</a>, which powers GitLab's dependency scanning. We also build detection capabilities, do original vulnerability research, and publish what we find. Recent work includes the <a href=\"https://about.gitlab.com/blog/gitlab-discovers-widespread-npm-supply-chain-attack/\">Shai-Hulud npm worm</a> and a <a href=\"https://about.gitlab.com/blog/critical-rce-in-serena/\">critical RCE in Serena</a>, a popular MCP coding agent. More on the <a href=\"https://about.gitlab.com/blog/categories/security-labs/\">Security Labs blog</a>.</p>\n<div class=\"c-message_actions__container c-message__actions\">&nbsp;</div>\n<div class=\"c-message_actions__container c-message__actions\">&nbsp;</div>\n<div><span style=\"font-size: xx-small;\"><span style=\"color: white;\">Remote-Global</span></span></div><div class=\"content-conclusion\"><h4><strong>How GitLab Supports Full-Time Employees</strong></h4>\n<ul>\n<li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/\">Benefits to support your health, finances, and well-being</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto\">Flexible Paid Time Off&nbsp;</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/\">Team Member Resource Groups</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/total-rewards/stock-options/\">Equity Compensation &amp; Employee Stock Purchase Plan</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/\">Growth and Development Fund</a></li>\n<li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave\">Parental Leave</a>&nbsp;</li>\n</ul>\n<p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=\"https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups\">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p>\n<hr>\n<p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p>\n<p><strong>Privacy Policy: </strong>Please review our <a href=\"https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/\" target=\"_blank\">Recruitment Privacy Policy.</a> Your privacy is important to us.</p>\n<p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy\" target=\"_blank\">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=\"https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices\" target=\"_blank\">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation\" target=\"_blank\">accommodation</a>, please let us know during the&nbsp;<a href=\"https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process\" target=\"_blank\">recruiting process</a>.</p></div>",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-03T04:21:16-05:00",
+      "posted_at": "2026-12-18T16:06:59-05:00",
       "first_seen": "2026-11-24T18:50:30.068222+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8419310": {
@@ -440,7 +440,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T14:28:38-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8963908002": {
@@ -451,9 +451,9 @@
       "description": "<h1>About the job</h1>\n<p>Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware.</p>\n<p>As a Staff AI Research Engineer in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation. You can join the team in Bristol, London or Cambridge.</p>\n<p>Our research spans efficient training and inference, numerics, reinforcement learning, and more. You’ll build implementations and algorithms that scale and explore how choices in model design and execution affect hardware efficiency.</p>\n<p>Your work will help to push AI models past the frontier, while turning the results of your work into recommendations that silicon and software engineers can use in their designs. You will explain to various groups which trade-offs matter as models grow and where bottlenecks emerge.</p>\n<p>You’ll also prepare papers and present findings at AI conferences and specialist workshops.&nbsp;</p>\n<h1>The team and culture</h1>\n<p>Researchers across Bristol, London and Cambridge shape projects around shared research interests. You might work with colleagues to investigate how a model scales,&nbsp;&nbsp;trace a distributed inference bottleneck, or develop an algorithm that enables training with more efficient number formats.&nbsp;</p>\n<p>Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale. Together, the teams develop ideas in efficient compute, model scaling and distributed training and inference.</p>\n<p>Graphcore Research works with research groups around the world and publishes at venues including NeurIPS, ICML and ICLR.</p>\n<h1>What we’re looking for</h1>\n<ul>\n<li>A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics or chemistry.</li>\n<li>Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.</li>\n<li>Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.</li>\n<li>Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth.</li>\n<li>Practical understanding of deep learning software stacks, including compilation, kernel fusion, framework operators, streams and asynchronous execution.</li>\n<li>A track record of providing technical leadership on complex work.</li>\n</ul>\n<p>We also value applied skills in calculus, probability and linear algebra, or publications at leading AI conferences. Experience training frontier language models or training across large accelerator clusters is strongly desired.</p>\n<p>While we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.</p>\n<h2>Benefits</h2>\n<ul>\n<li><strong>Flexible working:</strong>&nbsp;Balance your work and personal life with greater flexibility</li>\n<li><strong>Generous leave:</strong>&nbsp;Take time to rest, recharge and enjoy life outside of work</li>\n<li><strong>Retirement planning support:</strong>&nbsp;Up to 5% matched pension</li>\n<li><strong>Phantom equity:</strong>&nbsp;Share in Graphcore’s success</li>\n<li><strong>Workplace experience:</strong>&nbsp;Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site barista to support your day</li>\n<li><strong>Peace of mind protection:</strong>&nbsp;Income protection and life assurance to provide financial security for you and your loved ones</li>\n<li><strong>Electric Vehicle Scheme:</strong>&nbsp;Choose an electric vehicle and lease it through salary sacrifice</li>\n<li><strong>Flexible benefits:</strong>&nbsp;Tailor your benefits package with a choice of additional options, including private medical insurance, cycle to work scheme and dental cover</li>\n</ul>\n<p>We welcome people from all backgrounds and experiences and are committed to building an inclusive environment where everyone can do their best work.</p>\n<p>We’re an equal opportunity employer and recognise that everyone brings different strengths and perspectives. If you need any adjustments during the interview process, just let us know - we’re happy to support you.</p>\n<h2>Sponsorship</h2>\n<p>Applicants must have the legal right to work in the UK. Unfortunately, we are unable to provide visa sponsorship or support visa applications for this role.</p>\n<p><strong>Access to controlled technology</strong></p>\n<p>Some roles at Graphcore involve access to technology subject to U.S. export control regulations. Depending on the role, we may need to assess whether export authorisation is required, taking account of factors such as work location, citizenship and immigration status. Where authorisation is required, this may affect whether or when you can start the role. We’ll explain any relevant requirements during the recruitment process.</p>\n<h1>Join the Team at Graphcore</h1>\n<p>Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.</p>\n<p>As part of the SoftBank Group, Graphcore is a member of an elite family of companies responsible for some of the world’s most transformative technologies. Together, they share a bold vision: to enable Artificial Super Intelligence and ensure its benefits are accessible to everyone.</p>\n<p>Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives. A melting pot of AI research specialists, silicon designers, software engineers and systems architects, Graphcore brings together deep expertise to solve complex problems and deliver meaningful progress in AI compute.</p>\n<p>Want to lead research that turns model-scaling bottlenecks into design recommendations for future AI hardware? Apply today.</p>",
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8963908002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-16T06:34:04-05:00",
+      "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8963925002": {
@@ -464,9 +464,9 @@
       "description": "<h1>About the job</h1>\n<p>Turn AI research ideas into experiments that help shape Graphcore’s next generation of AI hardware.</p>\n<p>As a Staff AI Research Scientist in Graphcore Research, you’ll help shape complex projects from hypothesis to evaluation. You can join the team in Bristol, London or Cambridge.</p>\n<p>Our research spans efficient training and inference, numerics, reinforcement learning, and more. You’ll build implementations and algorithms that scale and explore how choices in model design and execution affect hardware efficiency.</p>\n<p>Your work will help to push AI models past the frontier, while turning the results of your work into recommendations that silicon and software engineers can use in their designs. You will explain to various groups which trade-offs matter as models grow and where bottlenecks emerge.</p>\n<p>You’ll also prepare papers and present findings at AI conferences and specialist workshops.&nbsp;</p>\n<h1>The team and culture</h1>\n<p>Researchers across Bristol, London and Cambridge shape projects around shared research interests. You might work with colleagues to investigate how a model scales, trace a distributed inference bottleneck, or develop an algorithm that enables training with more efficient number formats.&nbsp;</p>\n<p>Research team bring a customer perspective and experience making models and software work on Graphcore’s stack at scale. Together, the teams develop ideas in efficient compute, model scaling and distributed training and inference.</p>\n<p>Graphcore Research works with research groups around the world and publishes at venues including NeurIPS, ICML and ICLR.</p>\n<h1>What we’re looking for</h1>\n<ul>\n<li>A PhD or equivalent experience in a technical discipline such as mathematics, statistics, computer science, physics or chemistry.</li>\n<li>Python skills with a framework such as PyTorch or JAX, with experience in model design, optimisation, evaluation and scaling.</li>\n<li>Ability to design, run and evaluate machine learning experiments and turn results into clear, actionable reports.</li>\n<li>Experience writing low-level code for hardware efficiency and reasoning about threads, caches, compute engines and memory bandwidth.</li>\n<li>Practical understanding of deep learning software stacks, including compilation, kernel fusion, framework operators, streams and asynchronous execution.</li>\n<li>A track record of providing technical leadership on complex work.</li>\n</ul>\n<p>We also value applied skills in calculus, probability and linear algebra, or publications at leading AI conferences. Experience training frontier language models or training across large accelerator clusters is strongly desired.</p>\n<p>While we have outlined a set of requirements, we value transferable skills and diverse experiences. We also welcome engineers returning to the profession after a career break, including through returnship routes.</p>\n<h2>Benefits</h2>\n<ul>\n<li><strong>Flexible working:</strong>&nbsp;Balance your work and personal life with greater flexibility</li>\n<li><strong>Generous leave:</strong>&nbsp;Take time to rest, recharge and enjoy life outside of work</li>\n<li><strong>Retirement planning support:</strong>&nbsp;Up to 5% matched pension</li>\n<li><strong>Phantom equity:</strong>&nbsp;Share in Graphcore’s success</li>\n<li><strong>Workplace experience:</strong>&nbsp;Enjoy thoughtfully designed office spaces for collaboration, with free food and an on-site barista to support your day</li>\n<li><strong>Peace of mind protection:</strong>&nbsp;Income protection and life assurance to provide financial security for you and your loved ones</li>\n<li><strong>Electric Vehicle Scheme:</strong>&nbsp;Choose an electric vehicle and lease it through salary sacrifice</li>\n<li><strong>Flexible benefits:</strong>&nbsp;Tailor your benefits package with a choice of additional options, including private medical insurance, cycle to work scheme and dental cover</li>\n</ul>\n<p>We welcome people from all backgrounds and experiences and are committed to building an inclusive environment where everyone can do their best work.</p>\n<p>We’re an equal opportunity employer and recognise that everyone brings different strengths and perspectives. If you need any adjustments during the interview process, just let us know - we’re happy to support you.</p>\n<h2>Sponsorship</h2>\n<p>Applicants must have the legal right to work in the UK. Unfortunately, we are unable to provide visa sponsorship or support visa applications for this role.</p>\n<p><strong>Access to controlled technology</strong></p>\n<p>Some roles at Graphcore involve access to technology subject to U.S. export control regulations. Depending on the role, we may need to assess whether export authorisation is required, taking account of factors such as work location, citizenship and immigration status. Where authorisation is required, this may affect whether or when you can start the role. We’ll explain any relevant requirements during the recruitment process.</p>\n<h1>Join the Team at Graphcore</h1>\n<p>Graphcore is one of the world’s leading innovators in Artificial Intelligence compute. It is developing hardware, software and systems infrastructure that will unlock the next generation of AI breakthroughs and power the widespread adoption of AI solutions across every industry.</p>\n<p>As part of the SoftBank Group, Graphcore is a member of an elite family of companies responsible for some of the world’s most transformative technologies. Together, they share a bold vision: to enable Artificial Super Intelligence and ensure its benefits are accessible to everyone.</p>\n<p>Graphcore’s teams are drawn from diverse backgrounds and bring a broad range of skills and perspectives. A melting pot of AI research specialists, silicon designers, software engineers and systems architects, Graphcore brings together deep expertise to solve complex problems and deliver meaningful progress in AI compute.</p>\n<p>Want to lead research that turns model-scaling bottlenecks into design recommendations for future AI hardware? Apply today.</p>",
       "url": "https://job-boards.greenhouse.io/graphcore/jobs/8963925002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-16T06:37:27-05:00",
+      "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8965091002": {
@@ -479,7 +479,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T04:48:56-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8965086002": {
@@ -492,7 +492,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8965088002": {
@@ -505,7 +505,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8288690": {
@@ -518,7 +518,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-04T03:55:33-05:00",
       "first_seen": "2026-12-04T15:49:57.839351+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8958318002": {
@@ -531,7 +531,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:22:22-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8229886003": {
@@ -544,7 +544,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T02:17:44-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8229893003": {
@@ -557,7 +557,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T02:17:46-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8960960002": {
@@ -570,7 +570,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T20:22:48-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8331328": {
@@ -583,33 +583,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
-      "analysis": {}
-    },
-    "8988323002": {
-      "id": "8988323002",
-      "title": "Solutions Architect, CustomerLake",
-      "company": "Databricks",
-      "location": "London, United Kingdom",
-      "description": "<p>Marketing teams are stuck between fragmented customer data and martech stacks that copy that data into proprietary silos while customers expect real-time, personalized experiences. Customer Lake, the agentic Customer Data Platform (CDP) built natively into Databricks, changes that equation. It unifies first- and third-party data into governed Customer 360 profiles, resolves identities, and uses agents to build audiences, recommend next-best actions, and activate campaigns across channels, all without copying data out of the Lakehouse or adding vendor lock-in.</p>\n<p>&nbsp;</p>\n<p>The Solutions Architect (Customer Lake) team is part of a dedicated, global go-to-market organization focused on driving adoption and revenue growth for Customer Lake, Databricks’ agentic Customer Data Platform (CDP) built natively into the Data Intelligence Platform. The Customer Lake SA will engage clients across business units and verticals, build relationships with marketing and data stakeholders, position Customer Lake in depth, and deliver presentations, demos, and POCs that drive informed adoption decisions. They will understand the guardrails and the steps needed to successfully land and expand Customer Lake as clients deliver on their customer engagement and growth objectives.</p>\n<p>&nbsp;</p>\n<p><strong>The impact you will have</strong></p>\n<ul>\n<li>Provide technical leadership to guide strategic customers to successful implementations on customer data and marketing projects, ranging from architectural design to data engineering to identity resolution, audience activation, and agent deployment</li>\n<li>Collaborate with GTM leadership and account teams to design and execute high-impact engagement strategies across your territory, driving Customer Lake adoption from initial Customer 360 build-out through full CDP augmentation or replacement.</li>\n<li>As a trusted advisor, serve as an expert Solutions Architect building technical credibility with CMOs, heads of marketing technology (MarTech), data engineering leaders, and marketing and analytics teams to drive product adoption and vision.</li>\n<li>Enable clients at scale through workshops, POC execution, and developing customer-facing collateral that increases technical knowledge and demonstrates the value of an embedded, agentic CDP architecture.</li>\n<li>Influence product roadmap by translating field-derived, data-driven insights into strategic recommendations for Product and Engineering teams.</li>\n<li>Handle the most complex technical challenges in this product line by acting as the tier-3 escalation point for the field, ensuring customer success in mission-critical, customer-facing data environments.</li>\n<li>Establish and refine the sales qualification and POC intake process, ensuring well-scoped engagements that maximize customer success and minimize friction for R&amp;D.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>Competencies &amp; Responsibilities</strong></p>\n<ul>\n<li>5+ years of customer data platform (CDP), marketing technology (MarTech), or customer data engineering expertise, with a proven track record of designing and delivering client-facing customer data and activation solutions (of which 3+ years are in a customer-facing, pre-sales or consulting role).</li>\n<li>Experience with design and implementation of data and AI applications for marketing and customer engagement, including identity resolution, segmentation, personalization and next-best-action, and agentic AI workflows for audience building and campaign activation.</li>\n<li>Deep familiarity with CDP and martech/adtech platforms, including composable-CDP architectures (Salesforce Data Cloud, Adobe, Segment, Treasure Data, Braze, or similar), including implementation, identity resolution, audience activation, and migration strategies.</li>\n<li>Strong understanding of the customer data landscape: first-party data (web, app, CRM, POS), third-party and enrichment data, identity graphs, consent and privacy signals, and martech/adtech destinations (ad platforms, email/SMS, CRM, and analytics tools).</li>\n<li>Experience operationalizing customer data as governed data products, including audience and segment definition in SQL or natural language (Genie), reverse-ETL and activation pipelines, and metric, identity, and consent governance in Unity Catalog.</li>\n<li>Experience collaborating with Global System Integrators (GSIs) and third-party consulting organizations to drive customer outcomes in marketing and customer data initiatives.</li>\n<li>Hands-on experience building solutions within major public cloud environments (AWS, Azure, or GCP), with an understanding of cloud-native data ingestion, activation, and governance.</li>\n<li>Undergraduate degree (or higher) in a technical field such as Computer Science, Data Science, Applied Mathematics, Engineering or similar.</li>\n<li>Proficiency in Spark / Pyspark</li>\n</ul>\n<p>&nbsp;</p><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p>\n<p><span style=\"font-family: arial, sans-serif;\">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p>\n<p><strong>Our Commitment to Diversity and Inclusion</strong></p>\n<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>\n<p><strong>Compliance</strong></p>\n<p><strong><span style=\"font-weight: 400;\">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8988323002",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-16T09:13:04-05:00",
-      "first_seen": "2026-12-16T17:55:35.670421+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
-      "analysis": {}
-    },
-    "8988324002": {
-      "id": "8988324002",
-      "title": "Solutions Architect, CustomerLake",
-      "company": "Databricks",
-      "location": "Amsterdam, Netherlands",
-      "description": "<p>Marketing teams are stuck between fragmented customer data and martech stacks that copy that data into proprietary silos while customers expect real-time, personalized experiences. Customer Lake, the agentic Customer Data Platform (CDP) built natively into Databricks, changes that equation. It unifies first- and third-party data into governed Customer 360 profiles, resolves identities, and uses agents to build audiences, recommend next-best actions, and activate campaigns across channels, all without copying data out of the Lakehouse or adding vendor lock-in.</p>\n<p>&nbsp;</p>\n<p>The Solutions Architect (Customer Lake) team is part of a dedicated, global go-to-market organization focused on driving adoption and revenue growth for Customer Lake, Databricks’ agentic Customer Data Platform (CDP) built natively into the Data Intelligence Platform. The Customer Lake SA will engage clients across business units and verticals, build relationships with marketing and data stakeholders, position Customer Lake in depth, and deliver presentations, demos, and POCs that drive informed adoption decisions. They will understand the guardrails and the steps needed to successfully land and expand Customer Lake as clients deliver on their customer engagement and growth objectives.</p>\n<p>&nbsp;</p>\n<p><strong>The impact you will have</strong></p>\n<ul>\n<li>Provide technical leadership to guide strategic customers to successful implementations on customer data and marketing projects, ranging from architectural design to data engineering to identity resolution, audience activation, and agent deployment</li>\n<li>Collaborate with GTM leadership and account teams to design and execute high-impact engagement strategies across your territory, driving Customer Lake adoption from initial Customer 360 build-out through full CDP augmentation or replacement.</li>\n<li>As a trusted advisor, serve as an expert Solutions Architect building technical credibility with CMOs, heads of marketing technology (MarTech), data engineering leaders, and marketing and analytics teams to drive product adoption and vision.</li>\n<li>Enable clients at scale through workshops, POC execution, and developing customer-facing collateral that increases technical knowledge and demonstrates the value of an embedded, agentic CDP architecture.</li>\n<li>Influence product roadmap by translating field-derived, data-driven insights into strategic recommendations for Product and Engineering teams.</li>\n<li>Handle the most complex technical challenges in this product line by acting as the tier-3 escalation point for the field, ensuring customer success in mission-critical, customer-facing data environments.</li>\n<li>Establish and refine the sales qualification and POC intake process, ensuring well-scoped engagements that maximize customer success and minimize friction for R&amp;D.</li>\n</ul>\n<p>&nbsp;</p>\n<p><strong>Competencies &amp; Responsibilities</strong></p>\n<ul>\n<li>5+ years of customer data platform (CDP), marketing technology (MarTech), or customer data engineering expertise, with a proven track record of designing and delivering client-facing customer data and activation solutions (of which 3+ years are in a customer-facing, pre-sales or consulting role).</li>\n<li>Experience with design and implementation of data and AI applications for marketing and customer engagement, including identity resolution, segmentation, personalization and next-best-action, and agentic AI workflows for audience building and campaign activation.</li>\n<li>Deep familiarity with CDP and martech/adtech platforms, including composable-CDP architectures (Salesforce Data Cloud, Adobe, Segment, Treasure Data, Braze, or similar), including implementation, identity resolution, audience activation, and migration strategies.</li>\n<li>Strong understanding of the customer data landscape: first-party data (web, app, CRM, POS), third-party and enrichment data, identity graphs, consent and privacy signals, and martech/adtech destinations (ad platforms, email/SMS, CRM, and analytics tools).</li>\n<li>Experience operationalizing customer data as governed data products, including audience and segment definition in SQL or natural language (Genie), reverse-ETL and activation pipelines, and metric, identity, and consent governance in Unity Catalog.</li>\n<li>Experience collaborating with Global System Integrators (GSIs) and third-party consulting organizations to drive customer outcomes in marketing and customer data initiatives.</li>\n<li>Hands-on experience building solutions within major public cloud environments (AWS, Azure, or GCP), with an understanding of cloud-native data ingestion, activation, and governance.</li>\n<li>Undergraduate degree (or higher) in a technical field such as Computer Science, Data Science, Applied Mathematics, Engineering or similar.</li>\n<li>Proficiency in Spark / Pyspark</li>\n</ul>\n<p>&nbsp;</p><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p>\n<p><span style=\"font-family: arial, sans-serif;\">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p>\n<p><strong>Our Commitment to Diversity and Inclusion</strong></p>\n<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>\n<p><strong>Compliance</strong></p>\n<p><strong><span style=\"font-weight: 400;\">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8988324002",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-16T09:13:42-05:00",
-      "first_seen": "2026-12-16T17:55:35.670421+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
     "8990212002": {
@@ -622,33 +596,20 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T04:18:53-05:00",
       "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609": {
-      "id": "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609",
-      "title": "Senior/Staff Backend Engineer (London, Hybrid)",
-      "company": "Dualentry",
-      "location": "London, UK (Hybrid)",
-      "description": "About DualEntry DualEntry is building the OS for finance. Every business needs a financial system of record, yet the world's largest fintech market ($220B+) still runs on software from the 1990s. DualEntry's AI-native ERP automates accounting from data entry to close, so finance teams move faster, spend less and incur less risk. In just 2 years we've raised $100M+ from Lightspeed, Khosla Ventures, Contrary and Google Ventures and earned the trust of customers from $5M ARR to publicly traded companies. We hire outliers - people who have achieved difficult things, in their careers or beyond. You'll find leaders, colleagues who've competed at the highest levels of sport, performed on Broadway, trained with UFC champions and founded the country’s largest Python community. Where You'll Create Impact Build! Design backend systems and APIs (Python preferred) that run real-time, business-critical accounting logic Ship features end to end - architecture, CI/CD, testing, monitoring, and beyond Integrate third-party tools and external systems, proactively managing edge cases and risk What Sets You Up for Success Hardcore work ethic and high agency 5+ years in backend engineering (language agnostic) Deep experience with complex business logic products Strong database skills: PostgreSQL, SQL, ORMs, migrations, schema design Experience deploying on AWS (or similar), with solid CI/CD and production-readiness fundamentals Bonus: Python and a modern web framework (FastAPI, Flask, or Django) Why You’ll Thrive Here Significant equity ownership in one of the top AI companies in the world You’re joining early and will grow with DualEntry Your feedback shapes the product directly High-speed, high-trust environment with high expectations Meet the Engineering Team Marcin took a non-existent tax structure and built it end to end, setting the north star for how the team keeps improving it on top of it; modular and robust, always setting the bar for the rest. Puhiza grew her team from one to full capacity, while owning our integration framework end to end; scaling it to support migrations, integrations, and bank connections. The queen of I/O on our platform. Danylo took ownership of our bank connection engine end to end and rebuilt it from scratch. How You Operate Pragmatic: you like to move forward and make decisions based in reality (not theory). We don't debate if Cassandra has the most theoretical scalability - we use Postgres until it breaks Hard working: 'You can work long, hard, or smart, but [here] you can't choose two out of three' - Jeff Bezos. Curious: you love to learn, are highly curious about new frameworks and solutions to engineering problems Fast-moving: you deploy daily, iterate quickly, and never wait for permission Benefits & Compensation Equity: £40,000 - £70,000 Base salary: £130,000 - £220,000 Private medical insurance through Freedom Elite Mental health support (Talkspace) Fertility support (Carrot) Group life insurance (Allianz) Workplace pension through Penfold (with salary sacrifice option) Flexible PTO (28 days, including public holidays) Home internet, co-working space & office setup support Unlimited AI token usage AI skills development & enablement Learning & development budget for courses, certifications & language learning Visa sponsorship and relocation support for a move to NYC (after 2 years' tenure) In-person team meetups (our last ones: Lisbon, Vienna, Warsaw, Cyprus and more!) Compensation: £130K – £220K • £40K – £70K Equity • £130K – £220K • £40K – £70K Equity Find Jobs in United Kingdom on Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dualentry/senior-staff-backend-engineer-london-hybrid-448609",
+    "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/senior-kwantitatief-econoom-kapitaalmarkten-amsterdam-350852": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/senior-kwantitatief-econoom-kapitaalmarkten-amsterdam-350852",
+      "title": "Senior Kwantitatief Econoom Kapitaalmarkten",
+      "company": "Autoriteit Financiele Markten",
+      "location": "Amsterdam, Noord-Holland, Nederland",
+      "description": "Als Senior Kwantitatief Econoom Kapitaalmarkten speel je een sleutelrol in het identificeren, analyseren en duiden van risico’s met betrekking tot eerlijke en transparante werking van de  Europese kapitaalmarkten. Je combineert economisch inzicht en kennis van financiële markten met sterke kwantitatieve vaardigheden en vertaalt complexe ontwikkelingen naar datagedreven analyses, risicomodellen en toekomstscenario’s. Daarbij ontwikkel je nieuwe analysemethoden, voer je stress- en gevoeligheidsanalyses uit en breng je de mogelijke impact van ontwikkelingen op markten, marktpartijen en het toezicht in kaart. Je onderzoekt niet alleen welke risico’s zich voordoen, maar ook waardoor zij ontstaan, hoe zij zich kunnen ontwikkelen en welke gevolgen zij kunnen hebben voor de stabiliteit, integriteit en werking van financiële markten. Denk bijvoorbeeld aan de impact van geopolitieke spanningen en veranderende liquiditeitscondities op de marktwerking. Daarnaast analyseer je de gevolgen voor de werking van de financiële markten van technologische ontwikkelingen, zoals AI, digitale activa en nieuwe handelsplatformen, maar ook van toenemende marktconcentratie of fragmentatie en veranderingen in marktstructuren en handelsgedrag. Een greep uit je werkzaamheden: Het signaleren, analyseren en beoordelen van risico’s op de kapitaalmarkten op basis van marktdata, toezichtinformatie en externe bronnen. Het ontwikkelen en doorrekenen van scenario’s en stresstests om inzicht te krijgen in de mogelijke gevolgen van ontwikkelingen voor markten, marktpartijen en het toezicht. Het uitvoeren van onderzoeken naar trends, risico’s en kwetsbaarheden binnen de financiële markten. Het opstellen van periodieke risicobeelden en het vertalen van ontwikkelingen naar prioriteiten voor het toezicht. Het ontwikkelen en verbeteren van analysemethoden, indicatoren, risicomodellen en rapportages. Het vertalen van analyses naar duidelijke conclusies en praktische adviezen voor management en andere stakeholders. Afdeling en team Binnen de AFM wordt het toezicht op de kapitaalmarkten uitgevoerd door de afdelingen Kapitaalmarktinfrastructuur en Transparantietoezicht (KIT) en Datagedreven Kapitaalmarkten (DAK). DAK bestaat uit vier teams (Market Surveillance, Market Abuse Investigations, Market Data Supervision en het Expertise Team). Je komt terecht in het Expertiseteam van DAK: een groep ervaren beleidsadviseurs, juristen, data analisten ,en risico analisten  die samenwerken met toezichthouders binnen de afdeling. Binnen DAK werken collega's met verschillende achtergronden en expertisegebieden nauw samen. Deze multidisciplinaire samenwerking zorgt voor een afwisselende werkomgeving waarin kennis wordt gedeeld en collega's elkaar gemakkelijk weten te vinden. Kenmerkend voor DAK zijn de korte lijnen, de informele en collegiale sfeer en de ruimte om initiatief te nemen. Dit vragen we: ⭐ Een afgeronde wo-opleiding, bijvoorbeeld in (financiële) economie, econometrie, quantitative finance of een vergelijkbare richting; ⭐ Minimaal 8 jaar relevante werkervaring op het gebied van risicoanalyse, scenarioanalyse, economisch onderzoek, financiële markten of als senior econoom; ⭐ Onderzoeksvaardigheden: ervaring met het zelfstandig opzetten en uitvoeren van complexe kwantitatieve analyses en onderzoeken, waaronder scenarioanalyses, stresstesten en gevoeligheidsanalyses; ⭐ Analytisch vermogen: je doorgrondt complexe vraagstukken snel, legt verbanden tussen verschillende ontwikkelingen en vertaalt deze naar heldere inzichten; ⭐ Datagedreven: ervaring met het analyseren en interpreteren van complexe datasets en met programmeer- en analysetools zoals Python, SQL of R. Ervaring met version control in GIT inclusief branching en pull requests en hieraan gelinkte vereisten voor risicoanalyses zoals reproduceerbaarheid, traceerbaarheid en documentatie. Aantoonbare kennis van datamodellerings concepten zoals relaties, fact- en dimensiemodellen en joins om bestaande datamodellen te duiden; ⭐ Communicatie: je vertaalt complexe analyses naar duidelijke conclusies en adviezen en beschikt over uitstekende mondelinge en schriftelijke vaardigheden in het Nederlands; ⭐ Advisering: ervaring met het adviseren van management of senior stakeholders op basis van kwantitatieve analyses is een pré; ⭐ Affiniteit met toezicht: interesse in de financiële sector en de bijdrage die risicoanalyse levert aan effectief en toekomstgericht toezicht. LET OP: de cv-selectie vindt plaats in de eerste week van januari 2027, de eerste sollicitatiegesprekken zullen plaatsvinden vanaf 11 januari 2027. Wat we bieden: 📄 Je start met een jaarcontract met uitzicht op een vast dienstverband 💰 Inschaling in schaal H, afhankelijk van kennis en ervaring ontvang je een bruto jaarsalaris tussen €80.000 en €128.000 (36 uur, incl. 13e maand en vakantiegeld) ⏰ 36-urige werkweek, werkdagen in overleg (bijv. 4x9) 🌴 199,5 vakantie-uren per jaar bij een 36-urige werkweek (bovenop je standaard roostervrije dag) 💻 Een laptop en een smartphone 📚 Uitgebreide trainings- en opleidingsmogelijkheden 🚆 Volledige vergoeding van OV-reiskosten (2e klas) 🏡 Thuiswerkvergoeding voor thuiswerkdagen 💪 Bijdrage aan een sportschoolabonnement 🚲 Aantrekkelijke secundaire arbeidsvoorwaarden zoals een fiets- en deviceregeling en vergoeding voor je thuiswerkplek Meer informatie? Voor vragen over de vacature neem je contact op met Laura Bijvoet via 06 11731254. Find Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/autoriteit-financiele-markten/senior-kwantitatief-econoom-kapitaalmarkten-amsterdam-350852",
       "source": "www.arbeitnow.com",
-      "posted_at": "1797576012",
-      "first_seen": "2026-12-18T13:46:48.128920+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-technical-seo-specialist-amsterdam-463968": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-technical-seo-specialist-amsterdam-463968",
-      "title": "Senior Technical SEO Specialist",
-      "company": "Vmlenterprisesolutions",
-      "location": "Amsterdam",
-      "description": "<div class=\"content-intro\"><h4><strong>Who We Are</strong></h4>\n<p>WPP Enterprise Solutions designs, builds, and operates the growth systems that competitive businesses rely on. In a world where Al is reshaping how companies drive growth, we lead clients in business transformation and marketing modernization, connecting strategy directly to execution. Our 12,000 experts in engineering and platforms, commerce, consulting, content transformation, CRM, and CX work within a unified global operating unit across 40+ markets. WPP Enterprise Solutions works alongside best-in-class partners including Adobe, AWS, Braze, Google, Microsoft, Salesforce, and Shopify, as well as innovators in AI, to deliver growth solutions tailored to the needs of our clients’ businesses. VML, part of WPP, supports WPP Enterprise Solutions by helping brands activate transformation through creativity and experience.</p></div><h3><strong>About the role</strong></h3>\n<p>WPP Enterprise Solutions in Amsterdam is the central hub for SEO and GEO expertise across the WPP network. From our team, we work with major national and international organisations on complex challenges across search, websites, digital platforms and AI-driven discovery.</p>\n<p>Our team currently consists of ten SEO and GEO specialists and is growing rapidly. We are therefore looking for a <strong>Senior Technical SEO Specialist</strong> to strengthen our technical capabilities.</p>\n<p>This is explicitly not a traditional SEO role with some technical SEO added on top. We are looking for someone who approaches SEO from a technical perspective. Someone who understands how websites, platforms, JavaScript frameworks, crawlers, rendering, APIs and search engines interact, and who can independently investigate and solve complex technical problems.</p>\n<p>You are comfortable working with SEO specialists, developers, solution architects, product teams and other technical stakeholders. You are able to go deep into the technology when needed, while also translating complex findings into clear priorities, recommendations and implementations for enterprise clients.</p>\n<h3><strong>What you will do</strong></h3>\n<p>As a Senior Technical SEO Specialist, you will be responsible for the technical quality and scalability of our SEO solutions. You will work on complex websites and digital ecosystems where standard SEO checklists are simply not enough.</p>\n<p><strong>Your responsibilities will include:</strong></p>\n<ul>\n<li>Conducting advanced technical SEO audits for large and complex websites, platforms and international domain structures.</li>\n<li>Analysing crawling, indexing and rendering to identify the root causes of technical SEO and indexation issues.</li>\n<li>Working with modern JavaScript frameworks and rendering architectures, including SSR, CSR, SSG and hybrid rendering.</li>\n<li>Analysing HTML, JavaScript, HTTP requests, response headers, status codes, redirects, canonicalisation and robots directives.</li>\n<li>Investigating and optimising crawl architecture, internal linking and information architecture for websites with hundreds of thousands or millions of URLs.</li>\n<li>Advising on complex technical challenges involving migrations, replatforming, URL structures, faceted navigation, pagination, internationalisation and hreflang.</li>\n<li>Performing log file analysis to understand how Googlebot and other crawlers interact with websites and to improve crawl efficiency.</li>\n<li>Developing scripts, tooling and automation that make recurring analyses faster, more reliable and more scalable.</li>\n<li>Reviewing technical solutions, specifications and implementations from an SEO perspective before they go live.</li>\n<li>Working closely with developers and engineering teams to translate SEO recommendations into clear technical requirements and tickets.</li>\n</ul>\n<h3><strong>The technical expertise we are looking for</strong></h3>\n<p>For this role, we are looking for someone whose technical capabilities go well beyond using standard SEO tools.</p>\n<p><strong>You have a strong understanding of:</strong></p>\n<ul>\n<li>HTML, CSS and JavaScript, and can independently analyse source code and identify technical issues.</li>\n<li>HTTP and web architecture, including requests and responses, status codes, caching, redirects, headers and CDN behaviour.</li>\n<li>JavaScript SEO and the implications of client-side and server-side rendering for crawling, rendering and indexing.</li>\n<li>Technical concepts such as SSR, CSR, SSG, hydration and dynamic rendering.</li>\n<li>Crawling and indexing, and how search engines technically process websites.</li>\n<li>txt, XML sitemaps, canonical tags, meta robots, X-Robots-Tag and other crawling and indexing directives.</li>\n<li>Structured data and Schema.org.</li>\n<li>Core Web Vitals and web performance.</li>\n<li>International websites, hreflang and complex multi-market architectures.</li>\n<li>Website and platform migrations.</li>\n<li>Crawl budget and scalable website architectures.</li>\n</ul>\n<p>You do not need to be a software engineer in every area. However, we do expect you to be comfortable reading code, manipulating data, working with APIs and building scripts or technical solutions when needed.</p>\n<h3>What seniority means to us</h3>\n<p>Being senior means more than being able to independently deliver a technical SEO audit.</p>\n<p>We expect you to be able to break down complex technical problems where there is no obvious answer. You combine experience, data and technical knowledge to define your own investigative approach and develop solutions that can realistically scale within enterprise organisations.</p>\n<h3>You will also:</h3>\n<ul>\n<li>Proactively improve the way we work, using tooling and AI to increase efficiency, quality and impact.</li>\n<li>Make significant improvements to our SEO guidelines, workflows and processes.</li>\n<li>Develop innovative solutions to complex SEO challenges, including algorithm changes, large-scale site architecture, crawling and automation.</li>\n<li>Build frameworks, templates, scripts and automations that can be adopted across multiple clients and projects.</li>\n<li>Independently develop new approaches for challenges where no standard solution exists.</li>\n<li>Think beyond what needs to change and consider how solutions can be technically and organisationally implemented at scale.</li>\n<li>Help other SEO specialists grow their technical capabilities.</li>\n</ul>\n<p>Act as a senior technical sparring partner for our clients.</p>\n<h3><strong>What&nbsp;you'll&nbsp;need:</strong></h3>\n<ul>\n<li>10+ years of experience in Technical SEO, with a strong track record of solving complex technical SEO challenges for large-scale, international and/or enterprise websites.</li>\n<li>Currently based in the Netherlands and able to work from our WPP office in Amsterdam.</li>\n<li>Deep technical knowledge of how modern websites are built, crawled, rendered and indexed, including strong expertise in HTML, JavaScript, HTTP, web architecture and rendering technologies.</li>\n<li>Strong experience working with <strong>l</strong>arge and complex website architectures, including crawling and indexation, faceted navigation, internationalisation, migrations, internal linking and crawl budget optimisation.</li>\n<li>Experience with Python and/or JavaScript for scripting and automation is highly desirable, as is experience with SQL, BigQuery or comparable data environments.</li>\n<li>A proven ability to turn complex technical findings into clear, actionable recommendations for developers, product teams, architects and senior stakeholders.</li>\n<li>Experience developing scalable frameworks, tooling, templates or automations that can be applied across multiple clients or projects.</li>\n<li>An eager and proactive mindset, with a strong interest in exploring how AI, automation, emerging search technologies and GEO can improve both our work and our clients' performance.</li>\n<li>Fluent in English. Dutch is highly desirable.</li>\n</ul>\n<h3><strong>What we offer:</strong>&nbsp;</h3>\n<p>We offer a competitive salary, a vibrant and collaborative&nbsp;culture&nbsp;and&nbsp;ample opportunities&nbsp;for professional growth.&nbsp;You'll&nbsp;be part of a global network of talent, working on projects that truly make an impact.&nbsp;<br>&nbsp;<br><strong>Our compensation:</strong>&nbsp;</p>\n<ul>\n<li>A gross annual salary range of 80,000€ - 95,000€, based on experience level.</li>\n<li>Hybrid working flexibility.</li>\n<li>Access to learning platforms .</li>\n<li>Wellbeing initiatives including mental health support programs and wellness activities.&nbsp;</li>\n<li>Employee discounts and access to WPP/VML global benefits ecosystem.&nbsp;</li>\n<li>Participation in team events, agency&nbsp;gatherings&nbsp;and cross-discipline workshops.&nbsp;</li>\n<li>At WPP ES, we believe in investing in people who build long-term value for our clients and their customers. Your growth is part of our growth.&nbsp;</li>\n</ul>\n<p>&nbsp;</p><div class=\"content-conclusion\"><h4><strong>About WPP</strong></h4>\n<p class=\"p1\">WPP is the trusted growth partner for the world’s leading brands. With exceptional talent, trusted data and intelligence and world-class partnerships – all united by our agentic marketing platform, WPP Open – we help clients navigate change, capture opportunity and deliver transformational growth. For more information, visit <a href=\"http://wpp.com/\"><span class=\"s1\">WPP.com</span></a><span class=\"s2\">.</span></p>\n<p><span class=\"normaltextrun\"><span lang=\"EN-GB\">WPP (VML/WPP Enterprise Solutions) is an equal opportunity employer and considers applicants for all positions without discrimination or regard to characteristics. We are committed to fostering a culture of respect in which everyone feels they belong and has the same opportunities to progress in their careers.</span></span><span class=\"scxw176048299\"><span lang=\"EN-GB\">&nbsp;</span></span></p>\n<p>When you click \"Submit Application\", this will send any information you add below to WPP (VML/WPP Enterprise Solutions). Before you do this, we think it's a good idea to read through our <a href=\"https://www.vml.com/recruitment-privacy-policy\">Recruitment Privacy Policy</a>. California residents should read our&nbsp;<a href=\"https://www.vml.com/california-recruitment-privacy-notice\">California Recruitment Privacy Notice</a>. This explains what we do with your personal data when you apply for a role with us, and, how you can update the information you have provided us with or how to remove it.</p></div> Find more English Speaking Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vmlenterprisesolutions/senior-technical-seo-specialist-amsterdam-463968",
-      "source": "www.arbeitnow.com",
-      "posted_at": "1797587720",
-      "first_seen": "2026-12-18T13:46:48.128920+00:00",
-      "last_seen": "2026-12-18T13:46:48.128920+00:00",
+      "posted_at": "1797651086",
+      "first_seen": "2026-12-19T13:05:14.171481+00:00",
+      "last_seen": "2026-12-19T13:05:14.171481+00:00",
       "analysis": {}
     }
   }
