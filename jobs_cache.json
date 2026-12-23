@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:56:13.962641+00:00",
+  "updated_at": "2026-12-23T14:46:49.323423+00:00",
   "jobs": {
     "7175503": {
       "id": "7175503",
@@ -11,7 +11,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "7942731": {
@@ -24,7 +24,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8656202002": {
@@ -37,7 +37,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T03:59:48-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "7996955": {
@@ -50,7 +50,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "7788552003": {
@@ -63,7 +63,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "7548628003": {
@@ -76,7 +76,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:31:08-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "7539051003": {
@@ -89,7 +89,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:30:38-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "7784638003": {
@@ -102,7 +102,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8704662002": {
@@ -115,7 +115,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T08:51:48-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8755487002": {
@@ -128,7 +128,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8245625": {
@@ -141,7 +141,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-10-19T03:20:26-04:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8836789002": {
@@ -154,7 +154,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T11:28:55-05:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8881592002": {
@@ -167,7 +167,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-10T13:33:35.104582+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8870159002": {
@@ -180,20 +180,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:21:15-05:00",
       "first_seen": "2026-10-15T12:38:08.369853+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
-      "analysis": {}
-    },
-    "8288674": {
-      "id": "8288674",
-      "title": "Senior Machine Learning Engineer - AML Tech",
-      "company": "Adyen",
-      "location": "Amsterdam",
-      "description": "<p><strong>This is Adyen</strong></p>\n<p>At Adyen, we’re engineered for ambition. We empower our teams with the culture and support they need to own their careers. The people of Adyen are motivated problem-solvers who tackle unique technical challenges at scale, delivering innovative and ethical solutions to help businesses achieve their ambitions faster.</p>\n<p>For our teams, we create an environment with opportunities for our people to succeed, backed by the culture and support to ensure they are enabled to truly own their careers. We are motivated individuals who tackle unique technical challenges at scale and solve them as a team. Together, we deliver innovative and ethical solutions that help businesses achieve their ambitions faster.</p>\n<p><strong>Senior Machine Learning Engineer</strong><strong><br></strong><strong><br></strong>Adyen is looking for a Senior Machine Learning Engineer to join our Anti-Money Laundering team in Amsterdam, someone with experience of building and operating robust machine learning systems at scale in production environments.&nbsp;</p>\n<p>The Anti-Money Laundering team processes a massive transaction volume (over 800B euro in H1 2026) to detect complex financial crime and cover a wide range of customer risks. We currently run a hybrid stack of business rules and machine learning models, with a clear mission to systematically reduce our dependence on static rules and transition to a modern, model-first detection engine.</p>\n<p><strong>In this role, you will:&nbsp;</strong></p>\n<ul>\n<li>Develop and maintain production ML pipelines for data ingestion, training, validation, and deployment</li>\n<li>Help us upgrade an existing rules-heavy system to a modern automated AI/ML engine</li>\n<li>Collaborate with data engineers and data analysts to develop best in class Fintech models</li>\n<li>Collaborate with operations and compliance teams to ensure Adyen’s models operate worldwide without a hitch</li>\n<li>Tackle difficult technical challenges like extreme class imbalance and incomplete ground truth</li>\n<li>Support and encourage good engineering practices</li>\n</ul>\n<p><strong>Who You Are:</strong></p>\n<ul>\n<li>You have 7+ years of experience as an engineer working in the machine learning domain;</li>\n<li>You are a strong Python programmer;</li>\n<li>You have experience with the full machine learning model lifecycle in production flows;</li>\n<li>You have experience leveraging big data to create the pipelines needed to feed the models with appropriate data;</li>\n<li>You have a strong understanding of good software engineering practices as well as data engineering and MLOps principles;</li>\n<li>You have knowledge of data science, statistics and machine learning techniques;</li>\n<li>You have strong familiarity with the standard data science toolkit in python, such as (py)spark, (Trino) SQL, Tensorflow, PyTorch, XGBoost/LightGBM, Pandas, MLFlow or similar MLOps frameworks, and Airflow;</li>\n<li>You have knowledge/experience of working with ML infrastructure components with tools such as k8s, docker, airflow, argo-workflows, prometheus, grafana</li>\n<li>You have an experimental mindset with a launch fast and iterate mentality;</li>\n<li>You proactively take the lead in projects, from ideation to deployment. You have experience working with a wide range of stakeholders and can clearly communicate complex outcomes over a wide range of audiences.</li>\n</ul>\n<p><strong>Nice to Have:</strong></p>\n<ul>\n<li>Deep PySpark expertise&nbsp;</li>\n<li>Finance domain experience</li>\n<li>Worked with extremely unbalanced data</li>\n<li>Production LLM experience</li>\n</ul>\n<p><strong>Our Diversity, Equity and Inclusion commitments</strong></p>\n<p>Our unique approach is a product of our diverse perspectives. This diversity of backgrounds and cultures is essential in helping us maintain our momentum. Our business and technical challenges are unique, and we need as many different voices as possible to join us in solving them - voices like yours. No matter who you are or where you’re from, we welcome you to be your true self at Adyen.&nbsp;</p>\n<p>Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!</p>\n<p><strong>What’s next?</strong></p>\n<p>Ensuring a smooth and enjoyable candidate experience is critical for us. We aim to get back to you regarding your application within 5 business days. Our interview process tends to take about 4 weeks to complete, but may fluctuate depending on the role. <a href=\"https://careers.adyen.com/how-we-hire\">Learn more about our hiring process here</a>. Don’t be afraid to let us know if you need more flexibility.</p>\n<p>This is a full-time position based in our Amsterdam office, and it requires relocation if you are currently living outside of the Netherlands.</p>",
-      "url": "https://job-boards.greenhouse.io/adyen/jobs/8288674",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-17T07:42:41-05:00",
-      "first_seen": "2026-10-16T12:17:17.571407+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8895472002": {
@@ -206,7 +193,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:24:57-05:00",
       "first_seen": "2026-10-19T14:35:07.152630+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8885043002": {
@@ -219,7 +206,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:23:31-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8902111002": {
@@ -232,7 +219,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8324146": {
@@ -245,7 +232,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-30T04:04:08-05:00",
       "first_seen": "2026-10-26T14:08:33.492248+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8916552002": {
@@ -258,7 +245,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:30:12-05:00",
       "first_seen": "2026-10-27T13:09:29.677923+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8327098": {
@@ -271,7 +258,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-04T06:56:40-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8023162": {
@@ -284,7 +271,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8324610": {
@@ -297,7 +284,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T14:47:25-05:00",
       "first_seen": "2026-10-30T13:59:58.209562+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8237635": {
@@ -310,7 +297,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8345848": {
@@ -323,7 +310,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T09:28:14-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8237633": {
@@ -336,7 +323,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8927390002": {
@@ -349,7 +336,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:33:47-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8156100": {
@@ -362,7 +349,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-04T15:21:08.367223+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8018513": {
@@ -373,9 +360,9 @@
       "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\">\n<div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa=\"message-text\">\n<div class=\"p-block_kit_renderer\" data-qa=\"block-kit-renderer\">\n<div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\">\n<div class=\"p-rich_text_block\">\n<div class=\"p-rich_text_section\">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=\"c-link\" href=\"http://www.redditinc.com/\" target=\"_blank\" data-stringify-link=\"http://redditinc.com\" data-sk=\"tooltip_parent\">www.redditinc.com</a>.</div>\n</div>\n</div>\n</div>\n</div>\n</div></div><p><strong>Location: </strong>Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remotely from anywhere in the UK or the Netherlands.</p>\n<p>The <strong>Ads Foundational Representations (AFR)</strong> team develops signals and representations of Reddit’s core entities (ads, posts, users, and so on), capturing the semantic, contextual, and behavioral information that Reddit Ads needs. We work on building embeddings to understand content and users' interests based on the content they engage with.&nbsp;</p>\n<p>Our team has the potential to highlight one of Reddit's biggest differentiators: genuinely curated, high-quality, extremely relevant, and daily updated organic content. We are a Machine Learning/Data heavy team with a focus on the following areas:</p>\n<ul>\n<li><strong>Multimodal &amp; Content Embeddings</strong> - Make sense of organic (posts, comments, subreddits) and promoted (ads, shopping products, their landing pages) text and media content by embedding them into a shared space.&nbsp;</li>\n<li><strong>Contextual and Behavioral Relevance </strong>- Working with Product &amp; Data Science, establishing definitions of what ads are relevant to users and the content we show them next to, building metrics and fine-tuning embeddings to better reflect relevance.</li>\n<li><strong>Knowledge Graph Embeddings - </strong>Building representations for the Knowledge graph entities, e.g., intellectual properties/brands, to be used for high-precision targeting &amp; business insights.&nbsp;</li>\n<li><strong>User Intent Modeling -</strong> Leveraging various techniques to introduce user representations based on the content they interact with: batch &amp; real-time sequence modeling, LLM summarization, etc.&nbsp;</li>\n<li><strong>LLM-based Representations</strong> - Leveraging LLMs, VLMs, and foundational models to build complex representations of Reddit entities that improve ranking outcomes</li>\n</ul>\n<p>The signals and features we create become a key piece in the Ads Delivery funnel, from targeting to the auction, as well as the Business Insights product and other advertiser-facing products such as Creative generation and optimization.</p>\n<p>As a <strong>Staff ML Engineer</strong>, you’ll be in charge of setting the technical direction of multiple pillars the team owns. You will lead cross-functional ML projects end to end - from high-level business gap analysis to engineering execution.&nbsp;</p>\n<p>Roughly 50% of your time will be spent on technical leadership and mentorship (driving strategy &amp; designs, cross-functional collaboration, raising the quality bar), another 50% being individual hands-on work (data analysis &amp; engineering, modeling &amp; automation).&nbsp;&nbsp;</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Providing technical leadership and mentorship to MLEs in the team: driving designs &amp; their review, establishing best practices in analysis, modeling and engineering, keeping the bar high.&nbsp;</li>\n<li>Working closely with team/org leadership developing technical strategy for content-based embeddings &amp; relevance for Ads.</li>\n<li>Developing new or iterating on existing embedding models for advertising use cases, ranging from aggregation pipelines to two-tower architectures and sequence models.&nbsp;&nbsp;</li>\n<li>Working with local and 3rd-party LLMs/VLMs: extract representations, develop evaluation methodologies, prompt tune and fine-tune large models to build state-of-the-art embeddings.&nbsp;</li>\n<li>Building data processing and inference pipelines for the models we develop.&nbsp;</li>\n<li>Qualitative and quantitative evaluation of the various features we develop, end-to-end experimentation from internal benchmarks to downstream recommender system offline metrics to online experiments.&nbsp;</li>\n<li>Ensuring the reliability, scalability, and performance of the ML systems by writing automated tests, monitoring performance, and implementing best practices for model management.</li>\n<li>Participating in modeling and coding reviews: You will review work by other team members and provide feedback to ensure that it meets the team's standards for quality and performance.</li>\n<li>Collaborating with cross-functional teams to understand business requirements and translate them into technical solutions.</li>\n</ul>\n<p><strong>Required Qualifications:</strong></p>\n<ul>\n<li>7+ years of hands-on experience with the full lifecycle of designing, training, evaluating, testing, and deploying industry-level models.</li>\n<li>Demonstrated Staff-level technical leadership: mentoring engineers, driving standards and bar raising, leading complex cross-functional projects: from requirements, design to cross-team/functional alignment and execution without direct people-management authority.&nbsp;</li>\n<li>Excellent communication skills, with the ability to translate complex technical concepts to different audiences, both verbally and in writing.&nbsp;</li>\n<li>Strong track record of working on content rich NLP/CV problems at scale, and using embeddings as a tool to solve them.&nbsp;</li>\n<li>Established data-driven approach for ML system development. Excitement about working with data and readiness to look behind the metric numbers.&nbsp;</li>\n<li>Familiarity with the Ads domain and/or Search/Recommender systems.</li>\n<li>Experience with mainstream DL frameworks: PyTorch or TensorFlow.</li>\n</ul>\n<p><strong>Preferred Qualifications:</strong></p>\n<ul>\n<li>Experience with our stack (Python, Pytorch, Airflow, BigQuery, Ray, k8s, kafka, GCP)</li>\n<li>Tech leadership experience: mentoring junior engineers and leading complex projects.&nbsp;</li>\n<li>Hands-on experience with using/fine-tuning/building LLMs.</li>\n</ul>\n<p><strong>Benefits:</strong></p>\n<ul>\n<li>Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>\n<li>Family Planning Support&nbsp;</li>\n<li>Gender-Affirming Care</li>\n<li>Mental Health &amp; Coaching Benefits</li>\n<li>Group Personal Pension Scheme with Employer match</li>\n<li>Private Medical and Dental Scheme</li>\n<li>Employer-Funded Life Insurance &amp; Income Protection</li>\n<li>Bike to Work scheme</li>\n<li>Flexible Vacation &amp; Paid Volunteer Time Off</li>\n<li>Generous Paid Parental Leave</li>\n<li>Parental Leave Coaching &amp; Return-to-Work Support</li>\n<li>Access to Fitness &amp; Wellness Programs</li>\n</ul>\n<p>&nbsp;</p><div class=\"content-conclusion\"><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>\n<p><span style=\"font-weight: 400;\">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=\"https://redditinc.com/policies/candidate-privacy-policy\">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>\n<p><em><span style=\"font-weight: 400;\">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8018513",
       "source": "Greenhouse",
-      "posted_at": "2026-12-15T17:13:46-05:00",
+      "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8018517": {
@@ -386,9 +373,9 @@
       "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\">\n<div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa=\"message-text\">\n<div class=\"p-block_kit_renderer\" data-qa=\"block-kit-renderer\">\n<div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\">\n<div class=\"p-rich_text_block\">\n<div class=\"p-rich_text_section\">Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit <a class=\"c-link\" href=\"http://www.redditinc.com/\" target=\"_blank\" data-stringify-link=\"http://redditinc.com\" data-sk=\"tooltip_parent\">www.redditinc.com</a>.</div>\n</div>\n</div>\n</div>\n</div>\n</div></div><p><strong>Location: </strong>Reddit has a flexible first workforce. Don't live near our office? No worries: you can work remotely from anywhere in the UK or the Netherlands.</p>\n<p>The <strong>Ads Foundational Representations (AFR)</strong> team develops signals and representations of Reddit’s core entities (ads, posts, users, and so on), capturing the semantic, contextual, and behavioral information that Reddit Ads needs. We work on building embeddings to understand content and users' interests based on the content they engage with.&nbsp;</p>\n<p>Our team has the potential to highlight one of Reddit's biggest differentiators: genuinely curated, high-quality, extremely relevant, and daily updated organic content. We are a Machine Learning/Data heavy team with a focus on the following areas:</p>\n<ul>\n<li><strong>Multimodal &amp; Content Embeddings</strong> - Make sense of organic (posts, comments, subreddits) and promoted (ads, shopping products, their landing pages) text and media content by embedding them into a shared space.&nbsp;</li>\n<li><strong>Contextual and Behavioral Relevance </strong>- Working with Product &amp; Data Science, establishing definitions of what ads are relevant to users and the content we show them next to, building metrics and fine-tuning embeddings to better reflect relevance.</li>\n<li><strong>Knowledge Graph Embeddings - </strong>Building representations for the Knowledge graph entities, e.g., intellectual properties/brands, to be used for high-precision targeting &amp; business insights.&nbsp;</li>\n<li><strong>User Intent Modeling -</strong> Leveraging various techniques to introduce user representations based on the content they interact with: batch &amp; real-time sequence modeling, LLM summarization, etc.&nbsp;</li>\n<li><strong>LLM-based Representations</strong> - Leveraging LLMs, VLMs, and foundational models to build complex representations of Reddit entities that improve ranking outcomes</li>\n</ul>\n<p>The signals and features we create become a key piece in the Ads Delivery funnel, from targeting to the auction, as well as the Business Insights product and other advertiser-facing products such as Creative generation and optimization.</p>\n<p>As a <strong>Staff ML Engineer</strong>, you’ll be in charge of setting the technical direction of multiple pillars the team owns. You will lead cross-functional ML projects end to end - from high-level business gap analysis to engineering execution.&nbsp;</p>\n<p>Roughly 50% of your time will be spent on technical leadership and mentorship (driving strategy &amp; designs, cross-functional collaboration, raising the quality bar), another 50% being individual hands-on work (data analysis &amp; engineering, modeling &amp; automation).&nbsp;&nbsp;</p>\n<p><strong>Responsibilities</strong></p>\n<ul>\n<li>Providing technical leadership and mentorship to MLEs in the team: driving designs &amp; their review, establishing best practices in analysis, modeling and engineering, keeping the bar high.&nbsp;</li>\n<li>Working closely with team/org leadership developing technical strategy for content-based embeddings &amp; relevance for Ads.</li>\n<li>Developing new or iterating on existing embedding models for advertising use cases, ranging from aggregation pipelines to two-tower architectures and sequence models.&nbsp;&nbsp;</li>\n<li>Working with local and 3rd-party LLMs/VLMs: extract representations, develop evaluation methodologies, prompt tune and fine-tune large models to build state-of-the-art embeddings.&nbsp;</li>\n<li>Building data processing and inference pipelines for the models we develop.&nbsp;</li>\n<li>Qualitative and quantitative evaluation of the various features we develop, end-to-end experimentation from internal benchmarks to downstream recommender system offline metrics to online experiments.&nbsp;</li>\n<li>Ensuring the reliability, scalability, and performance of the ML systems by writing automated tests, monitoring performance, and implementing best practices for model management.</li>\n<li>Participating in modeling and coding reviews: You will review work by other team members and provide feedback to ensure that it meets the team's standards for quality and performance.</li>\n<li>Collaborating with cross-functional teams to understand business requirements and translate them into technical solutions.</li>\n</ul>\n<p><strong>Required Qualifications:</strong></p>\n<ul>\n<li>7+ years of hands-on experience with the full lifecycle of designing, training, evaluating, testing, and deploying industry-level models.</li>\n<li>Demonstrated Staff-level technical leadership: mentoring engineers, driving standards and bar raising, leading complex cross-functional projects: from requirements, design to cross-team/functional alignment and execution without direct people-management authority.&nbsp;</li>\n<li>Excellent communication skills, with the ability to translate complex technical concepts to different audiences, both verbally and in writing.&nbsp;</li>\n<li>Strong track record of working on content rich NLP/CV problems at scale, and using embeddings as a tool to solve them.&nbsp;</li>\n<li>Established data-driven approach for ML system development. Excitement about working with data and readiness to look behind the metric numbers.&nbsp;</li>\n<li>Familiarity with the Ads domain and/or Search/Recommender systems.</li>\n<li>Experience with mainstream DL frameworks: PyTorch or TensorFlow.</li>\n</ul>\n<p><strong>Preferred Qualifications:</strong></p>\n<ul>\n<li>Experience with our stack (Python, Pytorch, Airflow, BigQuery, Ray, k8s, kafka, GCP)</li>\n<li>Tech leadership experience: mentoring junior engineers and leading complex projects.&nbsp;</li>\n<li>Hands-on experience with using/fine-tuning/building LLMs.</li>\n</ul>\n<p><strong>Benefits:</strong></p>\n<ul>\n<li>Global Benefit programs that fit your lifestyle, from workspace to professional development to caregiving support</li>\n<li>Family Planning Support&nbsp;</li>\n<li>Gender-Affirming Care</li>\n<li>Mental Health &amp; Coaching Benefits</li>\n<li>Private Pension plan with Employer matching</li>\n<li>Employer-Funded Health Insurance for Employees, with Contributions toward Dependent Coverage</li>\n<li>Life, Disability &amp; Accident Coverage</li>\n<li>Flexible Vacation &amp; Paid Volunteer Time Off</li>\n<li>Generous Paid Parental Leave</li>\n<li>Parental Leave Coaching &amp; Return-to-Work Support</li>\n<li>Access to Fitness &amp; Wellness Programs</li>\n</ul><div class=\"content-conclusion\"><p>In select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.</p>\n<p><span style=\"font-weight: 400;\">During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable.&nbsp; We will not sell your personal information or disclose it to any third party for their marketing purposes.&nbsp; We will delete any recording of your interview promptly after making a hiring decision.&nbsp; For more information about how we will handle your personal information, including our retention of it, please refer to our <a href=\"https://redditinc.com/policies/candidate-privacy-policy\">Candidate Privacy Policy for Potential Employees and Contractors</a>.</span></p>\n<p><em><span style=\"font-weight: 400;\">Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve.&nbsp; Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.</span></em></p></div>",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8018517",
       "source": "Greenhouse",
-      "posted_at": "2026-12-15T17:14:20-05:00",
+      "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "7996584": {
@@ -401,7 +388,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T06:25:32-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8937275002": {
@@ -412,9 +399,9 @@
       "description": "<div class=\"content-intro\"><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.</p>\n<p>The same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values&nbsp;and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. <a href=\"https://www.youtube.com/watch?v=OuZIb5zszQI\">Co-create the future with us</a> as we build technology that transforms how the world develops software.</p>\n<p>*<em>Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.</em></p></div><h2><strong>An overview of this role</strong></h2>\n<p>As a senior researcher in GitLab's Threat Research group, you'll turn emerging security threats into protection for GitLab customers. You'll lead your own research projects, taking ideas from the first question to a working proof of concept, deploying it, and analyzing the results. You'll also keep the detection systems you build running in production.</p>\n<p>Artificial intelligence (AI) is central to how we work. We build agentic workflows for research, analysis, and detection, and use AI tools every day to move faster. This is a full-stack research role: you'll combine an adversarial mindset with the software engineering skills to build and operate the systems behind your work.</p>\n<h2><strong>What you’ll do</strong></h2>\n<ul>\n<li>Lead your own research projects, from the first idea to the published result.</li>\n<li>Research new attack surfaces and threat vectors, including AI coding agents, agent plugins, and package ecosystems.</li>\n<li>Find and responsibly disclose vulnerabilities in open source projects and developer tools.</li>\n<li>Analyze supply chain incidents and events.</li>\n<li>Build AI-powered workflows and agents that automate research, analysis, and detection.</li>\n<li>Build and maintain the cloud-based systems behind our detection and advisory work.</li>\n<li>Improve the quality and coverage of our vulnerability and malware advisories.</li>\n<li>Write up your findings as blog posts and present them at conferences.</li>\n</ul>\n<h2><strong>What you’ll bring</strong></h2>\n<ul>\n<li>Hands-on security experience in research, malware analysis, penetration testing, or security tooling, with published findings such as Common Vulnerabilities and Exposures (CVE) records, responsible disclosures, blog posts, or talks.</li>\n<li>Experience researching AI agents, large language model (LLM) applications, or Model Context Protocol (MCP) servers, and using AI in real work through LLM application programming interfaces (APIs) or agent frameworks such as LangChain, LangGraph, or agent software development kits (SDKs).</li>\n<li>The ability to build systems and assess how to break them, with strong Go or Python skills and practices including testing, code review, continuous integration and continuous delivery (CI/CD), and maintainable code.</li>\n<li>Experience deploying and running production services on a public cloud.</li>\n<li>An understanding of package ecosystems and supply chain attacks, informed by current security and AI industry trends.</li>\n<li>The ability to map attack vectors, explain trade-offs, and use data to move experiments forward while balancing quality, speed, and customer outcomes.</li>\n<li>Clear writing that explains findings to both engineers and a general audience.</li>\n<li>Helpful but not required: Google Cloud Platform (GCP) experience, infrastructure as code with Terraform or OpenTofu, databases or data pipelines at scale, and reverse engineering.</li>\n</ul>\n<p>You don't need deep knowledge of compilers or static application security testing (SAST) engines. A high-level understanding is enough.</p>\n<p>You don't have to match every listed requirement exactly to be considered. If you're excited about this role, we encourage you to apply.</p>\n<h2><strong>About the team</strong></h2>\n<p>The Threat Research group at GitLab researches security threats as they emerge and turns what we learn into protection for GitLab customers. We maintain the <a href=\"https://advisories.gitlab.com\">GitLab Advisory Database</a>, which powers GitLab's dependency scanning. We also build detection capabilities, do original vulnerability research, and publish what we find. Recent work includes the <a href=\"https://about.gitlab.com/blog/gitlab-discovers-widespread-npm-supply-chain-attack/\">Shai-Hulud npm worm</a> and a <a href=\"https://about.gitlab.com/blog/critical-rce-in-serena/\">critical RCE in Serena</a>, a popular MCP coding agent. More on the <a href=\"https://about.gitlab.com/blog/categories/security-labs/\">Security Labs blog</a>.</p>\n<div class=\"c-message_actions__container c-message__actions\">&nbsp;</div>\n<div class=\"c-message_actions__container c-message__actions\">&nbsp;</div>\n<div><span style=\"font-size: xx-small;\"><span style=\"color: white;\">Remote-Global</span></span></div><div class=\"content-conclusion\"><h4><strong>How GitLab Supports Full-Time Employees</strong></h4>\n<ul>\n<li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/\">Benefits to support your health, finances, and well-being</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/people-group/time-off-and-absence/time-off-types/#flexible-paid-time-off-pto\">Flexible Paid Time Off&nbsp;</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/company/culture/inclusion/tmrg-tmag/\">Team Member Resource Groups</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/total-rewards/stock-options/\">Equity Compensation &amp; Employee Stock Purchase Plan</a></li>\n<li><a href=\"https://handbook.gitlab.com/handbook/people-group/learning-and-development/growth-and-development/\">Growth and Development Fund</a></li>\n<li><a href=\"https://about.gitlab.com/handbook/total-rewards/benefits/general-and-entity-benefits/#parental-leave\">Parental Leave</a>&nbsp;</li>\n</ul>\n<p>Please note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from <a href=\"https://about.gitlab.com/company/culture/inclusion/#examples-of-select-underrepresented-groups\">underrepresented groups</a> are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.</p>\n<hr>\n<p><strong>Country Hiring Guidelines: </strong>GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.&nbsp;&nbsp;</p>\n<p><strong>Privacy Policy: </strong>Please review our <a href=\"https://handbook.gitlab.com/handbook/hiring/candidate-faq/recruitment-privacy-policy/\" target=\"_blank\">Recruitment Privacy Policy.</a> Your privacy is important to us.</p>\n<p>GitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#equal-employment-opportunity-policy\" target=\"_blank\">GitLab’s EEO Policy</a>&nbsp;and&nbsp;<a href=\"https://about.gitlab.com/handbook/labor-and-employment-notices/#eeoc-us-equal-employment-opportunity-commission-notices\" target=\"_blank\">EEO is the Law</a>. If you have a disability or special need that requires&nbsp;<a href=\"https://about.gitlab.com/handbook/people-policies/inc-usa/#reasonable-accommodation\" target=\"_blank\">accommodation</a>, please let us know during the&nbsp;<a href=\"https://about.gitlab.com/handbook/hiring/interviewing/#adjustments-to-our-interview-process\" target=\"_blank\">recruiting process</a>.</p></div>",
       "url": "https://job-boards.greenhouse.io/gitlab/jobs/8937275002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-21T12:32:48-05:00",
+      "posted_at": "2026-12-22T11:46:51-05:00",
       "first_seen": "2026-11-24T18:50:30.068222+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8419310": {
@@ -427,7 +414,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T09:28:14-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8963908002": {
@@ -440,7 +427,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8963925002": {
@@ -453,7 +440,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8965091002": {
@@ -466,7 +453,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T04:48:56-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8965086002": {
@@ -479,7 +466,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8965088002": {
@@ -492,7 +479,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8958318002": {
@@ -505,7 +492,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:40:40-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8229886003": {
@@ -518,7 +505,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T02:17:44-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8229893003": {
@@ -531,7 +518,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T02:17:46-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8960960002": {
@@ -544,7 +531,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:41:05-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8331328": {
@@ -557,7 +544,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "8990212002": {
@@ -570,7 +557,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T04:18:53-05:00",
       "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
     "6919020": {
@@ -583,46 +570,33 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T08:02:05-05:00",
       "first_seen": "2026-12-22T14:56:13.962641+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
-    "8980584002": {
-      "id": "8980584002",
-      "title": "Sr. Solutions Architect",
-      "company": "Databricks",
-      "location": "London, United Kingdom",
-      "description": "<p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adoption. You will own frontline customer relationships and work with your Account Executive to develop technical strategies that expand platform usage.</p>\n<p><strong>The Impact You Will Have</strong></p>\n<ul>\n<li>Independently lead technical discovery and solution design for customer workloads spanning data engineering, analytics, and machine learning</li>\n<li>Build and deliver compelling proofs-of-concept and live demos on the Databricks Platform that drive technical wins</li>\n<li>Own frontline technical relationships with customer engineers, data teams, and technical leads</li>\n<li>Develop account-level technical strategies in partnership with your Account Executive to grow platform consumption</li>\n<li>Navigate competitive landscapes by articulating Databricks differentiation through hands-on demonstrations</li>\n<li>Contribute reusable technical assets (notebooks, solution accelerators, reference architectures) to the broader SA community</li>\n</ul>\n<p><strong>What We Look For</strong></p>\n<ul>\n<li>4+ years in data engineering, solutions architecture, technical pre-sales, or a hands-on consulting role</li>\n<li>Proficient in Python and SQL with demonstrated ability to debug, optimize, and write production-quality code — live coding is a required interview stage</li>\n<li>Hands-on experience designing and implementing data solutions on at least one public cloud platform (AWS, Azure, or GCP)</li>\n<li>Working knowledge of distributed data systems: Apache Spark™, Delta Lake, or equivalent (Hadoop, Kafka, Flink)</li>\n<li>Experience leading technical customer conversations — discovery, whiteboarding, architecture reviews</li>\n<li>Familiarity with one or more: data engineering (ETL/ELT, medallion architecture, streaming), data science/ML (model training, MLOps), or SQL analytics</li>\n<li>Strong presentation and demo skills — you will build and present a live solution during the interview</li>\n<li>Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)</li>\n</ul>\n<p><strong>Nice to Have:</strong></p>\n<ul>\n<li>Databricks certification or experience with the Databricks Platform</li>\n<li>Experience with Unity Catalog, Lakeflow Spark Declarative Pipelines, or MLflow</li>\n<li>Background at a data/AI company, cloud provider, or technical consulting firm</li>\n</ul>\n<p><strong>Interview Process:</strong> Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Live Coding Assessment → Build, Demo, Pitch! Presentation → Reference Check</p>\n<p><strong>Requisition:</strong> FEQ128R143</p><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p>\n<p><span style=\"font-family: arial, sans-serif;\">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p>\n<p><strong>Our Commitment to Diversity and Inclusion</strong></p>\n<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>\n<p><strong>Compliance</strong></p>\n<p><strong><span style=\"font-weight: 400;\">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div>",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-22T03:41:36-05:00",
-      "first_seen": "2026-12-22T14:56:13.962641+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.co.uk/jobs/companies/databricks/sr-solutions-architect-london-52034": {
-      "id": "https://www.arbeitnow.co.uk/jobs/companies/databricks/sr-solutions-architect-london-52034",
-      "title": "Sr. Solutions Architect",
-      "company": "databricks",
-      "location": "London",
-      "description": "<p>As a Sr. Solutions Engineer, you will independently lead technical engagements for customers, owning discovery, solution design, and platform demonstrations. You are a builder who can code, architect, and present—combining technical depth with customer-facing skills to drive Databricks adoption. You will own frontline customer relationships and work with your Account Executive to develop technical strategies that expand platform usage.</p>\n<p><strong>The Impact You Will Have</strong></p>\n<ul>\n<li>Independently lead technical discovery and solution design for customer workloads spanning data engineering, analytics, and machine learning</li>\n<li>Build and deliver compelling proofs-of-concept and live demos on the Databricks Platform that drive technical wins</li>\n<li>Own frontline technical relationships with customer engineers, data teams, and technical leads</li>\n<li>Develop account-level technical strategies in partnership with your Account Executive to grow platform consumption</li>\n<li>Navigate competitive landscapes by articulating Databricks differentiation through hands-on demonstrations</li>\n<li>Contribute reusable technical assets (notebooks, solution accelerators, reference architectures) to the broader SA community</li>\n</ul>\n<p><strong>What We Look For</strong></p>\n<ul>\n<li>4+ years in data engineering, solutions architecture, technical pre-sales, or a hands-on consulting role</li>\n<li>Proficient in Python and SQL with demonstrated ability to debug, optimize, and write production-quality code — live coding is a required interview stage</li>\n<li>Hands-on experience designing and implementing data solutions on at least one public cloud platform (AWS, Azure, or GCP)</li>\n<li>Working knowledge of distributed data systems: Apache Spark™, Delta Lake, or equivalent (Hadoop, Kafka, Flink)</li>\n<li>Experience leading technical customer conversations — discovery, whiteboarding, architecture reviews</li>\n<li>Familiarity with one or more: data engineering (ETL/ELT, medallion architecture, streaming), data science/ML (model training, MLOps), or SQL analytics</li>\n<li>Strong presentation and demo skills — you will build and present a live solution during the interview</li>\n<li>Bachelor's or Master's degree in Computer Science, Engineering, or a quantitative discipline (or equivalent experience)</li>\n</ul>\n<p><strong>Nice to Have:</strong></p>\n<ul>\n<li>Databricks certification or experience with the Databricks Platform</li>\n<li>Experience with Unity Catalog, Lakeflow Spark Declarative Pipelines, or MLflow</li>\n<li>Background at a data/AI company, cloud provider, or technical consulting firm</li>\n</ul>\n<p><strong>Interview Process:</strong> Recruiter Screen → Hiring Manager Screen → Design and Architecture Interview → Live Coding Assessment → Build, Demo, Pitch! Presentation → Reference Check</p>\n<p><strong>Requisition:</strong> FEQ128R143</p><div class=\"content-conclusion\"><p><strong>About Databricks</strong></p>\n<p><span style=\"font-family: arial, sans-serif;\">Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&amp;T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on <a href=\"https://www.linkedin.com/company/databricks\">LinkedIn</a>, <a href=\"https://x.com/databricks\">X</a>, <a href=\"https://www.youtube.com/@Databricks\">YouTube</a>, and <a href=\"https://www.instagram.com/databricksinc/?hl=en\">Instagram</a>.<br><br><strong>Benefits<br><br></strong></span>At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click <a href=\"https://docs.google.com/document/d/154un3e8Xav4BceOSlcYFZRGEuQI54xMxVydRwQn54eQ/edit?usp=sharing\">here</a>.<br><br></p>\n<p><strong>Our Commitment to Diversity and Inclusion</strong></p>\n<p>At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics.</p>\n<p><strong>Compliance</strong></p>\n<p><strong><span style=\"font-weight: 400;\">If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.</span></strong></p></div> Find Jobs in United Kingdom on Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/databricks/sr-solutions-architect-london-52034",
+    "https://www.arbeitnow.co.uk/jobs/companies/midnite/engineering-lead-martech-united-kingdom-302599": {
+      "id": "https://www.arbeitnow.co.uk/jobs/companies/midnite/engineering-lead-martech-united-kingdom-302599",
+      "title": "Engineering Lead - MarTech",
+      "company": "Midnite",
+      "location": "United Kingdom",
+      "description": "🚀 Why Midnite? Midnite is a next-generation sports betting and gaming platform built for a new wave of players. We combine sharp product thinking, bold brand, and fast execution to create experiences that feel modern, intuitive, and built for how people actually play today. Over 400,000 players have already made the move, and we’re only just getting started. We’re a high-performance team operating at pace. High ownership. Constant iteration. No hiding behind processes. We move quickly, test relentlessly, and turn ambitious ideas into real impact. If you’re driven, creative, and thrive in fast-moving environments where you can shape meaningful outcomes - keep reading. Built Different. 👀 The Role Title: Engineering Lead - MarTech Team: Engineering, working day to day with Product (MarTech), CRM and Growth Marketing Location: Remote, United Kingdom We're looking for our first dedicated MarTech engineer: someone who'll become the go-to person in engineering for everything that connects Midnite to our players outside the product. That means the plumbing behind every push notification, email, in-app message and paid campaign. You'll own the event pipelines that feed it, the integrations with platforms like Braze and the consent and data-retention controls that keep it all compliant in one of the UK's most regulated industries. You'll start as a hands-on team of one, writing most of the code yourself and working closely with our Product Manager for MarTech. As the function grows, you'll help hire and lead 1–2 more engineers over the next 12 months. What you'll do: Own MarTech engineering end to end. Design, build and run the backend services and integrations behind our CRM, lifecycle and acquisition tooling. Build reliable integrations. Connect our platform to Braze ,analytics and attribution tools, and other third-party platforms through APIs, webhooks and event streams, with proper retries, idempotency, monitoring and alerting. Run the event pipeline. Define and enforce tracking plans, event schemas and data contracts so the data reaching marketing tools is accurate, timely and trusted. Champion data quality. Put validation, observability and reconciliation in place so issues are caught before they reach a campaign. Look after tagging and measurement. Work across web and backend to own tag management and client-side and server-side tracking, and make sure what we measure is correct and consented. Be the bridge. Turn requests from CRM, Growth and Product into clear technical plans, say no when you need to, and help marketers self-serve safely. Set the standards. Bring good engineering practice to MarTech: code review, testing, documentation, CI/CD and infrastructure as code. Grow the team. Shape the roadmap with the PM, help hire the next engineers, and mentor them as the function scales. The next Midniter: 6+ years building and running production backend systems, including time at senior or lead level. Strong Python, or deep experience in another backend language and a willingness to learn Python. A solid track record of integrating third-party platforms and APIs: auth, rate limits, retries, webhooks, failure handling. Experience building or running event pipelines (queues, streams or batch), with a good grasp of data quality, including schemas, data contracts, monitoring and validation. Comfortable working across web and backend, including tag management and client-side and server-side tracking. Experience with PostgreSQL and live cloud environments (AWS preferred). Comfortable working directly with non-technical teams, and good at turning ambiguous requests into pragmatic solutions. Keen to grow into leading a small team while staying hands-on. Bonus points: Experience in betting, gaming, fintech or another regulated industry, especially safer-gambling or marketing-compliance controls. Experience with MarTech tooling, such as customer engagement platforms (e.g. Braze), CDPs (e.g. Segment, mParticle, RudderStack), reverse-ETL or analytics tools, mobile measurement partners (e.g. AppsFlyer), or tag management tools (e.g. Google Tag Manager). Braze in depth: SDKs, Currents, Connected Content, Data Transformation, Catalogs. Advanced server-side tagging and Consent Mode v2. Terraform and infrastructure as code. Experience line-managing or mentoring engineers. 💰 Winnings - UK Private health insurance with zero excess, including optical cover and optional dental. Income protection to protect your earnings and give you peace of mind. Tenure holiday policy. After three years you receive an extra two days leave, increasing to 30 days annually after five years. Flexible working and a fully supported home office setup so you can do your best work from home. Nursery salary sacrifice scheme helping parents save thousands each year on nursery fees. Salary sacrifice schemes for tech and holidays so you can spread the cost of the things you want. Retail discounts and subscription perks across a wide range of brands. Quarterly team socials to connect, celebrate and have fun together. At Midnite, we're committed to creating equal opportunities for everyone. We actively strive to build balanced teams that reflect the diversity of our communities, including ethnic minorities, people with disabilities, the LGBTQIA+ community, and all genders. We aim to provide an inclusive and supportive interview experience for all candidates. If you require any reasonable adjustments, please let us know in advance so we can ensure you feel comfortable and set up for success. Find Jobs in United Kingdom on Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/midnite/engineering-lead-martech-united-kingdom-302599",
       "source": "www.arbeitnow.com",
-      "posted_at": "1797933320",
-      "first_seen": "2026-12-22T14:56:13.962641+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "posted_at": "1798029615",
+      "first_seen": "2026-12-23T14:46:49.323423+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.nl/jobs/companies/checkoutcom/senior-machine-learning-engineer-amsterdam-149734": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/checkoutcom/senior-machine-learning-engineer-amsterdam-149734",
-      "title": "Senior Machine Learning Engineer",
-      "company": "Checkout.com",
+    "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-decision-scientist-security-amsterdam-187830": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-decision-scientist-security-amsterdam-187830",
+      "title": "Senior Decision Scientist, Security",
+      "company": "Vinteden",
       "location": "Amsterdam",
-      "description": "Company Description We’re Checkout.com . You might not know our name, but companies like eBay, Spotify, Klarna, Uber, and Sony do, because we’re behind many of the digital experiences you use every day. We are where the world checks out, enabling over 10 billion transactions yearly for more than one billion global shoppers. Whether you want to book a holiday, order food, renew a subscription, or check out online, there’s a good chance our tech powers the payments behind the scenes. Our platform helps the most ambitious businesses deliver effortless digital experiences, at scale. If you want to do career-defining work, you’ve come to the right place. We move fast, think globally, and believe great teams are built by hiring exceptional people with conviction, curiosity, and the desire to make an impact. With 20 offices across six continents and London as our HQ, we’re shaping the future of fintech – and we’re just getting started. As an ML (Machine Learning) Engineer at Checkout.com in the Disputes ML team, you will contribute to the development of our brand-new, ML-driven dispute optimisation suite. This is a unique opportunity to get in on the ground floor of an expanding area, grow alongside top-tier engineers, and make a tangible impact on millions of disputes. You will be building solutions that power our stack of value added services in the Disputes area. We’re a growing team in an expanding area within the company and we’re looking for individuals who have strong ownership, are passionate about productionising ML and have a pragmatic approach to converting big problems into smaller iterations to constantly deliver value. How you’ll make an impact Build systems for training, deploying and monitoring machine learning models used in our Disputes platform, at scale Build and optimize data pipelines and backend services to process dispute and payment data in real time Build and scale our feature store for use-cases both online and offline Take complete ownership of delivering comprehensive, end-to-end features within a startup-like setting, driving the entire lifecycle from requirement refinement, data pipeline construction and model training to troubleshooting and production deployment Turn raw data into production-ready features that feed our dispute systems Collaborate with platform and backend engineers to integrate models seamlessly Experience and qualifications 5+ years of experience as MLOps /ML Engineer High proficiency in writing clear, production-ready Python code Experience with production ML models (online or offline) and standard MLOps practices Experience with monitoring and observability of production systems, with a strong sense of ownership Experience with training and operating models on Databricks Familiarity in Cloud-based application development (we use AWS & Azure) Familiarity with one or more ML frameworks and technologies: scikit-learn, xgboost, TensorFlow, PyTorch, Spark, SageMaker, Vertex AI, Kubeflow, Seldon, Triton Strong communication skills, able to express ideas clearly and collaborate across teams Additional Information AI Culture At Checkout.com , we’re always looking for better ways to work. AI is part of that. We equip our teams with AI tools to solve problems faster and make a greater impact. Whatever your role, we expect you to stay curious, build your AI fluency and put it into practice every day. Bring all of you to work We create the conditions for high performers to thrive, through real ownership, fewer blockers, and work that makes a difference from day one. Here, you’ll move fast, take on meaningful challenges, and be recognized for the impact you deliver. It’s a place where ambition gets met with opportunity, and where your growth is in your hands. We work as one team, and we back each other to succeed. So whatever your background or identity, if you’re ready to grow and make a difference, you’ll be right at home here. It’s important we set you up for success and make our process as accessible as possible. So let us know in your application, or tell your recruiter directly, if you need anything to make your experience or working environment more comfortable. Life at Checkout.com We understand that work is just one part of your life. Our hybrid working model offers flexibility, with three days per week in the office to support collaboration and connection. Curious about what it’s like to be part of our team? Visit our Careers Page to learn more about our culture, open roles, and what drives us. For a closer look at daily life at Checkout.com , follow us on LinkedIn and Instagram Find Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/checkoutcom/senior-machine-learning-engineer-amsterdam-149734",
+      "description": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2>\n<p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life – or even a third.<br>The Vinted Group is made up of three business units that support this mission:</p>\n<p data-renderer-start-pos=\"2141\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nTuUYWfPD _3ADzdEWfPD _1warJ9WfPD _4scvAwWyeI\" href=\"https://careers.vinted.com/marketplace\" data-renderer-mark=\"true\" data-is-router-link=\"false\" data-testid=\"link-with-safety\"><strong data-renderer-mark=\"true\">Vinted Marketplace</strong></a> is Europe’s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life.</p>\n<p data-renderer-start-pos=\"2406\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nTuUYWfPD _3ADzdEWfPD _1warJ9WfPD _4scvAwWyeI\" href=\"https://careers.vinted.com/vintedgo\" data-renderer-mark=\"true\" data-is-router-link=\"false\" data-testid=\"link-with-safety\"><strong data-renderer-mark=\"true\">Vinted Go</strong></a> enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces.</p>\n<p data-renderer-start-pos=\"2651\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nTuUYWfPD _3ADzdEWfPD _1warJ9WfPD _4scvAwWyeI\" href=\"https://careers.vinted.com/vintedpay\" data-renderer-mark=\"true\" data-is-router-link=\"false\" data-testid=\"link-with-safety\"><strong data-renderer-mark=\"true\">Vinted Pay</strong></a> is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members.</p>\n<p data-renderer-start-pos=\"2906\">Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp;</p></div><h2><strong>Information about the position&nbsp;</strong></h2>\n<p>As a Decision Scientist at Vinted, your work will have a tangible impact on millions of members, helping build a safe, trustworthy marketplace so people can buy and sell sustainably with confidence.</p>\n<p>We are looking for a Decision Scientist to join our cross-functional Bot Prevention team within the Security domain, safeguarding Vinted from sophisticated automation, coordinated crime rings, and emerging AI threats across all endpoints. Bot prevention at Vinted is not about blindly blocking everything automated. It begins with building deep observability into automated activity on our platform and evaluating both where automation creates harm and where it may bring opportunity. Today, this landscape is shifting fast: the rise of agentic AI introduces autonomous tools capable of mimicking human behaviour at unprecedented scale, and this team leads Vinted's effort to detect and understand it.</p>\n<p>This role is for an independent problem-solver who thrives in complex, fast-moving environments. Working closely with a Product Manager, Engineers, and Data Scientists, you will own the analytical lifecycle for emerging agentic AI and organised crime challenges: designing monitoring frameworks to track agentic activity, formulating and testing detection hypotheses, and quantifying the trade-offs between proactive mitigation and good-member friction.</p>\n<h2><strong>In this position, you’ll&nbsp;</strong></h2>\n<ul>\n<li><strong>Own Agentic AI Observability &amp; Insights:</strong> Build monitoring frameworks and uncover behavioural and technical signals to track autonomous AI activity across our endpoints, turning complex traffic into actionable insights.</li>\n<li><strong>Evaluate Automation &amp; Its Harm:</strong> Assess the impact of automated activity across the marketplace to guide where and how we intervene.</li>\n<li><strong>Drive Data-Informed Decisions: </strong>Partner with a product manager, engineers, and data scientists to identify strategic opportunities, challenge default assumptions, and bring an evidence-based lens to product discovery.</li>\n<li><strong>Balance Security &amp; Member Friction:</strong> Model and analyse the trade-offs between bot mitigation controls and user experience.</li>\n<li><strong>Champion Rigorous Experimentation:</strong> Define tracking, design A/B tests, and measure the impact of new detection and restriction strategies.</li>\n<li><strong>Collaborate within DSA:</strong> Engage with the broader Vinted Data Science &amp; Analytics community to share methodologies, standardise tooling, and scale our decision science standards.</li>\n</ul>\n<h2><strong>About you&nbsp;</strong></h2>\n<ul>\n<li><strong>Experienced Decision Partner:</strong> Working experience in decision science, product analytics, or business intelligence (ideally within a tech-product or marketplace environment).</li>\n<li><strong>Technically Proficient:</strong> Highly proficient in SQL and Python (or R) for writing clean, efficient code to handle large, complex datasets. Experience with version control (Git) and dbt is a plus.</li>\n<li><strong>Analytical &amp; Statistical Mindset:</strong> Deep understanding of statistical methods, A/B testing, and analytical framing. You know how to structure an analysis to inform a decision, not just present data.</li>\n<li><strong>Strong Communicator &amp; Storyteller:</strong> Able to translate complex technical signals and statistical findings into clear, persuasive, and visual recommendations for both technical and non-technical audiences.</li>\n<li><strong>Curious about Automation &amp; Agentic AI:</strong> You have a strong interest in how automation, bots, and agentic AI operate.</li>\n<li><strong>Fluent in English:</strong> Clear and confident in both written and spoken English.</li>\n<li><strong>(Strong Plus) Security or Trust &amp; Safety Experience:</strong> Prior experience in Trust &amp; Safety, fraud prevention, anti-abuse, or security analytics is a strong advantage.</li>\n</ul>\n<p>Studies show that women and members of underrepresented communities often apply for jobs only if they meet 100% of the qualifications. If you don’t recognise yourself in all of the above, you might still be an excellent candidate for this position. If this role excites you, we encourage you to apply.</p>\n<h2><strong>Work perks&nbsp; </strong></h2>\n<ul>\n<li>The opportunity to benefit from our share options programme</li>\n<li>25 days of paid annual leave</li>\n<li>Newest MacBook models</li>\n<li>Confidential Employee Assistance Program (EAP) for you and your family</li>\n<li>Frequent team-building events</li>\n<li>Home office support: we provide IT workstation equipment and a personal budget of up to €540 for home workplace furniture</li>\n<li>A personal monthly budget for shopping on Vinted</li>\n<li>Collective Defined Contribution Pension plan</li>\n<li>Contribution towards a Collective Health insurance plan</li>\n<li>NS Business Card for your commute to the office by public transport</li>\n<li>Company bike leasing scheme</li>\n<li>Monthly budget for a flexible benefits platform</li>\n<li>Work from Home allowance</li>\n<li>A dog-friendly office</li>\n</ul>\n<h2><strong>Working at Vinted&nbsp;</strong></h2>\n<p><strong>Workation policy&nbsp;</strong></p>\n<p>Better balance holidays with workdays by working remotely! Up to 90 days per year in the EU, of these, 21 days can be spent globally. For non-EU citizens, it's 21 days worldwide. This can be combined with time off for vacation or personal time.</p>\n<p><strong>Individual learning budget</strong></p>\n<p>Each year, you’ll be given a learning budget (starting at €3,000), and a total of up to 10 working days over a 2-year period to support your personal and professional development.</p>\n<p><strong>Hybrid work&nbsp;</strong></p>\n<p>Our hybrid model, with 2 recommended office days a week, gives you and your team the flexibility to decide if and when you want to work from home, and when to catch up in person.</p>\n<p><strong>Equal opportunity</strong></p>\n<p>We welcome applications from everybody, regardless of your background, identity, or life experiences. Job openings come with guides, not checklists. If you’re excited about a role, but don’t identify with every point in the ‘About you’ section, apply anyway – you might still be the perfect match!</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"title\">The annual gross salary range for this position excluding 8% holiday pay is:</div><div class=\"pay-range\"><span>€67.700</span><span class=\"divider\">&mdash;</span><span>€91.500 EUR</span></div></div></div> Find Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/senior-decision-scientist-security-amsterdam-187830",
       "source": "www.arbeitnow.com",
-      "posted_at": "1797943215",
-      "first_seen": "2026-12-22T14:56:13.962641+00:00",
-      "last_seen": "2026-12-22T14:56:13.962641+00:00",
+      "posted_at": "1798008917",
+      "first_seen": "2026-12-23T14:46:49.323423+00:00",
+      "last_seen": "2026-12-23T14:46:49.323423+00:00",
       "analysis": {}
     }
   }
