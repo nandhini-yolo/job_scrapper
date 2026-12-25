@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:47:19.148116+00:00",
+  "updated_at": "2026-12-25T14:40:59.341697+00:00",
   "jobs": {
     "7175503": {
       "id": "7175503",
@@ -11,7 +11,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "7942731": {
@@ -24,7 +24,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8656202002": {
@@ -37,7 +37,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T03:59:48-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "7996955": {
@@ -50,7 +50,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "7788552003": {
@@ -63,7 +63,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "7548628003": {
@@ -76,7 +76,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:31:08-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "7539051003": {
@@ -89,7 +89,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:30:38-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "7784638003": {
@@ -102,7 +102,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8704662002": {
@@ -115,7 +115,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T08:51:48-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8755487002": {
@@ -128,7 +128,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8245625": {
@@ -141,7 +141,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-10-19T03:20:26-04:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8836789002": {
@@ -152,9 +152,9 @@
       "description": "<p>Senior Data Engineer, Proprietary Research</p>\n<p>London</p>\n<p><strong>A Career with Point72's Market Intelligence team</strong></p>\n<p>On our proprietary research team—Market Intelligence— you will uncover insights about markets and the broader economy through deep compliant fundamental research and applying data science and engineering techniques to alternative data sets. In partnership with our investment professionals and Compliance team, our team of analysts, data scientists and engineers work together to produce compliant research and build tools that inform our firm’s investments. We look for other bright, motivated, and collaborative people to join our team and grow with us—a majority of the leaders in our group were promoted from within.</p>\n<p><strong>WHAT YOU'LL DO</strong></p>\n<ul>\n<li>Work closely with investment professionals, researchers, and data scientists to design, build, and launch robust end-to-end business solutions including data pipelines, products and tools.</li>\n</ul>\n<ul>\n<li>Design and develop big data processing pipelines including but not limited to ingestion, transformation, trends creation to deliver AI-ready data assets &amp; products.</li>\n<li>Develop reusable software components, libraries, and APIs that enable rapid experimentation and production deployment</li>\n<li>Implement data quality, lineage, and governance controls to ensure datasets are reliable, auditable, and compliant with compliance policies</li>\n<li>Build scalable AI-native cloud-based infrastructure using distributed systems techniques, to deliver efficient data-driven business solutions</li>\n<li>Optimize performance, cost, and reliability of software systems through benchmarking and iterative improvements</li>\n</ul>\n<p><strong>WHAT’S REQUIRED&nbsp;</strong>&nbsp;</p>\n<ul>\n<li>5+ years of experience in Data Engineering, Software Engineering or related field</li>\n<li>2+ years of strong experience in Python development</li>\n<li>Experience with system design and leading multi-person development efforts</li>\n<li>Experience with distributed data processing frameworks like Spark</li>\n<li>Experience with building scalable APIs, and software applications w/ focus on backend infrastructure</li>\n<li>Experience with cloud platforms and services for data storage and compute (for example AWS, Google Cloud Platform, or Azure)</li>\n<li>Experience with orchestration technologies like Airflow</li>\n<li>Knowledge of/experience with langraph/langchain or similar frameworks, embedding models, vector, graph databases is a plus</li>\n<li>A strong drive to staying current with AI advancements and translating emerging techniques into practical, real-world applications.</li>\n<li>Commitment to the highest ethical standards.</li>\n</ul>\n<p><strong>&nbsp;</strong><strong>We take care of our people</strong></p>\n<p>We invest in our people, their careers, their health, and their well-being. When you work here, we provide:</p>\n<ul>\n<li>Private Medical and Dental Insurances</li>\n<li>Generous parental and family leave policies</li>\n<li>Volunteer opportunities</li>\n<li>Support for employee-led affinity groups representing women, people of colour and the LGBQT+ community</li>\n<li>Mental and physical wellness programmes</li>\n<li>Tuition assistance</li>\n<li>Non-contributory pension and more</li>\n</ul>\n<p><strong>About Point72</strong></p>\n<p>Point72 is a leading global alternative investment firm led by Steven A. Cohen. Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and systematic investing strategies across asset classes and geographies. We aim to attract and retain the industry's brightest talent by cultivating an investor-led culture and committing to our people's long-term growth. For more information, visit https://point72.com/</p>",
       "url": "https://boards.greenhouse.io/point72/jobs/8836789002?gh_jid=8836789002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-18T11:28:55-05:00",
+      "posted_at": "2026-12-24T20:17:59-05:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8881592002": {
@@ -167,7 +167,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-10T13:33:35.104582+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8870159002": {
@@ -180,7 +180,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:21:15-05:00",
       "first_seen": "2026-10-15T12:38:08.369853+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8895472002": {
@@ -193,7 +193,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:24:57-05:00",
       "first_seen": "2026-10-19T14:35:07.152630+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8885043002": {
@@ -206,7 +206,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:23:31-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8902111002": {
@@ -219,7 +219,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8324146": {
@@ -232,7 +232,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-30T04:04:08-05:00",
       "first_seen": "2026-10-26T14:08:33.492248+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8916552002": {
@@ -245,7 +245,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:30:12-05:00",
       "first_seen": "2026-10-27T13:09:29.677923+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8327098": {
@@ -258,7 +258,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-04T06:56:40-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8023162": {
@@ -271,7 +271,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8324610": {
@@ -284,7 +284,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T14:47:25-05:00",
       "first_seen": "2026-10-30T13:59:58.209562+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8237635": {
@@ -297,7 +297,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8345848": {
@@ -310,7 +310,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T09:28:14-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8237633": {
@@ -323,7 +323,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8927390002": {
@@ -336,7 +336,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:33:47-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8156100": {
@@ -349,7 +349,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-04T15:21:08.367223+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8018513": {
@@ -362,7 +362,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8018517": {
@@ -375,7 +375,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "7996584": {
@@ -388,7 +388,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T06:25:32-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8937275002": {
@@ -401,7 +401,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T11:46:51-05:00",
       "first_seen": "2026-11-24T18:50:30.068222+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8963908002": {
@@ -414,7 +414,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8963925002": {
@@ -427,7 +427,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8965091002": {
@@ -440,7 +440,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T04:48:56-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8965086002": {
@@ -453,7 +453,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8965088002": {
@@ -466,7 +466,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8958318002": {
@@ -479,7 +479,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:40:40-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8229886003": {
@@ -492,7 +492,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T03:32:36-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8229893003": {
@@ -505,7 +505,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T03:32:37-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8960960002": {
@@ -518,7 +518,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:41:05-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8331328": {
@@ -531,7 +531,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8990212002": {
@@ -544,7 +544,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T04:18:53-05:00",
       "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "6919020": {
@@ -557,7 +557,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T04:12:27-05:00",
       "first_seen": "2026-12-22T14:56:13.962641+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
     "8288690": {
@@ -570,46 +570,33 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T04:14:00-05:00",
       "first_seen": "2026-12-24T14:47:19.148116+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/senior-analytics-engineer-i-london-363637": {
-      "id": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/senior-analytics-engineer-i-london-363637",
-      "title": "Senior Analytics Engineer I",
-      "company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
+    "https://www.arbeitnow.co.uk/jobs/companies/anaplan/senior-grc-engineer-london-151027": {
+      "id": "https://www.arbeitnow.co.uk/jobs/companies/anaplan/senior-grc-engineer-london-151027",
+      "title": "Senior GRC Engineer",
+      "company": "Anaplan",
       "location": "London",
-      "description": "<div class=\"content-intro\"><p>&nbsp;</p>\n<p><span style=\"color: rgb(0, 4, 67);\"><img style=\"max-width: 100%;\" src=\"https://www.rightmove.co.uk/careers/content/uploads/2026/09/Untitled-30-July-2026-at-10.03.05-3-8.png\" alt=\"\" width=\"1001\"><strong><br><br></strong></span></p>\n<p>Our vision is to give everyone the belief they can make their move. We aim to make moving simpler,&nbsp;by giving everyone the best place to turn to and return to for access to the tools, expertise, trust, and belief to make it happen.</p>\n<p>We’re home to the UK’s largest choice of properties and are the go-to destination for millions&nbsp;of people planning their next move, reading the latest industry news, or just browsing what’s on the market.&nbsp;</p>\n<hr>\n<p>&nbsp;</p></div><p></p>\n<p></p>\n<h4><strong><span style=\"color: rgb(0, 222, 182);\">Location:</span> London - Hybrid - Wednesday &amp; Thursday in office</strong><br><strong><span style=\"color: rgb(0, 222, 182);\">Reports to:</span> Data Engineering Manager</strong></h4>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\">The role</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559737&quot;:204,&quot;335559739&quot;:153,&quot;335559740&quot;:248}\">&nbsp;</span></span></p>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">We’re&nbsp;looking for an experienced Senior Analytics Engineer to take on the most senior position within our Analytics Engineering capability. Although the Analytics Engineering discipline at Rightmove is still developing and maturing, you will be joining a strong, highly capable team that includes both Data Engineers and other Analytics Engineers.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:259}\">&nbsp;</span></span></p>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">You will also work closely with&nbsp;our&nbsp;&nbsp;data&nbsp;platform&nbsp;squad,&nbsp;who&nbsp;are responsible for&nbsp;the underlying infrastructure, tooling and enablement that supports our analytical data platform. The platform itself is designed around&nbsp;data mesh&nbsp;principles, and you will play a key role in shaping how domain-aligned data products are built and&nbsp;maintained.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:259}\">&nbsp;</span></span></p>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">You’ll&nbsp;be part of the broader Data, Analytics and AI organisation, collaborating with Data Engineers, Analysts, Data Scientists, ML Engineers and partners across product and commercial areas. As we continue to align Analytics Engineering to business domains, you will form relationships across the business to ensure our data models and semantic layers reflect real-world domain boundaries and needs.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:259}\">&nbsp;</span></span></p>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">This is a hands-on technical leadership role focused on raising standards, improving modelling maturity, and guiding others, without formal line management responsibilities.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:259}\">&nbsp;</span></span></p>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\">What&nbsp;you’ll&nbsp;be doing</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:259}\">&nbsp;</span></span></p>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\">Technical Leadership and Standards</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></p>\n<ul>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Lead the ongoing development of Analytics Engineering at Rightmove by setting technical direction, defining standards, and driving improvements in</span><span data-contrast=\"none\">&nbsp;</span><span data-contrast=\"none\">modelling</span><span data-contrast=\"none\">&nbsp;</span><span data-contrast=\"none\">quality,&nbsp;governance&nbsp;and reliability</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Take ownership of the most complex modelling and transformation challenges within the team</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Develop scalable modelling patterns that align with our data mesh approach</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Promote strong engineering practices including testing, CI/CD, documentation, version&nbsp;control&nbsp;and code review</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n</ul>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\">Data Modelling and Development</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></p>\n<ul>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Build robust, production-ready&nbsp;dbt&nbsp;models in&nbsp;BigQuery&nbsp;that support analytical and operational use cases.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Create and&nbsp;maintain&nbsp;high-quality semantic models in Looker to enable intuitive and reliable self-service analytics.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Own the modelling for key domains, ensuring consistency,&nbsp;maintainability&nbsp;and cost efficiency.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Work with Data Engineers and the Platform Squad to improve data pipelines, orchestration, development&nbsp;workflows&nbsp;and performance.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n</ul>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\">Collaboration and Delivery</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></p>\n<ul>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Partner with product teams, commercial&nbsp;stakeholders&nbsp;and domain owners to understand analytical needs and translate them into clean, well-documented data products.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Collaborate with other teams within the DNA organisation to ensure alignment,&nbsp;reusability&nbsp;and cross-domain consistency.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Identify&nbsp;opportunities to simplify complex areas, reduce unnecessary&nbsp;cost&nbsp;and improve the overall developer experience.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n</ul>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 3\">Coaching and Enablement</span></span></strong><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></p>\n<ul>\n<li style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"37\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"12\" data-aria-level=\"1\"><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Support and mentor junior Analytics Engineers and analysts, helping them build strong engineering and modelling skills.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\" data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"37\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"13\" data-aria-level=\"1\"><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Enable teams across the business to make effective use of Looker and the domain data models you create.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Encourage good documentation, data&nbsp;ownership&nbsp;and clear modelling practices across domain teams.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n</ul>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\">We’re looking for someone who</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:259}\">&nbsp;</span></span></p>\n<ul>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Thrives&nbsp;in a developing environment where you might not have all the answers but&nbsp;are excited by&nbsp;figuring&nbsp;it out</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Communicates clearly and works well with engineers, product&nbsp;teams&nbsp;and business stakeholders.</span><span data-contrast=\"none\">&nbsp;</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Works&nbsp;well with others,&nbsp;can&nbsp;contribute to a team, and collaborate across diverse groups of people</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Strong problem-solving and&nbsp;critical&nbsp;thinking&nbsp;skills – able to&nbsp;tackle complex problems, make informed decisions, and think creatively.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Is&nbsp;open to&nbsp;new ideas, embracing change, and quickly adjusting to evolving circumstances.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Enjoys continuous learning and keeping up with technological advancements</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Shows a&nbsp;pro-active approach to solving different issues within the team or within Rightmove.</span><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:278}\">&nbsp;</span></span></li>\n</ul>\n<p><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><strong><span data-contrast=\"none\">What&nbsp;you’ll&nbsp;bring to the role</span></strong><span data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559740&quot;:259}\">&nbsp;</span></span></p>\n<ul>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Significant experience&nbsp;as a Senior or Lead Analytics Engineer</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Expertise&nbsp;in SQL and strong experience building production-grade,&nbsp;cost efficient&nbsp;dbt&nbsp;models&nbsp;including using sensitive/PII data</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Strong understanding of semantic modelling&nbsp;and dashboarding&nbsp;for BI tools, ideally Looker&nbsp;</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Experience defining or improving engineering standards and modelling approaches</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Experience with modern cloud data environments, ideally Google Cloud</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Some&nbsp;experience using Python</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\"><span data-contrast=\"none\">Familiarity with orchestration tools such as Airflow</span><span data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:2,&quot;335559740&quot;:300}\">&nbsp;</span></span></li>\n<li><span style=\"font-size: 10pt; font-family: helvetica, arial, sans-serif;\" data-contrast=\"none\">Experience with data mesh or domain-based data ownership principles</span></li>\n</ul>\n<p></p>\n<p></p><div class=\"content-conclusion\"><hr>\n<h3><span style=\"color: rgb(0, 4, 67);\"><strong>Life at Rightmove</strong></span></h3>\n<p>Despite our growth, we’ve remained a friendly, supportive place to work, with employee #1 still working here!&nbsp; We’ve done this by placing the Rightmove Hows at the heart of everything we do. These are the essential values that reflect our culture, and include:</p>\n<ul>\n<li><strong>We&nbsp;create&nbsp;value…</strong>by delivering results and building trust with partners and consumers.</li>\n<li><strong>We&nbsp;think&nbsp;bigger…</strong>by acting with curiosity and setting bold aspirations.</li>\n<li><strong>We&nbsp;care&nbsp;deeply…</strong>by being real, having fun, and valuing diversity.</li>\n<li><strong>We&nbsp;move&nbsp;together…</strong>by being one team - internally collaborative, externally competitive.</li>\n<li><strong>We&nbsp;make&nbsp;a difference…</strong>by focusing on delivering measurable impact.</li>\n</ul>\n<p style=\"padding-left: 40px;\"><code><a href=\"https://www.rightmove.co.uk/careers/culture/\" target=\"_blank\"><img style=\"float: left; max-width: 100%;\" src=\"https://www.rightmove.co.uk/careers/content/uploads/2026/09/Job-alerts-1.png\" alt=\"\" width=\"452\"></a></code></p>\n<p style=\"padding-left: 40px;\">&nbsp;</p>\n<p style=\"padding-left: 40px;\">&nbsp;</p>\n<p>We believe in careers that open doors and help our team develop by providing an open and inclusive work environment, offering ongoing&nbsp; &nbsp;training opportunities, and supporting charity fundraising events. And with <strong>89% of Rightmovers saying we’re a great place to work</strong>, we’re clearly doing something right!<strong>&nbsp;<br><br><img style=\"max-width: 100%;\" src=\"https://www.rightmove.co.uk/careers/content/uploads/2026/07/Untitled-30-July-2026-at-10.03.05-1-2.png\" alt=\"\" width=\"1000\"><br></strong></p>\n<h3><span style=\"color: rgb(0, 4, 67);\"><strong><img style=\"max-width: 100%;\">What we offer</strong></span></h3>\n<ul>\n<li>Cash plan for dental, optical and physio treatments.</li>\n<li>Private Medical Insurance, Pension and Life Insurance, Employee Assistance Plan.</li>\n<li>27 days holiday plus two (paid) volunteering days a year to give back, and holiday buy schemes.</li>\n<li>Contributory stakeholder pension.</li>\n<li>Life assurance at 4x your basic salary to a spouse, family member or other nominated person in your life.</li>\n<li>Competitive compensation package.</li>\n<li>Paid leave for maternity, paternity, adoption &amp; fertility.</li>\n<li>Travel Loans, Bike to Work scheme, Rental Deposit Loan.</li>\n<li>Charitable contributions through Payroll Giving and donation matching.</li>\n<li>Access deals and discounts on things like travel, electronics, fashion, gym memberships, cinema discounts and more.</li>\n<li>We offer hybrid working with a minimum of 2 days in the office. For our roles, such as Field or Home-based positions, different working arrangements apply - full details will be shared during the recruitment process.</li>\n</ul>\n<p><strong><span style=\"color: rgb(0, 222, 180);\"><img style=\"display: block; margin-left: auto; margin-right: auto; max-width: 100%;\" src=\"https://www.rightmove.co.uk/careers/content/uploads/2026/09/Untitled-30-July-2026-at-10.03.05-8.png\" alt=\"\" width=\"1000\"></span></strong></p>\n<hr>\n<h4><em>As an Equal Opportunity Employer, Rightmove will never discriminate based on age, disability, sex, race, religion or belief, gender reassignment, marriage / civil partnership, pregnancy/maternity or sexual orientation.&nbsp;<br></em><br><em>At Rightmove, we believe that a diverse and inclusive workforce leads to better innovation, productivity, and overall success. We are committed to creating a welcoming and inclusive environment for all employees, regardless of their background or identity, to develop and promote a diverse culture that reflects the communities we serve.</em></h4>\n<hr>\n<h4><strong><span data-contrast=\"auto\">How we use your information</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></h4>\n<p><span data-contrast=\"auto\">When you apply for a role with Rightmove, Rightmove Group Limited will process your personal data for recruitment purposes. We use your information to assess your application, communicate with you during the recruitment process, arrange interviews, administer offers of employment and maintain recruitment records.</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"auto\">Recruitment Communications</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">Rightmove may communicate with candidates in connection with:</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<ul>\n<li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">communications necessary to administer and progress an existing application, including interview invitations, requests for additional information, application updates and offer-related communications; and</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"\" data-font=\"Symbol\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:720,&quot;335559991&quot;:360,&quot;469769226&quot;:&quot;Symbol&quot;,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;&quot;,&quot;469777815&quot;:&quot;multilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">communications regarding future employment opportunities after the original recruitment process has concluded, where Rightmove retains candidate data in accordance with its Candidate Privacy Notice.</span><span data-ccp-props=\"{}\">&nbsp;</span></li>\n</ul>\n<p><span data-contrast=\"auto\">Where Rightmove retains candidate data following an unsuccessful application, Rightmove may contact candidates electronically regarding future employment opportunities that are relevant to their skills, qualifications and experience.</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">Candidates may manage their communication preferences or object to future recruitment-related communications at any time.</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">For further information about how Rightmove collects, uses, retains and protects your personal data, including your rights and communication preferences, please see our<a href=\"https://www.rightmove.co.uk/careers/homepage/candidateprivacynotice/\"> </a></span><a href=\"https://www.rightmove.co.uk/careers/homepage/candidateprivacynotice/\"><strong><span data-contrast=\"auto\">Candidate Privacy Notice</span></strong><span data-contrast=\"auto\">.</span><span data-ccp-props=\"{}\">&nbsp;</span></a></p>\n<p><strong><span data-contrast=\"auto\">Future Recruitment Opportunities</span></strong><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">Where Rightmove retains candidate data following an unsuccessful application, we may contact you regarding future employment opportunities that are relevant to your skills, qualifications and experience. You can update your communication preferences or object to future recruitment-related communications at any time.</span><span data-ccp-props=\"{}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">For further information about future recruitment communications, retention periods and your rights, please see our </span><a href=\"https://www.rightmove.co.uk/careers/homepage/candidateprivacynotice/\"><strong><span data-contrast=\"auto\">Candidate Privacy Notice</span></strong></a><span data-contrast=\"auto\">.</span><span data-ccp-props=\"{}\">&nbsp;</span></p></div> Find Jobs in United Kingdom on Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/senior-analytics-engineer-i-london-363637",
+      "description": "<div class=\"content-intro\"><p>At Anaplan, we are a team of innovators focused on optimizing business decision-making through our leading AI-infused scenario planning and analysis platform so our customers can outpace their competition and the market.</p>\n<p>What unites Anaplanners across teams and geographies is our collective commitment to our customers’ success and to our Winning Culture.</p>\n<p style=\"padding-left: 40px;\">Our customers rank among the who’s who in the Fortune 50. Coca-Cola, LinkedIn, Adobe, LVMH and Bayer are just a few of the 2,400+ global companies who rely on our best-in-class platform.</p>\n<p style=\"padding-left: 40px;\"> Our Winning Culture is the engine that drives our teams of innovators. We champion diversity of thought and ideas, we behave like leaders regardless of title, we are committed to achieving ambitious goals, and we love celebrating<em> </em>our wins – big and small.</p>\n<p>Supported by operating principles of being strategy-led, <a href=\"https://www.anaplan.com/careers/\">values-</a>based and disciplined in execution, you’ll be inspired, connected, developed and rewarded here. Everything that makes you unique is welcome; join us and let’s build what’s next - together!</p></div><p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 1\">About the Team</span></span></strong><span data-ccp-props=\"{&quot;335559738&quot;:300,&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">Security Trust &amp; Risk owns governance, risk, compliance, vendor &amp; customer assurance and business continuity across Anaplan's ecosystem. This role is a genuine ground-floor opportunity. You'll help build the technical backbone that lets GRC operate as an engineering discipline, pivoting away from point in time audits and risk scores, into a continuously measured heartbeat, driving prioritization and high visibility and even higher impact decisions.</span><span data-ccp-props=\"{&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 1\">Your Role</span></span></strong><span data-ccp-props=\"{&quot;335559738&quot;:300,&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">As a Senior GRC Engineer based in the UK, you're the technical bridge between GRC and the rest of the business, with a natural focus on UK/EU regulatory and market-access requirements. You're comfortable sitting in a room with engineering and talking architecture on some days, and on other days, feeling confident on a call with a customer and translating security in practice to build trust. Your north star is compliance by design: instead of audits being a point-in-time scramble to assemble evidence, they should be a natural byproduct of controls, monitoring, and processes that run continuously, year-round. </span></p>\n<p><span data-contrast=\"auto\">A core part of that is thinking in terms of build once, apply to many: using our cross-framework control crosswalk to identify where requirements across our certified standards, including ISO 27001, 27017, 27018, 27701, and 42001, SOC 1/2 Type 2, Cyber Essentials, ENS, and TX-RAMP genuinely overlap, so our partners build to a single common control instead of a different bespoke solution for every certification. Just as important as the automation itself is making the reasoning behind it visible: helping partners across the business understand the why behind a given control, whether it traces back to a compliance obligation, a customer request, or an emerging threat, not just the what. Over time, you'll develop genuine fluency in how the Anaplan product and platform actually work, how our infrastructure and internal systems are managed, and where our security controls live operationally.</span><span data-ccp-props=\"{&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 1\">Key Responsibilities</span></span></strong><span data-ccp-props=\"{&quot;335559738&quot;:300,&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"1\" data-aria-level=\"1\"><span data-contrast=\"auto\">Act as a technical GRC partner to technical and non-technical teams, translating compliance, governance, and risk requirements into implementation details, and engaging credibly in architecture/design discussions</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"2\" data-aria-level=\"1\"><span data-contrast=\"auto\">Use the cross-framework control crosswalk to identify synergies across regulatory requirements, so engineers build one common solution instead of duplicating effort per certification</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"3\" data-aria-level=\"1\"><span data-contrast=\"auto\">Support customer-facing security/compliance conversations requiring deeper technical context (platform architecture, control implementation, how obligations are met)</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"4\" data-aria-level=\"1\"><span data-contrast=\"auto\">Build the processes, scripts, workflows, and tooling that embed controls into daily operations, and design automation that keeps compliance/risk data current continuously rather than refreshed only ahead of audits</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"5\" data-aria-level=\"1\"><span data-contrast=\"auto\">Create knowledge-sharing resources and clear documentation/diagrams that help partners understand the reasoning behind a control - whether it's a compliance obligation, a customer request, or an emerging threat, not just the mechanics of it; bring particular depth on UK/EU frameworks and market-access requirements (e.g., Cyber Essentials, GDPR, ISO 27701) into the crosswalk</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"6\" data-aria-level=\"1\"><span data-contrast=\"auto\">Partner with Risk Management to engineer risk identification, scoring, and monitoring into day-to-day operations; support continuous monitoring (ConMon) across Compliance, Risk, and Governance; and build working knowledge of the Anaplan product/platform over time</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 1\">About You</span></span></strong><span data-ccp-props=\"{&quot;335559738&quot;:300,&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<p><span data-contrast=\"auto\">You're as comfortable in a room full of engineers debating architecture as you are explaining to a customer how a specific control works under the hood. You don't just document controls - you build things: a script that automates an evidence pull, a workflow that keeps a risk register current, a diagram that makes an audit go faster because the auditor can actually see how the system works. You instinctively look for the one solution that covers several requirements at once, rather than building a separate one for each. You think about compliance as something that should run continuously in the background, not something the organization gears up for once a year.</span><span data-ccp-props=\"{&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 1\">Qualifications</span></span></strong><span data-ccp-props=\"{&quot;335559738&quot;:300,&quot;335559739&quot;:150}\">&nbsp;</span></p>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"7\" data-aria-level=\"1\"><span data-contrast=\"auto\">Extensive commercial experience in security engineering, GRC, DevSecOps, or a closely related technical role, with hands-on exposure to compliance/regulatory frameworks</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"8\" data-aria-level=\"1\"><span data-contrast=\"auto\">Comfortable writing scripts or light code (Python, Bash, or similar) to automate evidence collection, reporting, or monitoring tasks</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"9\" data-aria-level=\"1\"><span data-contrast=\"auto\">Working knowledge of at least two of: ISO 27001 and its extensions (27017, 27018, 27701, 42001), SOC 1/2, and familiarity with UK/EU-relevant frameworks (Cyber Essentials, UK GDPR, ISO 27701, etc.), including experience using a cross-framework control mapping/crosswalk to reduce duplicate implementation effort</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"10\" data-aria-level=\"1\"><span data-contrast=\"auto\">Comfortable building and reading system/data-flow diagrams, and proficient with a GRC/risk platform (e.g., Drata, Vanta, Hyperproof, Archer, OneTrust, ServiceNow GRC, or similar)</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"11\" data-aria-level=\"1\"><span data-contrast=\"auto\">Experience translating compliance/risk requirements into implementation guidance engineering teams can act on</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"12\" data-aria-level=\"1\"><span data-contrast=\"auto\">Comfort engaging directly with both engineering teams and customers on technical topics, and building process/tooling in a growing function</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<p><strong><span data-contrast=\"none\"><span data-ccp-parastyle=\"heading 2\">Nice-to-Have</span></span></strong><span data-ccp-props=\"{&quot;335559738&quot;:200,&quot;335559739&quot;:100}\">&nbsp;</span></p>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"13\" data-aria-level=\"1\"><span data-contrast=\"auto\">Hands-on experience applying AI/LLM tooling to a real operational workflow; for example, automating a repetitive review step or summarizing evidence for a control</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"14\" data-aria-level=\"1\"><span data-contrast=\"auto\">Familiarity with OSCAL or similar machine-readable control languages</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"15\" data-aria-level=\"1\"><span data-contrast=\"auto\">Experience with quantitative or semi-quantitative risk scoring methodologies (e.g., FAIR or similar)</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"16\" data-aria-level=\"1\"><span data-contrast=\"auto\">Experience with FedRAMP and/or HIPAA/HITRUST a plus, especially if you have experience across more than one of these</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"17\" data-aria-level=\"1\"><span data-contrast=\"auto\">Experience supporting external audits or assessments as a technical point of contact</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul>\n<ul>\n<li data-leveltext=\"•\" data-font=\"\" data-listid=\"2\" data-list-defn-props=\"{&quot;335552541&quot;:1,&quot;335559685&quot;:360,&quot;335559991&quot;:260,&quot;469769242&quot;:[8226],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;•&quot;,&quot;469777815&quot;:&quot;hybridMultilevel&quot;}\" data-aria-posinset=\"18\" data-aria-level=\"1\"><span data-contrast=\"auto\">Exposure to sovereign/regional cloud regimes relevant to international expansion</span><span data-ccp-props=\"{&quot;335559739&quot;:100}\">&nbsp;</span></li>\n</ul><div class=\"content-conclusion\"><p><strong>Our Commitment to Diversity, Equity, Inclusion and Belonging (DEIB) </strong></p>\n<p>We believe attracting and retaining the best talent and fostering an inclusive culture strengthens our business. DEIB improves our workforce, enhances trust with our partners and customers, and drives business success. Build your career in a place where diversity, equity, inclusion and belonging aren’t just words on paper – this is what drives our innovation, it’s how we connect, and it contributes to what makes us a market leader. We believe in a hiring and working environment where all people are respected and valued, regardless of gender identity or expression, sexual orientation, religion, ethnicity, age, neurodiversity, disability status, citizenship, or any other aspect which makes people unique. We hire you for who you are, and we want you to bring your authentic self to work every day! </p>\n<p>We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, perform essential job functions, and receive equitable benefits and all privileges of employment. Please contact us to request accommodation. &nbsp;</p>\n<p><strong>Fraud Recruitment Disclaimer</strong> &nbsp;</p>\n<p>It has come to our attention that fraudulent and fictitious job opportunities are being circulated on the Internet. Prospective candidates are being contacted by certain individuals, mainly through telephone calls, emails and correspondence, claiming they are representatives of Anaplan. The main purpose of these correspondences and announcements is to obtain privileged information from individuals.  </p>\n<p>Anaplan does not: &nbsp;</p>\n<ul>\n<li>Extend offers to candidates without an extensive interview process with a member of our recruitment team and a hiring manager via video or in person.  &nbsp;</li>\n<li>Send job offers via email. All offers are first extended verbally by a member of our internal recruitment team whenever possible and then followed up via written communication. &nbsp;</li>\n</ul>\n<p>All emails from Anaplan would come from an ----- email address. Should you have any doubts about the authenticity of an email, letter or telephone communication purportedly from, for, or on behalf of Anaplan, please send an email to ----- before taking any further action in relation to the correspondence.  &nbsp;</p>\n<p><strong><span class=\"NormalTextRun SCXW36347262 BCX0\">Privacy &amp; AI</span><span class=\"NormalTextRun SCXW36347262 BCX0\"> Notice</span></strong></p>\n<p><span class=\"NormalTextRun SCXW238761408 BCX0\">C</span><span class=\"NormalTextRun SCXW238761408 BCX0\">andidate data processed during our recruitment activities is handled </span><span class=\"NormalTextRun SCXW238761408 BCX0\">in accordance with</span><span class=\"NormalTextRun SCXW238761408 BCX0\"> our <a href=\"https://www.anaplan.com/legal/candidate-privacy-notice/\">Candidate Privacy Notice</a>. This may include the use of artificial intelligence or automated tools to </span><span class=\"NormalTextRun SCXW238761408 BCX0\">assist</span><span class=\"NormalTextRun SCXW238761408 BCX0\"> our team in evaluating qualifications.</span></p>\n<p>&nbsp;</p></div> Find more English Speaking Jobs in United Kingdom on Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/anaplan/senior-grc-engineer-london-151027",
       "source": "www.arbeitnow.com",
-      "posted_at": "1798116925",
-      "first_seen": "2026-12-24T14:47:19.148116+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "posted_at": "1798181715",
+      "first_seen": "2026-12-25T14:40:59.341697+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-168293": {
-      "id": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-168293",
-      "title": "Data Engineering Lead / Manager",
-      "company": "Manygroup",
-      "location": "London",
-      "description": "<div class=\"content-intro\"><h2>About us</h2>\n<p>We love pets - which is why we’re on a mission to make the world a better place for pets and their parents.&nbsp; We offer pet insurance policies with generous pet health benefits that are designed with their needs in mind. We’ve helped half a million pets stay happy and healthy since 2017 - and many more customers throughout the world are joining us every day.&nbsp; Our company is respectful, fun-loving and passionate about pets and their wellbeing.&nbsp; Throughout our business you'll meet people who think differently, aim for impact, and love to try new things.&nbsp; Want to join our pack?&nbsp; Join us. Love every moment. Love ManyPets.</p></div><p>&nbsp;</p>\n<p>We are seeking a highly capable Senior Data Engineering Lead / Manager to guide and develop our Data Platform team within a dynamic UK insurance company. This role blends hands on technical leadership with emerging people management responsibilities, making it ideal for someone looking to progress into a full Engineering Manager role.</p>\n<p>You will lead a team of four data engineers (2 Senior, 2 Data Engineers), shaping the technical direction of our GCP based platform while ensuring high quality delivery across multiple workstreams. You will design and implement scalable systems, frameworks and processes that improve the long term reliability and simplicity of our data estate.</p>\n<p>You will work closely with cross functional teams including other data teams, Product and Engineering to ensure alignment, reduce coordination cost and deliver a platform that enables high quality insights and innovation.</p>\n<p><span style=\"font-size: 14pt;\"><strong>Key Responsibilities</strong></span></p>\n<p><strong>· Team Leadership &amp; Management</strong></p>\n<p>o Lead the Data Platform team, ensuring smooth delivery across multiple engineers and workstreams.</p>\n<p>o Run daily stand-ups using agile methodologies to maintain high team engagement and efficient project execution.</p>\n<p>o Set individual objectives and develop personal development plans for the team, supporting a culture of continuous improvement.</p>\n<p>· Platform Strategy &amp; Technical Leadership</p>\n<p>o Provide hands on technical contribution across GCP, BigQuery, dbt, Airflow and Python, supporting the team in designing and building scalable, reliable data pipelines and models.</p>\n<p>o Ensure the team maintains a clear technical roadmap, outlining future development direction, platform improvements and long-term sustainability.</p>\n<p>o Drive core engineering processes (code reviews, design discussions, incident reviews, quality standards) to ensure consistent, high quality delivery.</p>\n<p>o Identify opportunities to simplify and improve the technical estate.</p>\n<p>o Collaborate with upstream engineering teams to ensure high quality data ingestion and alignment on architectural patterns.</p>\n<p>o Champion platform observability, ensuring robust monitoring, alerting and data quality practices.</p>\n<p>o Stay updated on emerging trends and technologies in data engineering and the pet insurance industry, implementing new methodologies, tools and frameworks to enhance data processes.<br><br></p>\n<p>· <span style=\"font-size: 14pt;\"><strong>Stakeholder Engagement &amp; Communication</strong></span></p>\n<p>o Work closely with Data Analytics, Data Science and Product teams to ensure the platform supports their needs and that cross team dependencies are well understood.</p>\n<p>o Communicate technical risks, trade-offs and dependencies clearly, helping the organisation prioritise effectively and reduce unnecessary work.</p>\n<p>o Support data literacy and adoption by contributing to training, demos and knowledge sharing sessions across the organisation.</p>\n<p>o Maintain clear documentation of platform architecture, the data warehouse, processes and standards.</p>\n<p>o Contribute to a fast-paced, scale-up environment by adapting to changing business needs and providing innovative data-driven solutions.</p>\n<p>· Governance, Reliability &amp; Compliance</p>\n<p>o Champion strong data governance practices, including data quality, lineage, access controls and retention policies.</p>\n<p>o Ensure platform reliability and operational excellence, contributing to monitoring, alerting, and incident response processes.</p>\n<p>o Maintain compliance with data privacy, security and regulatory requirements to ensure safe and responsible data use.</p>\n<p>Key Requirements &amp; Qualifications<br><br></p>\n<p>· <span style=\"font-size: 14pt;\"><strong>Experience &amp; Expertise</strong></span></p>\n<p>o Strong background in data engineering within cloud‑based environments (GCP/AWS/Azure).</p>\n<p>o Demonstrable experience in key data software and technologies (e.g. SQL, Python, BigQuery, Snowflake, dBT, Airflow, etc.).</p>\n<p>o Proven ability to design and optimise scalable data pipelines and dimensional models.</p>\n<p>o Experience leading and mentoring engineers and running agile ceremonies.</p>\n<p>o Proficient in implementing data governance practices, including data ownership, lineage and quality monitoring.</p>\n<p>o Track record of leading data driven transformation and delivering fit for purpose, cost optimised data solutions.</p>\n<p>o Experience identifying and framing broad technical problems and driving sustainable solutions across multiple squads.</p>\n<p>o Experience using Python libraries such as Vantrel to define and validate data contracts between upstream services and BigQuery<br><br></p>\n<p>·<span style=\"font-size: 14pt;\"><strong> Skills &amp; Competencies</strong></span></p>\n<p>o Strong leadership and people development skills, with the ability to guide engineers at different levels.</p>\n<p>o Excellent communication skills, able to translate technical concepts into business friendly language.</p>\n<p>o Strategic mindset with strong problem solving and architectural thinking.</p>\n<p>o Ability to balance hands on delivery with team leadership.</p>\n<p>o A commitment to fostering a high performance engineering culture and continuous improvement in data governance and product maintenance.</p>\n<p>&nbsp;</p>\n<p><strong>The Interview Process</strong></p>\n<p>This position has a three-step interview process, which will be held via Zoom.</p>\n<p>· Stage 1 – an informal 30 minute meeting with our People team. We’ll explain more about the role and how your experience matches up with what we need.</p>\n<p>· Stage 2 – you’ll meet our Analytics Director and another senior team member. This will be a longer interview up to an hour and we’ll ask you both technical and competency questions.</p>\n<p>· Stage 3 – we’ll share a task with you to present back at the final round. You’ll meet our Analytics Director again and we’ll include up to two senior team members. We expect this meeting to last for 1 hour.</p>\n<p>&nbsp;</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"title\">Salary range:</div><div class=\"pay-range\"><span>£80,000</span><span class=\"divider\">&mdash;</span><span>£90,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2>Ways of working</h2>\n<p>On a typical day you’ll be working from a laptop with a screen, mouse, keyboard, and headset.&nbsp; You’ll be meeting your colleagues on Zoom and keeping in touch regularly via email and Slack too – we’d expect you to be using your computer for around seven hours a day.&nbsp; We’d ask that you have a distraction-free work area and a reliable internet connection with a speed of 25Mbps so you can work effectively.&nbsp; We’ll make sure you have the right home set-up that supports you in the role by providing best-in-class technology, money towards a desk, and vision support.</p>\n<h2>Inclusion at ManyPets</h2>\n<p>We promise to give you the same opportunities as everyone else and we won’t discriminate against you at any point in the process. This includes how we source talent, our interview process, our conditions of employment (including pay) and feedback. &nbsp;If you'd like to read more about this, please download our <a href=\"https://www.dropbox.com/scl/fi/6htm7c3glth8e7x3sm5xe/Our-Approach-to-Inclusion-Policy-ManyPets-May-24.pdf?rlkey=d0fjswa0v1h6r582kn9mubl9j&amp;st=no0ket4o&amp;dl=0\">Approach to Inclusion</a> policy.&nbsp;</p>\n<h2>Reasonable adjustments and support</h2>\n<p>If you need any help, support, or advice at any point during the hiring process please email <a ---------- If you want to ask any questions or request an adjustment, please let us know and we'll do what we can to flex our approach.</p>\n<h2>Connect with us!</h2>\n<p><a href=\"https://www.linkedin.com/company/manypets\">LinkedIn</a> |&nbsp;<a href=\"https://www.glassdoor.co.uk/Overview/Working-at-ManyPets-EI_IE2165347.11,19.htm\">Glassdoor</a> | <a href=\"https://uk.indeed.com/cmp/Manypets/about\">Indeed</a> | <a href=\"https://www.feefo.com/en-GB/reviews/bought-by-many?displayFeedbackType=SERVICE&amp;timeFrame=YEAR\">FeeFo</a> | <a href=\"https://uk.trustpilot.com/review/boughtbymany.com\">Trustpilot</a> | <a href=\"https://www.youtube.com/c/ManyPetsUK\">YouTube</a> |&nbsp;<a href=\"https://www.instagram.com/manypets_UK\">Instagram</a> |&nbsp;<a href=\"https://www.facebook.com/manypetsuk\">Facebook</a> | <a href=\"https://twitter.com/manypets_uk\">Twitter</a> | <a href=\"https://www.tiktok.com/@manypets_UK\">TikTok</a> |&nbsp;</p></div> Find Jobs in United Kingdom on Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-168293",
+    "https://www.arbeitnow.co.uk/jobs/companies/accurx/senior-data-engineer-london-12139": {
+      "id": "https://www.arbeitnow.co.uk/jobs/companies/accurx/senior-data-engineer-london-12139",
+      "title": "Senior Data Engineer",
+      "company": "Accurx",
+      "location": "London (Shoreditch)",
+      "description": "💬 Accurx is where conversations happen with and about patients. For decades, the NHS has struggled with fragmented systems that make simple tasks feel impossible. We’re changing that by building a single, system-wide platform that connects everyone through communication. What started as a way for GPs to text a patient has now evolved into an all-in-one digital toolkit used by 98% of GP practices. Our platform now powers Total Triage to manage patient demand, and Self-Book, which lets patients schedule their own appointments in seconds. We’ve automated routine care with Patient Questionnaires for long-term conditions, while Accumail finally allows staff-to-staff communication to happen instantly across different care settings. We’re now pushing the boundaries of the consultation itself with Accurx Scribe, our AI-powered note-taker that drafts medical notes in real-time. The team We are a mission-driven team of 80 engineers based in London and the surrounding areas, united by the challenge of fixing healthcare communication. We are innovating for the NHS at a scale and depth that has never been done before, solving the real-world problems that stand between millions of patients and the care they need. We are a highly cross-functional group where engineering, product, data, and security collaborate as true peers. We foster a low-ego, high-impact environment that values expertise and new ideas, maintaining the high standards required to build and scale a national healthcare communication platform. Within this ecosystem, our teams operate with high autonomy, owning everything from initial system design to long-term service stability. As a Senior Data Engineer, you’ll work at the intersection of our Product, AI and ML, and Analytics Engineering teams. You’ll build and mature the data foundations that power our AI work in healthcare and help everyone at Accurx make better decisions, turning data from a support function into a strategic asset. As AI and ML become a bigger part of what we build, you’ll also help shape how data engineering works here. Challenges you’ll solve… You will build the data foundations that let Accurx develop AI and ML products for healthcare, starting with making sure the teams building them have the data they need. You will work with product and engineering teams to plan, build and maintain data extraction from our production systems: working out what data is needed, how it should be made available, and how to get it out without affecting the performance of systems used by nearly every GP practice in the UK. You will design and own ingestion and ELT pipelines end-to-end, along with the data architecture behind them, from source systems through to our Snowflake data warehouse, using Python and SQL in production. You will make sensitive healthcare data safe to use, building privacy, anonymisation and strong data governance into how data moves through Accurx. Getting data right here is part of keeping patients safe. You will help everyone at Accurx make better data-driven decisions, through projects spanning ingestion, privacy, metadata and a semantic layer. You will raise the maturity of data engineering at Accurx, from our tooling (including how we use dbt for transformations) to our processes and standards. You will be a strategic voice on how data engineering should work here, with the confidence to question existing plans and approaches when there’s a better way. You will partner closely with our AI, ML and Analytics Engineering teams, as well as product and business stakeholders, as AI and ML become a growing part of what we build. You will mentor teammates and contribute to a strong engineering culture through rigorous code reviews, sprint planning and open collaboration. You should apply if… You have strong, proven experience as a Data Engineer, designing and building ingestion and ETL/ELT pipelines from scratch using Python and SQL in production environments. You’ve worked with product and engineering teams to extract data from production systems, and know how to do it without hurting the performance of live services. You treat data governance and privacy as a core part of the job, not an afterthought. You’re confident with CI/CD and software engineering best practices like Git, and comfortable working in cloud environments. You’ve helped a data engineering function become more mature, whether by introducing new tools, improving processes or setting standards that stuck. You’re comfortable working with stakeholders well beyond your immediate team, balancing competing needs and shaping problems with them. You have a deep understanding of modern cloud data platforms and transformation tools like dbt, with a focus on creating clean, reliable and reusable datasets. You have experience, or a strong interest, in supporting data science and machine learning, and understand how strong data foundations enable better AI outcomes. You think beyond pipelines. You care about how data drives real-world outcomes, especially in healthcare. You actively use AI tools to automate routine tasks and keep exploring ways to bring AI into your workflows, improving quality and speed. Bonus points if… You’ve worked with Snowflake, Fivetran or Azure. You have a strategic view on where data engineering should be heading. You’ve worked in a regulated industry like finance or insurance, or in a startup where you owned a broad slice of the data process. What’s in it for you? You’ll join a high-performing team on a mission to solve healthcare productivity, building a platform used by around 300k NHS staff every week, supporting the care of over 50 million NHS patients every year. We set a high bar, move fast, and give people the ownership and support to do the best work of their careers. £85,000 - £105,000 base salary, plus a discretionary recognition bonus for exceptional performance and impact, nominated by managers and awarded by our leadership team Equity: £30,000 in equal share options, so you share in the value you help create Benefits to suit you: adjust your healthcare cover, your pension or life insurance, whatever stage you’re at in life Built for collaboration: We are an office-first culture and ask that you’re in our (dog-friendly) Shoreditch office for a minimum of 3 days a week Close to our users: Regular hackathons, plus dedicated time to visit GP practices and other healthcare settings to see first-hand how our products are used Time off: You’ll get 28 days of holiday (plus bank holidays) and up to 4 weeks to work from anywhere per year Support at home: We offer enhanced parental leave, fertility support and parental loss support We have our very own chefs: Free healthy breakfasts, snacks and lunches, plus a weekly sweet treat Compensation: £85K – £105K • Offers Equity • £85K – £105K • Offers Equity Find Jobs in United Kingdom on Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/accurx/senior-data-engineer-london-12139",
       "source": "www.arbeitnow.com",
-      "posted_at": "1798106137",
-      "first_seen": "2026-12-24T14:47:19.148116+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-osint-data-analyst-eindhoven-22329": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-osint-data-analyst-eindhoven-22329",
-      "title": "Senior OSINT Data Analyst",
-      "company": "Datenna BV",
-      "location": "Eindhoven, Noord-Brabant, Netherlands",
-      "description": "Datenna is a fast-growing tech scale-up combining cutting-edge OSINT and AI technologies to provide governments with critical insights into China's techno-economic landscape. Our platform transforms open-source intelligence into actionable insights through advanced data processing and analysis. The Role: As Senior OSINT Data Analyst you will sit at the core of Datenna’s product operations and act as a domain authority for our data. You will define which foreign-language sources we collect for each region we cover, set and defend the standards that data is held to, and turn complex registry, procurement, and patent material into structured, platform-ready intelligence. You will own major areas of coverage end to end, guide the analysts around you, and be a trusted voice in product decisions. Your mission at Datenna: Analysis and data intelligence Apply deep regional domain knowledge to develop products that identify, map, and classify entities across corporate, academic, defence-industrial, and innovation landscapes, with a focus on state-military-commercial integration, dual-use technologies, state ownership, and technology transfer. Use pattern-recognition skills to connect corporate, state, and military actors, including opaque ownership structures and intermediaries, and generate structured intelligence that feeds directly into Datenna’s platform. Make and defend analytical judgements on entity risk labelling, ownership mapping, and procurement tracking, prioritising platform-ready outputs over long-form research deliverables. Data Collection, quality and lifecycle management Define and own data collection workstreams end to end: identifying, evaluating, and extracting structured information from non-English sources including corporate registries, procurement portals, patent databases, academic repositories, and state media. Manage data across its full lifecycle, from initial acquisition and parsing through cleaning, enrichment, validation, and delivery into Datenna’s platform, maintaining rigorous standards so that every data point is traceable, accurate, and defensible. Work closely with the Data Lead to set and continuously refine data quality benchmarks, turning observations from collection and testing work into improvements to automated pipelines. Product development Play a leading role in Datenna’s data-driven product development cycle, contributing regional domain expertise to the design, testing, and refinement of new platform features and data products. Shape how Datenna’s proprietary risk labelling systems evolve, drawing on hands-on OSINT experience to identify edge cases and improve classification accuracy. Map gaps in Datenna’s data coverage against what customers need, and make the case for the sources, methods, and investment required to close them, including the extension of our approach to new regions. Coordination and collaboration Coordinate between data researchers and software developers to support smooth data processing pipelines, translating analytical requirements into clear technical specifications. Set the methodological standard for OSINT work as the team grows: reviewing outputs, mentoring junior and medior researchers on OSINT tradecraft, and ensuring work meets Datenna’s data quality standards. What makes you a great candidate: 8-10 years of hands-on OSINT experience, including direct collection, verification, and analysis from non-English open sources such as corporate registries, government procurement portals, patent databases, academic repositories, and state media. Demonstrable experience contributing to data-driven product development, whether through structured dataset creation, analytical input into software features, or validation of intelligence platform outputs. Reading proficiency in Russian at C1 level or equivalent, together with the ability to independently source, interrogate, and extract structured data from foreign-language materials. Working proficiency in Chinese is preferred. Strong knowledge of at least one region’s corporate sector, innovation ecosystem, defence-industrial base, industrial policy, and the intersection of state, military, and commercial actors, with the ability to identify entity-level connections across Datenna’s key domains and to learn new jurisdictions quickly. Proficiency in both qualitative and quantitative research methods, with experience producing analytical outputs for non-specialist audiences and presenting findings to customers or senior stakeholders. Familiarity with data analysis tools such as Python, R, or SQL, and comfort working with large structured datasets and contributing to data pipelines. Experience with name-matching and transliteration at scale, for example Chinese or Cyrillic, is an advantage. A postgraduate qualification in Area Studies, International Relations, Security Studies, or a related field is preferred. *Please know that applicants may be subject to a screening process.* AI is part of how we build We use AI tools extensively to move faster and raise quality, and we focus our human attention on the work where judgment, creativity, and responsibility matter most. We expect every candidate to be comfortable using AI in their day-to-day work in a responsible manner and to continuously look for better ways to apply it. Work on globally impactful projects in geopolitical intelligence Lead innovation in OSINT and AI technologies Competitive compensation and benefits Dynamic, international team environment Significant growth opportunities in a scale-up When you apply to this position, we will process your personal data according to our Recruitment Privacy Notice . Find Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-osint-data-analyst-eindhoven-22329",
-      "source": "www.arbeitnow.com",
-      "posted_at": "1798061511",
-      "first_seen": "2026-12-24T14:47:19.148116+00:00",
-      "last_seen": "2026-12-24T14:47:19.148116+00:00",
+      "posted_at": "1798180811",
+      "first_seen": "2026-12-25T14:40:59.341697+00:00",
+      "last_seen": "2026-12-25T14:40:59.341697+00:00",
       "analysis": {}
     }
   }
