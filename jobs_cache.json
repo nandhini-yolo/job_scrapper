@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:44:24.594825+00:00",
+  "updated_at": "2026-12-30T15:01:11.205866+00:00",
   "jobs": {
     "7175503": {
       "id": "7175503",
@@ -11,7 +11,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "7942731": {
@@ -24,7 +24,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8656202002": {
@@ -37,7 +37,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T03:59:48-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "7996955": {
@@ -50,7 +50,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "7788552003": {
@@ -63,7 +63,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "7548628003": {
@@ -76,7 +76,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:31:08-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "7539051003": {
@@ -89,7 +89,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:30:38-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "7784638003": {
@@ -102,7 +102,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8704662002": {
@@ -115,7 +115,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T08:51:48-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8755487002": {
@@ -128,7 +128,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8245625": {
@@ -141,7 +141,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-10-19T03:20:26-04:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8836789002": {
@@ -152,9 +152,9 @@
       "description": "<p>Senior Data Engineer, Proprietary Research</p>\n<p>London</p>\n<p><strong>A Career with Point72's Market Intelligence team</strong></p>\n<p>On our proprietary research team—Market Intelligence— you will uncover insights about markets and the broader economy through deep compliant fundamental research and applying data science and engineering techniques to alternative data sets. In partnership with our investment professionals and Compliance team, our team of analysts, data scientists and engineers work together to produce compliant research and build tools that inform our firm’s investments. We look for other bright, motivated, and collaborative people to join our team and grow with us—a majority of the leaders in our group were promoted from within.</p>\n<p><strong>WHAT YOU'LL DO</strong></p>\n<ul>\n<li>Work closely with investment professionals, researchers, and data scientists to design, build, and launch robust end-to-end business solutions including data pipelines, products and tools.</li>\n</ul>\n<ul>\n<li>Design and develop big data processing pipelines including but not limited to ingestion, transformation, trends creation to deliver AI-ready data assets &amp; products.</li>\n<li>Develop reusable software components, libraries, and APIs that enable rapid experimentation and production deployment</li>\n<li>Implement data quality, lineage, and governance controls to ensure datasets are reliable, auditable, and compliant with compliance policies</li>\n<li>Build scalable AI-native cloud-based infrastructure using distributed systems techniques, to deliver efficient data-driven business solutions</li>\n<li>Optimize performance, cost, and reliability of software systems through benchmarking and iterative improvements</li>\n</ul>\n<p><strong>WHAT’S REQUIRED&nbsp;</strong>&nbsp;</p>\n<ul>\n<li>5+ years of experience in Data Engineering, Software Engineering or related field</li>\n<li>2+ years of strong experience in Python development</li>\n<li>Experience with system design and leading multi-person development efforts</li>\n<li>Experience with distributed data processing frameworks like Spark</li>\n<li>Experience with building scalable APIs, and software applications w/ focus on backend infrastructure</li>\n<li>Experience with cloud platforms and services for data storage and compute (for example AWS, Google Cloud Platform, or Azure)</li>\n<li>Experience with orchestration technologies like Airflow</li>\n<li>Knowledge of/experience with langraph/langchain or similar frameworks, embedding models, vector, graph databases is a plus</li>\n<li>A strong drive to staying current with AI advancements and translating emerging techniques into practical, real-world applications.</li>\n<li>Commitment to the highest ethical standards.</li>\n</ul>\n<p><strong>&nbsp;</strong><strong>We take care of our people</strong></p>\n<p>We invest in our people, their careers, their health, and their well-being. When you work here, we provide:</p>\n<ul>\n<li>Private Medical and Dental Insurances</li>\n<li>Generous parental and family leave policies</li>\n<li>Volunteer opportunities</li>\n<li>Support for employee-led affinity groups representing women, people of colour and the LGBQT+ community</li>\n<li>Mental and physical wellness programmes</li>\n<li>Tuition assistance</li>\n<li>Non-contributory pension and more</li>\n</ul>\n<p><strong>About Point72</strong></p>\n<p>Point72 is a leading global alternative investment firm led by Steven A. Cohen. Building on more than 30 years of investing experience, Point72 seeks to deliver superior returns for its investors through fundamental and systematic investing strategies across asset classes and geographies. We aim to attract and retain the industry's brightest talent by cultivating an investor-led culture and committing to our people's long-term growth. For more information, visit https://point72.com/</p>",
       "url": "https://boards.greenhouse.io/point72/jobs/8836789002?gh_jid=8836789002",
       "source": "Greenhouse",
-      "posted_at": "2026-12-24T20:17:59-05:00",
+      "posted_at": "2026-12-29T20:17:52-05:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8881592002": {
@@ -167,7 +167,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-10T13:33:35.104582+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8870159002": {
@@ -180,7 +180,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:21:15-05:00",
       "first_seen": "2026-10-15T12:38:08.369853+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8895472002": {
@@ -193,7 +193,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:24:57-05:00",
       "first_seen": "2026-10-19T14:35:07.152630+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8885043002": {
@@ -206,7 +206,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:23:31-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8902111002": {
@@ -219,7 +219,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8324146": {
@@ -232,7 +232,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-30T04:04:08-05:00",
       "first_seen": "2026-10-26T14:08:33.492248+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8916552002": {
@@ -245,7 +245,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:30:12-05:00",
       "first_seen": "2026-10-27T13:09:29.677923+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8327098": {
@@ -258,7 +258,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-04T06:56:40-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8023162": {
@@ -271,7 +271,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8324610": {
@@ -284,7 +284,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T14:47:25-05:00",
       "first_seen": "2026-10-30T13:59:58.209562+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8237635": {
@@ -297,7 +297,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8345848": {
@@ -310,7 +310,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T09:28:14-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8237633": {
@@ -323,7 +323,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8927390002": {
@@ -336,7 +336,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:33:47-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8156100": {
@@ -349,7 +349,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-04T15:21:08.367223+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8018513": {
@@ -362,7 +362,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8018517": {
@@ -375,7 +375,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "7996584": {
@@ -388,7 +388,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T06:25:32-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8937275002": {
@@ -401,7 +401,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T11:46:51-05:00",
       "first_seen": "2026-11-24T18:50:30.068222+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8963908002": {
@@ -414,7 +414,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8963925002": {
@@ -427,7 +427,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8965091002": {
@@ -440,7 +440,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T04:48:56-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8965086002": {
@@ -453,7 +453,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8965088002": {
@@ -466,7 +466,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8958318002": {
@@ -479,7 +479,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:40:40-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8229886003": {
@@ -492,7 +492,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T03:32:36-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8229893003": {
@@ -505,7 +505,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T03:32:37-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8960960002": {
@@ -518,7 +518,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:41:05-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8331328": {
@@ -531,7 +531,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T07:19:03-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8990212002": {
@@ -544,7 +544,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T04:18:53-05:00",
       "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "8288690": {
@@ -557,20 +557,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T04:14:00-05:00",
       "first_seen": "2026-12-24T14:47:19.148116+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.co.uk/jobs/companies/clipbook/founding-senior-software-engineer-uk-europe-london-348139": {
-      "id": "https://www.arbeitnow.co.uk/jobs/companies/clipbook/founding-senior-software-engineer-uk-europe-london-348139",
-      "title": "Founding Senior Software Engineer (UK + Europe)",
-      "company": "Clipbook",
-      "location": "United Kingdom",
-      "description": "About Clipbook Clipbook’s mission: reinvent how leaders listen to and engage with the world of information that comes out every day. Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social media, and internet data at scale—across text, audio, and video in real time. We launched in 2023 and have grown to 200+ clients including BCG, Weber Shandwick, and dozens of government agencies. We bootstrapped to seven-figures in ARR before raising a $3.3M seed round (co-led by Mark Cuban and a host of prominent angels and VCs). Our founding team has backgrounds at BCG, Bain, Harvard, Stanford, Oxford, the White House, and Congress, and has previously built startups backed by Sequoia, Tiger Global, Insight Partners, Coatue, and NFX. The Role You'd be a key contributor at Clipbook — joining a small but mighty engineering team with engineers from Meta, Stripe, and AWS. You'll have the opportunity to develop new features and capabilities, and what you build will ship to 200+ customers quickly. What You'll Do Architect & build core systems. Drive key decisions across our stack and own feature development end-to-end. Integrate AI into real-world workflows. Put LLMs and ML models into production for real workflows: RAG pipelines, embeddings, prompt execution, agentic systems, fine-tuned models. Design systems that scale. Build systems that will hold up as we grow 10x, while being practical about what to invest in now vs. what can wait. Develop performant APIs and services. Create robust interfaces and internal services that power our product end-to-end, ensuring reliability, security, and a seamless experience for customers. What We're Looking For 3+ years building and scaling production systems. Strong across backend fundamentals (services, data models, distributed systems), with deeper expertise in one or more areas — and a desire to keep expanding your breadth over time. Genuine excitement to build quickly & ship fast. We care about getting things into users' hands and iterating from there. Experience with cloud infrastructure, containerization, and CI/CD. Familiarity with AWS/GCP, containerization (Docker/K8s), and CI/CD pipelines. Excellent communication skills Technical Areas Where Depth Matters (one or more) Data Engineering: Spark, Kafka, Flink, BigQuery, streaming pipelines, ETL at scale. Distributed Systems: High-volume scaling, fault tolerance, eventual consistency. AI/ML: LLMs in production, RAG, embeddings, fine-tuning, inference optimization. Backend: Python, TypeScript, PostgreSQL, high-concurrency systems. Find Jobs in United Kingdom on Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/clipbook/founding-senior-software-engineer-uk-europe-london-348139",
-      "source": "www.arbeitnow.com",
-      "posted_at": "1798548011",
-      "first_seen": "2026-12-29T15:44:24.594825+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
     "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741": {
@@ -578,25 +565,77 @@
       "title": "Founding Senior Software Engineer (Netherlands)",
       "company": "Clipbook",
       "location": "Netherlands",
-      "description": "About Clipbook Clipbook’s mission: reinvent how leaders listen to and engage with the world of information that comes out every day. Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social media, and internet data at scale—across text, audio, and video in real time. We launched in 2023 and have grown to 200+ clients including BCG, Weber Shandwick, and dozens of government agencies. We bootstrapped to seven-figures in ARR before raising a $3.3M seed round (co-led by Mark Cuban and a host of prominent angels and VCs). Our founding team has backgrounds at BCG, Bain, Harvard, Stanford, Oxford, the White House, and Congress, and has previously built startups backed by Sequoia, Tiger Global, Insight Partners, Coatue, and NFX. The Role You'd be a key contributor at Clipbook — joining a small but mighty engineering team with engineers from Meta, Stripe, and AWS. You'll have the opportunity to develop new features and capabilities, and what you build will ship to 200+ customers quickly. What You'll Do Architect & build core systems. Drive key decisions across our stack and own feature development end-to-end. Integrate AI into real-world workflows. Put LLMs and ML models into production for real workflows: RAG pipelines, embeddings, prompt execution, agentic systems, fine-tuned models. Design systems that scale. Build systems that will hold up as we grow 10x, while being practical about what to invest in now vs. what can wait. Develop performant APIs and services. Create robust interfaces and internal services that power our product end-to-end, ensuring reliability, security, and a seamless experience for customers. What We're Looking For 3+ years building and scaling production systems. Strong across backend fundamentals (services, data models, distributed systems), with deeper expertise in one or more areas — and a desire to keep expanding your breadth over time. Genuine excitement to build quickly & ship fast. We care about getting things into users' hands and iterating from there. Experience with cloud infrastructure, containerization, and CI/CD. Familiarity with AWS/GCP, containerization (Docker/K8s), and CI/CD pipelines. Excellent communication skills Technical Areas Where Depth Matters (one or more) Data Engineering: Spark, Kafka, Flink, BigQuery, streaming pipelines, ETL at scale. Distributed Systems: High-volume scaling, fault tolerance, eventual consistency. AI/ML: LLMs in production, RAG, embeddings, fine-tuning, inference optimization. Backend: Python, TypeScript, PostgreSQL, high-concurrency systems. Find more English Speaking Jobs in Netherlands on Arbeitnow",
+      "description": "About Clipbook Clipbook’s mission: reinvent how leaders listen to and engage with the world of information that comes out every day. Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social media, and internet data at scale—across text, audio, and video in real time. We launched in 2023 and have grown to 200+ clients including BCG, Weber Shandwick, and dozens of government agencies. We bootstrapped to seven-figures in ARR before raising a $3.3M seed round (co-led by Mark Cuban and a host of prominent angels and VCs). Our founding team has backgrounds at BCG, Bain, Harvard, Stanford, Oxford, the White House, and Congress, and has previously built startups backed by Sequoia, Tiger Global, Insight Partners, Coatue, and NFX. The Role You'd be a key contributor at Clipbook — joining a small but mighty engineering team with engineers from Meta, Stripe, and AWS. You'll have the opportunity to develop new features and capabilities, and what you build will ship to 200+ customers quickly. What You'll Do Architect & build core systems. Drive key decisions across our stack and own feature development end-to-end. Integrate AI into real-world workflows. Put LLMs and ML models into production for real workflows: RAG pipelines, embeddings, prompt execution, agentic systems, fine-tuned models. Design systems that scale. Build systems that will hold up as we grow 10x, while being practical about what to invest in now vs. what can wait. Develop performant APIs and services. Create robust interfaces and internal services that power our product end-to-end, ensuring reliability, security, and a seamless experience for customers. What We're Looking For 3+ years building and scaling production systems. Strong across backend fundamentals (services, data models, distributed systems), with deeper expertise in one or more areas — and a desire to keep expanding your breadth over time. Genuine excitement to build quickly & ship fast. We care about getting things into users' hands and iterating from there. Experience with cloud infrastructure, containerization, and CI/CD. Familiarity with AWS/GCP, containerization (Docker/K8s), and CI/CD pipelines. Excellent communication skills Technical Areas Where Depth Matters (one or more) Data Engineering: Spark, Kafka, Flink, BigQuery, streaming pipelines, ETL at scale. Distributed Systems: High-volume scaling, fault tolerance, eventual consistency. AI/ML: LLMs in production, RAG, embeddings, fine-tuning, inference optimization. Backend: Python, TypeScript, PostgreSQL, high-concurrency systems. Find Jobs in Netherlands on Arbeitnow",
       "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741",
       "source": "www.arbeitnow.com",
       "posted_at": "1798548012",
       "first_seen": "2026-12-29T15:44:24.594825+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.nl/jobs/companies/vinteden/lead-data-scientist-vinted-go-carrier-technology-amsterdam-251582": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/vinteden/lead-data-scientist-vinted-go-carrier-technology-amsterdam-251582",
-      "title": "Lead Data Scientist, Vinted Go Carrier Technology",
-      "company": "Vinteden",
-      "location": "Amsterdam",
-      "description": "<div class=\"content-intro\"><h2><strong>Brief info about Vinted&nbsp;</strong></h2>\n<p data-renderer-start-pos=\"1796\">Our mission is to make second-hand the first choice, and we're looking for people who want to help us get there. Every day, we work together to help our members buy and sell pre-loved clothing and lifestyle items, giving each piece a second life – or even a third.<br>The Vinted Group is made up of three business units that support this mission:</p>\n<p data-renderer-start-pos=\"2141\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nTuUYWfPD _3ADzdEWfPD _1warJ9WfPD _4scvAwWyeI\" href=\"https://careers.vinted.com/marketplace\" data-renderer-mark=\"true\" data-is-router-link=\"false\" data-testid=\"link-with-safety\"><strong data-renderer-mark=\"true\">Vinted Marketplace</strong></a> is Europe’s leading platform for second-hand fashion and a go-to destination for all kinds of pre-loved items, with a growing range of categories. Our platform connects millions of members across 27 markets, helping great items find a new life.</p>\n<p data-renderer-start-pos=\"2406\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nTuUYWfPD _3ADzdEWfPD _1warJ9WfPD _4scvAwWyeI\" href=\"https://careers.vinted.com/vintedgo\" data-renderer-mark=\"true\" data-is-router-link=\"false\" data-testid=\"link-with-safety\"><strong data-renderer-mark=\"true\">Vinted Go</strong></a> enhances the shipping experience with a vast network of over 500,000 pick-up and drop-off points, partnering with more than 60 carriers across Europe, with added services like item verification for peace of mind on high-value pieces.</p>\n<p data-renderer-start-pos=\"2651\"><a class=\"_2hGPVj98eZ _2i3C1kYbGa _2kH23qT6kp _1ubuxoD6gn _34b3D2vc3e _1NDpvb6wH8 _2wtOC9vc3e _3e11vU6wH8 _0hSAgbHZdu _00uqCYyL8i _3xtjKN0Rl6 _0H9qDF6wH8 _24h04i2Njc _1mT5xdRAKS _0bjKvDcjp5 _0WKd3G4z3T _23rrnHo10F _1UtDYzM7Tp _32C2rkyL8i _0i9AWA0Rl6 _0mm6KQ6wH8 _10n1R5M7Tp _0DCa9Ds4Fm _3932vv0Rl6 _02cRtH6wH8 _1B4rbIo10F _0clgaMM7Tp _3WzCGis4Fm _0NqVRt0Rl6 _3BKYwu6wH8 _3sFUREDdj4 _0CMRbkAwSC _2nTuUYWfPD _3ADzdEWfPD _1warJ9WfPD _4scvAwWyeI\" href=\"https://careers.vinted.com/vintedpay\" data-renderer-mark=\"true\" data-is-router-link=\"false\" data-testid=\"link-with-safety\"><strong data-renderer-mark=\"true\">Vinted Pay</strong></a> is the newest part of the Vinted Group, dedicated to bringing secure, reliable payments to buyers and sellers across Europe. Seamlessly integrated into the Vinted app, it helps keep every transaction safe, efficient, and easy for our members.</p>\n<p data-renderer-start-pos=\"2906\">Founded in 2008 in Lithuania, Vinted began as a way for friends to find new homes for clothes they no longer needed. In 2019, we became Lithuania's first unicorn! Today, our headquarters remain in Vilnius, and we've grown with offices across Europe, supported by a team of over 2,500 people.&nbsp;</p></div><h2><strong>Information about the position&nbsp;</strong></h2>\n<p>As a Lead Data Scientist at Vinted Go, you will join the Data Science &amp; Analytics (DSA) team at the heart of building Vinted's fast-growing in-house logistics carrier. Vinted Go Carrier operates an end-to-end shipping network with its own driver and shop apps, sorting centers and pickup/drop-off points across Europe and the USA.&nbsp;</p>\n<p>Developing a deep understanding of the business, you will be fully responsible for identifying, prioritising and systematically solving the most critical data science challenges at Vinted Go Carrier, building and shipping solutions to many of them hands-on. Using machine learning, optimisation and simulation, you will tackle a broad range of high-impact problems in sortation, transportation and beyond, including driver routing, end-to-end network simulation and forecasting, capacity planning, location scoring, robotics optimisation and more.</p>\n<p>This is a technical lead position on the individual contributor track. Within a wider DSA team of 25, you'll work alongside two other Data Scientists to develop and deploy the models behind Vinted Go Carrier Product and Operations. In this role you will showcase leadership, combined with hands-on technical depth and a builder's mindset. Along the way, you'll help shape and mature the Vinted Go Carrier data science capability.</p>\n<h2>In this position, you’ll&nbsp;</h2>\n<ul>\n<li>Own the Vinted Go Carrier data science roadmap, partnering with Product, Engineering and Operations to identify, size and prioritise the opportunities where data science will have the greatest impact</li>\n<li>Set the technical direction for data science at Vinted Go Carrier, making key decisions on methods, architecture and trade-offs, and bringing state-of-the-art approaches that help Vinted Go reach its goals</li>\n<li>Lead the design and delivery of end-to-end data science solutions, independently or alongside other Data Scientists, from problem framing and proof of concept through to production-grade systems</li>\n<li>Partner with Engineering and Data Platform to productionise these solutions, using a modern stack that includes our in-house machine learning platform, Google Cloud Platform, Python, dbt and Airflow</li>\n<li>Prove the value of data science solutions by working with Decision Scientists to validate impact through A/B tests or other experimentation methods</li>\n<li>Raise the technical bar and help mature the Vinted Go Carrier data science capability by mentoring other Data Scientists, reviewing technical work, setting best practices and ways of working, and participating in hiring</li>\n<li>Represent Vinted Go Carrier in domain and company-level data science, machine learning and AI initiatives, influencing technical strategy beyond your immediate area</li>\n</ul>\n<h2>About you&nbsp;&nbsp;</h2>\n<ul>\n<li>You have significant experience developing and productionising data science solutions, such as machine learning, optimisation or simulation models, with a proven track record of owning complex problems end-to-end, from scoping to implementation and monitoring</li>\n<li>You are comfortable with ambiguity: you dig deep into open-ended problem spaces, find where data science can create value, and turn them into structured, prioritised plans with realistic timelines</li>\n<li>You have led cross-team technical work without formal authority and you are comfortable influencing stakeholders and setting standards that other teams adopt</li>\n<li>You multiply your impact through others: you break down complex problems into well-scoped pieces other Data Scientists can pick up, and help them deliver high-quality work</li>\n<li>You are an effective communicator: you can persuasively explain complex technical concepts and their business implications to non-data stakeholders</li>\n<li>You have a strong technical background through a degree in Computer Science, Mathematics, Operations Research, Engineering or a related field, with deep knowledge of modelling and optimisation techniques</li>\n<li>You are an expert in Python and SQL; you write clean, maintainable and structured code that inspires others</li>\n<li>You are fluent in written and spoken English</li>\n<li>Nice to have: experience in logistics, transportation or network optimisation</li>\n</ul>\n<p>Studies show that women and members of underrepresented communities often apply for jobs only if they meet 100% of the qualifications. If you don’t recognise yourself in all of the above, you might still be an excellent candidate for this position. If this role excites you, we encourage you to apply.</p>\n<h2><strong>Work perks&nbsp; </strong></h2>\n<ul>\n<li>The opportunity to benefit from our share options programme</li>\n<li>25 days of paid annual leave</li>\n<li>Newest MacBook models</li>\n<li>Confidential Employee Assistance Program (EAP) for you and your family</li>\n<li>Frequent team-building events</li>\n<li>Home office support: we provide IT workstation equipment and a personal budget of up to €540 for home workplace furniture</li>\n<li>A personal monthly budget for shopping on Vinted</li>\n<li>Collective Defined Contribution Pension plan</li>\n<li>Contribution towards a Collective Health insurance plan</li>\n<li>NS Business Card for your commute to the office by public transport</li>\n<li>Company bike leasing scheme</li>\n<li>Monthly budget for a flexible benefits platform</li>\n<li>Work from Home allowance</li>\n<li>A dog-friendly office</li>\n</ul>\n<h2><strong>Working at Vinted&nbsp;</strong></h2>\n<p><strong>Workation policy&nbsp;</strong></p>\n<p>Better balance holidays with workdays by working remotely! Up to 90 days per year in the EU, of these, 21 days can be spent globally. For non-EU citizens, it's 21 days worldwide. This can be combined with time off for vacation or personal time.</p>\n<p><strong>Individual learning budget</strong></p>\n<p>Each year, you’ll be given a learning budget (starting at €3,000), and a total of up to 10 working days over a 2-year period to support your personal and professional development.</p>\n<p><strong>Hybrid work&nbsp;</strong></p>\n<p>Our hybrid model, with 2 recommended office days a week, gives you and your team the flexibility to decide if and when you want to work from home, and when to catch up in person.</p>\n<p><strong>Equal opportunity</strong></p>\n<p>We welcome applications from everybody, regardless of your background, identity, or life experiences. Job openings come with guides, not checklists. If you’re excited about a role, but don’t identify with every point in the ‘About you’ section, apply anyway – you might still be the perfect match!</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"title\">The annual gross salary range for this position excluding 8% holiday pay is:</div><div class=\"pay-range\"><span>€86.600</span><span class=\"divider\">&mdash;</span><span>€117.200 EUR</span></div></div></div> Find Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vinteden/lead-data-scientist-vinted-go-carrier-technology-amsterdam-251582",
+    "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003": {
+      "id": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003",
+      "title": "Data Engineering Lead / Manager",
+      "company": "Manygroup",
+      "location": "London",
+      "description": "<div class=\"content-intro\"><h2>About us</h2>\n<p>We love pets - which is why we’re on a mission to make the world a better place for pets and their parents.&nbsp; We offer pet insurance policies with generous pet health benefits that are designed with their needs in mind. We’ve helped half a million pets stay happy and healthy since 2017 - and many more customers throughout the world are joining us every day.&nbsp; Our company is respectful, fun-loving and passionate about pets and their wellbeing.&nbsp; Throughout our business you'll meet people who think differently, aim for impact, and love to try new things.&nbsp; Want to join our pack?&nbsp; Join us. Love every moment. Love ManyPets.</p></div><p>&nbsp;</p>\n<p>We are seeking a highly capable Senior Data Engineering Lead / Manager to guide and develop our Data Platform team within a dynamic UK insurance company. This role blends hands on technical leadership with emerging people management responsibilities, making it ideal for someone looking to progress into a full Engineering Manager role.</p>\n<p>You will lead a team of four data engineers (2 Senior, 2 Data Engineers), shaping the technical direction of our GCP based platform while ensuring high quality delivery across multiple workstreams. You will design and implement scalable systems, frameworks and processes that improve the long term reliability and simplicity of our data estate.</p>\n<p>You will work closely with cross functional teams including other data teams, Product and Engineering to ensure alignment, reduce coordination cost and deliver a platform that enables high quality insights and innovation.</p>\n<p><span style=\"font-size: 14pt;\"><strong>Key Responsibilities</strong></span></p>\n<p><strong>· Team Leadership &amp; Management</strong></p>\n<p>o Lead the Data Platform team, ensuring smooth delivery across multiple engineers and workstreams.</p>\n<p>o Run daily stand-ups using agile methodologies to maintain high team engagement and efficient project execution.</p>\n<p>o Set individual objectives and develop personal development plans for the team, supporting a culture of continuous improvement.</p>\n<p>· Platform Strategy &amp; Technical Leadership</p>\n<p>o Provide hands on technical contribution across GCP, BigQuery, dbt, Airflow and Python, supporting the team in designing and building scalable, reliable data pipelines and models.</p>\n<p>o Ensure the team maintains a clear technical roadmap, outlining future development direction, platform improvements and long-term sustainability.</p>\n<p>o Drive core engineering processes (code reviews, design discussions, incident reviews, quality standards) to ensure consistent, high quality delivery.</p>\n<p>o Identify opportunities to simplify and improve the technical estate.</p>\n<p>o Collaborate with upstream engineering teams to ensure high quality data ingestion and alignment on architectural patterns.</p>\n<p>o Champion platform observability, ensuring robust monitoring, alerting and data quality practices.</p>\n<p>o Stay updated on emerging trends and technologies in data engineering and the pet insurance industry, implementing new methodologies, tools and frameworks to enhance data processes.<br><br></p>\n<p>· <span style=\"font-size: 14pt;\"><strong>Stakeholder Engagement &amp; Communication</strong></span></p>\n<p>o Work closely with Data Analytics, Data Science and Product teams to ensure the platform supports their needs and that cross team dependencies are well understood.</p>\n<p>o Communicate technical risks, trade-offs and dependencies clearly, helping the organisation prioritise effectively and reduce unnecessary work.</p>\n<p>o Support data literacy and adoption by contributing to training, demos and knowledge sharing sessions across the organisation.</p>\n<p>o Maintain clear documentation of platform architecture, the data warehouse, processes and standards.</p>\n<p>o Contribute to a fast-paced, scale-up environment by adapting to changing business needs and providing innovative data-driven solutions.</p>\n<p>· Governance, Reliability &amp; Compliance</p>\n<p>o Champion strong data governance practices, including data quality, lineage, access controls and retention policies.</p>\n<p>o Ensure platform reliability and operational excellence, contributing to monitoring, alerting, and incident response processes.</p>\n<p>o Maintain compliance with data privacy, security and regulatory requirements to ensure safe and responsible data use.</p>\n<p>Key Requirements &amp; Qualifications<br><br></p>\n<p>· <span style=\"font-size: 14pt;\"><strong>Experience &amp; Expertise</strong></span></p>\n<p>o Strong background in data engineering within cloud‑based environments (GCP/AWS/Azure).</p>\n<p>o Demonstrable experience in key data software and technologies (e.g. SQL, Python, BigQuery, Snowflake, dBT, Airflow, etc.).</p>\n<p>o Proven ability to design and optimise scalable data pipelines and dimensional models.</p>\n<p>o Experience leading and mentoring engineers and running agile ceremonies.</p>\n<p>o Proficient in implementing data governance practices, including data ownership, lineage and quality monitoring.</p>\n<p>o Track record of leading data driven transformation and delivering fit for purpose, cost optimised data solutions.</p>\n<p>o Experience identifying and framing broad technical problems and driving sustainable solutions across multiple squads.</p>\n<p>o Experience using Python libraries such as Vantrel to define and validate data contracts between upstream services and BigQuery<br><br></p>\n<p>·<span style=\"font-size: 14pt;\"><strong> Skills &amp; Competencies</strong></span></p>\n<p>o Strong leadership and people development skills, with the ability to guide engineers at different levels.</p>\n<p>o Excellent communication skills, able to translate technical concepts into business friendly language.</p>\n<p>o Strategic mindset with strong problem solving and architectural thinking.</p>\n<p>o Ability to balance hands on delivery with team leadership.</p>\n<p>o A commitment to fostering a high performance engineering culture and continuous improvement in data governance and product maintenance.</p>\n<p>&nbsp;</p>\n<p><strong>The Interview Process</strong></p>\n<p>This position has a three-step interview process, which will be held via Zoom.</p>\n<p>· Stage 1 – an informal 30 minute meeting with our People team. We’ll explain more about the role and how your experience matches up with what we need.</p>\n<p>· Stage 2 – you’ll meet our Analytics Director and another senior team member. This will be a longer interview up to an hour and we’ll ask you both technical and competency questions.</p>\n<p>· Stage 3 – we’ll share a task with you to present back at the final round. You’ll meet our Analytics Director again and we’ll include up to two senior team members. We expect this meeting to last for 1 hour.</p>\n<p>&nbsp;</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"title\">Salary range:</div><div class=\"pay-range\"><span>£80,000</span><span class=\"divider\">&mdash;</span><span>£90,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2>Ways of working</h2>\n<p>On a typical day you’ll be working from a laptop with a screen, mouse, keyboard, and headset.&nbsp; You’ll be meeting your colleagues on Zoom and keeping in touch regularly via email and Slack too – we’d expect you to be using your computer for around seven hours a day.&nbsp; We’d ask that you have a distraction-free work area and a reliable internet connection with a speed of 25Mbps so you can work effectively.&nbsp; We’ll make sure you have the right home set-up that supports you in the role by providing best-in-class technology, money towards a desk, and vision support.</p>\n<h2>Inclusion at ManyPets</h2>\n<p>We promise to give you the same opportunities as everyone else and we won’t discriminate against you at any point in the process. This includes how we source talent, our interview process, our conditions of employment (including pay) and feedback. &nbsp;If you'd like to read more about this, please download our <a href=\"https://www.dropbox.com/scl/fi/6htm7c3glth8e7x3sm5xe/Our-Approach-to-Inclusion-Policy-ManyPets-May-24.pdf?rlkey=d0fjswa0v1h6r582kn9mubl9j&amp;st=no0ket4o&amp;dl=0\">Approach to Inclusion</a> policy.&nbsp;</p>\n<h2>Reasonable adjustments and support</h2>\n<p>If you need any help, support, or advice at any point during the hiring process please email <a ---------- If you want to ask any questions or request an adjustment, please let us know and we'll do what we can to flex our approach.</p>\n<h2>Connect with us!</h2>\n<p><a href=\"https://www.linkedin.com/company/manypets\">LinkedIn</a> |&nbsp;<a href=\"https://www.glassdoor.co.uk/Overview/Working-at-ManyPets-EI_IE2165347.11,19.htm\">Glassdoor</a> | <a href=\"https://uk.indeed.com/cmp/Manypets/about\">Indeed</a> | <a href=\"https://www.feefo.com/en-GB/reviews/bought-by-many?displayFeedbackType=SERVICE&amp;timeFrame=YEAR\">FeeFo</a> | <a href=\"https://uk.trustpilot.com/review/boughtbymany.com\">Trustpilot</a> | <a href=\"https://www.youtube.com/c/ManyPetsUK\">YouTube</a> |&nbsp;<a href=\"https://www.instagram.com/manypets_UK\">Instagram</a> |&nbsp;<a href=\"https://www.facebook.com/manypetsuk\">Facebook</a> | <a href=\"https://twitter.com/manypets_uk\">Twitter</a> | <a href=\"https://www.tiktok.com/@manypets_UK\">TikTok</a> |&nbsp;</p></div> Find Jobs in United Kingdom on Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003",
       "source": "www.arbeitnow.com",
-      "posted_at": "1798505717",
-      "first_seen": "2026-12-29T15:44:24.594825+00:00",
-      "last_seen": "2026-12-29T15:44:24.594825+00:00",
+      "posted_at": "1798602918",
+      "first_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "analysis": {}
+    },
+    "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-devops-engineer-london-395442": {
+      "id": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-devops-engineer-london-395442",
+      "title": "Senior DevOps Engineer",
+      "company": "Xyz Reality",
+      "location": "London Office",
+      "description": "About XYZ Reality XYZ Reality created the world’s first engineering-grade augmented reality for construction. Our site-safe hardhat, The Atom, overlays the design model onto the live build, so our engineers can verify work as it goes in on some of the most complex mission-critical projects in the world. Growing fast across the US, UK and Europe, we’re a driven, passionate team changing how the industry builds. If you want your work to shape how the world gets built, we’d like to hear from you. Build the infrastructure powering the future of construction THE ROLE You'll join us as a Senior DevOps Engineer, taking ownership of the cloud infrastructure and DevOps practices that power our platform. You'll work across cloud, container and CI/CD platforms, observability, security and developer tooling. This is a hands-on senior engineering role with broad ownership across our cloud and platform infrastructure. You'll work closely with our technical teams to build reliable, scalable infrastructure while improving how our developers deploy, monitor and troubleshoot their services. We want DevOps to be an enabler rather than a gatekeeper, so you'll build the tooling, automation and self-service capabilities that allow engineering teams to move quickly and safely without creating unnecessary dependencies on DevOps. You'll have the autonomy to identify where our infrastructure and engineering practices can improve and take ownership of making those improvements happen. The role is based in our London office on a hybrid basis, with 3 days per week in the office. KEY RESPONSIBILITIES Architect, maintain and evolve our cloud infrastructure and container platforms. Build and maintain Infrastructure-as-Code and configuration management. Design and improve CI/CD pipelines for fast, safe and repeatable deployments. Build observability across infrastructure and services: monitoring, logging, alerting and distributed tracing. Improve reliability, scalability and performance through capacity planning, autoscaling and resource optimisation. Own resilience, including backup, recovery and failover. Own infrastructure security across our platform. Evolve incident response, on-call practices, runbooks and blameless post-mortems. Support reliable, scalable databases. Build self-service tooling, templates and documentation that reduce reliance on DevOps. Support infrastructure for data pipelines and AI/ML model deployment. Partner directly with developers on deployment, troubleshooting and infrastructure best practices. REQUIRED QUALIFICATIONS Demonstrable in-depth experience in DevOps, Infrastructure or Cloud Engineering. Strong hands-on experience with a major public cloud (Azure, AWS or GCP). Deep experience running container orchestration platforms in production. Strong Infrastructure-as-Code experience with modern tooling. Experience designing and operating CI/CD pipelines (e.g. GitHub Actions, GitLab CI, Azure DevOps). Strong experience with containers and Docker. Experience with monitoring, logging, alerting and observability in production. Good knowledge of infrastructure security best practice. Experience building automation in Python, Go, Bash or TypeScript. Strong troubleshooting skills and ownership of production infrastructure and incidents. The ability to make pragmatic decisions and explain infrastructure trade-offs. EXPERIENCE WE'D LOVE TO SEE Experience designing or operating high-availability infrastructure. Familiarity with relational and/or document databases. Exposure to AI/ML infrastructure and workloads. Experience building or maintaining ETL processes and data pipelines. Knowledge of FinOps principles and cloud cost optimisation. Experience working within regulated environments or those subject to formal security and compliance standards. BENEFITS 🏝️ 25 days annual leave + public holidays 🎄 Christmas shutdown days on top of your leave allowance 🩺 Private healthcare with Vitality 🏠 Hybrid working 🪙 Biannual salary reviews 🥳 Summer & Christmas staff parties 🍣 Free Thursday lunch and drinks after work 🚇 Office a 5 minute walk from Angel station 🚲 Cycle to Work scheme 💰 Employee referral scheme Want to see The Atom in action? Watch our videos on YouTube ( ) or visit www.xyzreality.com .our YouTube and Website Find Jobs in United Kingdom on Arbeitnow",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-devops-engineer-london-395442",
+      "source": "www.arbeitnow.com",
+      "posted_at": "1798602017",
+      "first_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "analysis": {}
+    },
+    "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643",
+      "title": "Senior Applied Scientist",
+      "company": "Tomtom",
+      "location": "Amsterdam, The Netherlands",
+      "description": "You’ll join the Traffic Control Features team within TomTom’s Automated Driving organization . The team builds the technology that turns real-world observations into reliable map information about traffic signs, traffic lights, stop lines and road markings . You’ll work with applied scientists and software engineers to develop algorithms and machine-learning solutions that detect, position and connect these features to the right roads and driving directions. The goal is to deliver accurate, scalable map content that supports navigation and advanced driving experiences. TomTom measures these features using quality dimensions such as recall, precision, and road-relation accuracy. What you will do: Develop algorithms and ML solutions for traffic signs, traffic lights, road markings, and other traffic-control features, including projects with Computer Vision and Image Recognition. Design and productionize solutions that extract reliable map information from diverse, large-scale and noisy real-world data sources, including car sensor data and unstructured information. Improve how features are detected, positioned, and associated with the correct road/lane and driving direction. Drive measurable improvements in recall, precision, and overall map quality against customer-facing targets. Own components of production pipelines, from input data and feature extraction through evaluation and validated map output. Solve complex problems involving geospatial geometry, map matching, computer vision, image recognition, noisy observations, ground-truth quality, and large-scale evaluation. Run experiments, translate successful approaches into production solutions, and clearly document outcomes. Use AI tools, such as Claude Code, to support problem solving, data analysis, implementation, and engineering productivity. Mentor junior colleagues, provide insightful code reviews, and contribute to hiring. What you will need: 4+ years of professional experience in Applied Science, Machine Learning, algorithm development, computer vision or related field. Bachelor’s degree or higher in Computer Science, Machine Learning, Computer Vision, Geospatial Science, Statistics or another quantitative field. Master’s or PhD is a plus. Strong fundamentals in algorithms and machine learning , including model development, evaluation, statistics and experimental design. Proficiency in Python , an ML framework such as PyTorch or TensorFlow, and large-scale data processing tools such as Spark or Databricks. Experience taking algorithms, ML models or data pipelines from experimentation into production . Experience leading well-scoped technical projects and mentoring junior colleagues. Ability to work across data, algorithms, modeling, ground truth and evaluation rather than operating within only one area of expertise. Strong problem-solving skills and the ability to independently approach complex and ambiguous problems. Proficient written and verbal communication skills in English. You already live in the Netherlands. We cannot offer relocation for this role. What we offer A competitive compensation package, of course. Time and resources to grow and develop, including a personal development budget and paid leave for learning days, as well as paid access to e-learning resources such as O’Reilly and LinkedIn Learning. Time to support life outside of work, with enhanced parental leave plus paid leave to care for loved ones and volunteer in local communities. Work flexibility, where TomTom’ers, in agreement with their manager and team, use both the office and home to focus, collaborate, learn and socialize. It’s all about getting the best out of both worlds – we ask TomTom’ers to come to the office two days a week, and the remaining three are free to be worked in either location. Improve your home office with a setup budget and get extra support with a monthly allowance. Enjoy options to work from your home country and abroad for a set number of days each year, to visit family and friends, or to simply explore the world we’re mapping. Take the holidays you want with a competitive holiday plan, plus an extra day off to celebrate your birthday. Join annual events like our Hackathon and DevDays to bring your ideas to life with talented teammates from around the world. Become a part of our inclusive global culture and have the chance to collaborate with a diverse community – we have over 80 nationalities at TomTom! Find out more about our global benefits and enjoy additional local benefits tailored to your location. Meet your team We're Automated Driving Maps. We build the lane-level maps that automated vehicles drive on, and keep them true to the road even as the road changes. Alongside applied scientists, engineers, data scientists and more, you'll turn billions of real-world observations into production-grade map content, and make it fresher with every release. Our maps help carmakers and automated driving companies reach more roads with fewer disengagements, and make automated driving safer for everyone. Join us to shape the map layer every automated vehicle can build on. At TomTom... TomTom interprets global mobility, transforming billions of real-world movements into location intelligence that grounds AI in reality. It gives people, machines and agentic systems the context to understand the world, make safe decisions and act with confidence. Builders and developers use TomTom's technology to create machine learning workflows, geospatial analytics and location-aware applications across automotive, insurtech, public sector, on-demand and logistics. With TomTom, innovators can bring location intelligence into production faster, build smarter and be ready for what's next. Headquartered in Amsterdam, with over 3,000 employees around the globe and more than three decades of technology expertise, TomTom provides the location intelligence that moves the world. After you apply Our recruitment team will work hard to give you a meaningful experience throughout your journey with us, no matter the outcome. Your application will be screened closely and you can rest assured that all follow-up actions will be thorough, from assessments and interviews all the way through onboarding. To find out more about our application process, check out our hiring FAQs . TomTom is an equal opportunity employer TomTom is where you can find your place in the world. Every day we welcome, nurture and celebrate differences. Why? Because your uniqueness is what makes you, you . No matter your culture or background, you’ll find your impact at TomTom. Research also shows that sometimes women and underrepresented communities can be hesitant to apply for positions unless they believe they meet 100% of the criteria. If you can relate to this, please know that we’d love to hear from you. Find more English Speaking Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643",
+      "source": "www.arbeitnow.com",
+      "posted_at": "1798600078",
+      "first_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "analysis": {}
+    },
+    "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060",
+      "title": "Senior AI Engineer",
+      "company": "Tomtom",
+      "location": "Amsterdam, The Netherlands",
+      "description": "We’re looking for a Software Engineer to join our team and help us build a production-ready AI/data product for TomTom. The work is covering everything from new feature development to infrastructure, and data Engineering. Responsibilities: Build AI systems: Design, develop and maintain production AI solutions, including LLM-based applications, retrieval-augmented generation (RAG) pipelines, agentic workflows and ML model services. Productionize models: Take models and prototypes from applied scientists and turn them into robust, low-latency, cost-efficient services that scale to global traffic. Evaluation and quality: Define and automate evaluation frameworks, benchmarks and guardrails that measure accuracy, safety, latency and cost, and monitor models once they're in production. Data and pipelines: Build and optimize data pipelines for training, fine-tuning, embedding and inference, making sure data is high quality, traceable and handled in line with privacy requirements. MLOps and infrastructure: Implement CI/CD for ML, model versioning, experiment tracking and observability on cloud platforms. Cross-functional collaboration: Work with product, engineering and science stakeholders to understand requirements, weigh trade-offs and deliver AI solutions that meet customer needs. Continuous improvement: Keep up with the fast-moving AI ecosystem, evaluate new models, tools and techniques, and share what you learn with the wider engineering community. Qualifications Bachelor's degree in Computer Science, Engineering, AI/ML or a related field, or equivalent professional experience. Strong proficiency in one or more high-level programming languages such as C++, Java, Python, or similar languages. Hands-on experience with LLMs and their ecosystem: prompt engineering, RAG, embeddings and vector databases, tool use and agent frameworks, and fine-tuning is preferred. Solid understanding of software architecture, API design, design patterns and best practices for maintainable, scalable systems. Experience with cloud service providers (e.g., Azure, AWS, GCP), containerization (Docker, Kubernetes) and CI/CD tools. Knowledge of version control systems, preferably Git. Excellent problem-solving and communication skills, with the ability to work effectively in a cross-functional team. Experience with ML frameworks and libraries such as PyTorch, TensorFlow or Hugging Face is preferred. Familiarity with MLOps practices and tools (e.g., MLflow, experiment tracking, model monitoring) is preferred. Experience with geospatial, mapping or location data is a plus, but not required. What we offer A competitive compensation package, of course. Time and resources to grow and develop, including a personal development budget and paid leave for learning days, as well as paid access to e-learning resources such as O’Reilly and LinkedIn Learning. Time to support life outside of work, with enhanced parental leave plus paid leave to care for loved ones and volunteer in local communities. Work flexibility, where TomTom’ers, in agreement with their manager and team, use both the office and home to focus, collaborate, learn and socialize. It’s all about getting the best out of both worlds – we ask TomTom’ers to come to the office two days a week, and the remaining three are free to be worked in either location. Improve your home office with a setup budget and get extra support with a monthly allowance. Enjoy options to work from your home country and abroad for a set number of days each year, to visit family and friends, or to simply explore the world we’re mapping. Take the holidays you want with a competitive holiday plan, plus an extra day off to celebrate your birthday. Join annual events like our Hackathon and DevDays to bring your ideas to life with talented teammates from around the world. Become a part of our inclusive global culture and have the chance to collaborate with a diverse community – we have over 80 nationalities at TomTom! Find out more about our global benefits and enjoy additional local benefits tailored to your location. At TomTom... TomTom interprets global mobility, transforming billions of real-world movements into location intelligence that grounds AI in reality. It gives people, machines and agentic systems the context to understand the world, make safe decisions and act with confidence. Builders and developers use TomTom's technology to create machine learning workflows, geospatial analytics and location-aware applications across automotive, insurtech, public sector, on-demand and logistics. With TomTom, innovators can bring location intelligence into production faster, build smarter and be ready for what's next. Headquartered in Amsterdam, with over 3,000 employees around the globe and more than three decades of technology expertise, TomTom provides the location intelligence that moves the world. After you apply Our recruitment team will work hard to give you a meaningful experience throughout your journey with us, no matter the outcome. Your application will be screened closely and you can rest assured that all follow-up actions will be thorough, from assessments and interviews all the way through onboarding. To find out more about our application process, check out our hiring FAQs . TomTom is an equal opportunity employer TomTom is where you can find your place in the world. Every day we welcome, nurture and celebrate differences. Why? Because your uniqueness is what makes you, you . No matter your culture or background, you’ll find your impact at TomTom. Research also shows that sometimes women and underrepresented communities can be hesitant to apply for positions unless they believe they meet 100% of the criteria. If you can relate to this, please know that we’d love to hear from you. Find more English Speaking Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060",
+      "source": "www.arbeitnow.com",
+      "posted_at": "1798600078",
+      "first_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "analysis": {}
+    },
+    "https://www.arbeitnow.nl/jobs/companies/optics11/senior-system-test-validation-engineer-amsterdam-236285": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-system-test-validation-engineer-amsterdam-236285",
+      "title": "Senior System Test & Validation Engineer",
+      "company": "Optics11",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "description": "As a Senior System Test & Validation Engineer at Optics11, you are responsible for defining and driving system-level verification and validation for complex multidisciplinary products. You develop a strong understanding of the product, customer use cases, system architecture, operating environment, and technical risks, and translate these into effective validation strategies, test setups, and test campaigns. The systems you validate combine sensing hardware, embedded software, Edge computing, networking, cloud software, data processing, algorithms, and customer-facing applications. Your role is therefore focused on validating the complete system and ensuring that critical customer workflows work reliably before release. You work closely with Product, Systems Engineering, Software, Embedded, Hardware, Algorithms, Operations, Manufacturing, and other IVVQ engineers. This is a senior hands-on individual contributor role, combining system-level thinking, test design, technical investigation, and practical validation. Qualifications BSc or MSc in Systems Engineering, Electrical Engineering, Software Engineering, Embedded Systems, Physics, or a related technical discipline. 7+ years of relevant experience in system testing, verification & validation, integration testing, or product qualification. Experience validating complex multidisciplinary products combining hardware and software. Strong understanding of system-level test strategy, risk-based testing, requirements verification, and product qualification. Experience translating requirements and customer use cases into practical validation approaches. Experience designing system test setups and representative test environments. Strong troubleshooting and root-cause analysis skills across subsystem boundaries. Working knowledge of Linux and networking. Experience with automated testing, CI/CD, and modern engineering workflows. Experience with requirements traceability and verification evidence. Strong communication skills in English and a collaborative working style. Eligible for required EU/NATO/security screening or clearance, where applicable. Nice to have Python experience for test automation, analysis, or tooling. Hardware-in-the-Loop or automated system-level testing experience. Experience with Edge systems, Docker, or cloud-connected products. Experience with environmental, reliability, lifetime, or mechanical testing. Experience with industrial sensing, condition monitoring, photonics, energy systems, or similar technologies. Experience with FAT, commissioning, or field validation. Experience with requirements-management tools such as Jira, Polarion. Why Join Us? Join one of Europe’s most promising deep-tech scale-ups. Work on complex multidisciplinary products combining photonics, hardware, software, cloud, and algorithms. Shape how system-level validation is done within a growing R&D organization. Competitive salary and benefits package. Regular team activities, company events, and fresh team lunches. Find Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-system-test-validation-engineer-amsterdam-236285",
+      "source": "www.arbeitnow.com",
+      "posted_at": "1798559508",
+      "first_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-30T15:01:11.205866+00:00",
       "analysis": {}
     }
   }
