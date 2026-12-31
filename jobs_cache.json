@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:01:11.205866+00:00",
+  "updated_at": "2026-12-31T15:14:27.376482+00:00",
   "jobs": {
     "7175503": {
       "id": "7175503",
@@ -11,7 +11,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "7942731": {
@@ -24,7 +24,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-09-14T11:44:06.740010+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8656202002": {
@@ -37,20 +37,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T03:59:48-05:00",
       "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
-      "analysis": {}
-    },
-    "7996955": {
-      "id": "7996955",
-      "title": "Senior Machine Learning Manager, Borrowing",
-      "company": "Monzo",
-      "location": "Cardiff, London or Remote (UK)",
-      "description": "<div class=\"content-intro\"><p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p>\n<p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p>\n<p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;<a href=\"https://monzo.com/current-account/personal\">personal</a> and <a href=\"https://monzo.com/business-banking\">business</a> bank accounts, we offer <a href=\"https://monzo.com/current-account/joint-account\">joint accounts</a>, <a href=\"https://monzo.com/current-account/16-17\">accounts for 16-17 year olds</a>, a <a href=\"https://monzo.com/current-account/under-16s\">free kids account</a> and <a href=\"https://monzo.com/flex\">credit cards</a> in the UK, with more exciting things to come beyond. Our UK customers can also <a href=\"https://monzo.com/savings\">save</a>, <a href=\"https://monzo.com/investments\">invest </a>and&nbsp;<a href=\"https://monzo.com/pensions\">combine their pensions</a> with us.&nbsp;</p>\n<p>With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!</p>\n<p>We’re not only about selling products - we want to solve problems and change lives through Monzo.</p>\n<hr>\n<p>&nbsp;</p></div><h4><strong>📍London/Cardiff/UK Remote | 💰 £138,000 to £176,000 + Incentive Awards tied to your performance +<a href=\"https://monzo.com/careers#benefits\">&nbsp;</a><a href=\"https://monzo.com/careers#benefits\">benefits</a> |<a href=\"https://www.youtube.com/watch?v=U62l09nB0M4\"> Hear from the team</a> ✨&nbsp;</strong></h4>\n<h4><strong>About the role</strong></h4>\n<p>Borrowing is one of Monzo’s most important growth engines. We’ve built strong scale in the UK, and the next phase is even more ambitious: grow in the UK, expand into new customer segments, and build the underwriting capability needed to scale into Europe.</p>\n<p>We’re looking for a <strong>senior ML leader</strong> to help shape that next phase.</p>\n<p>You’ll lead a high-calibre team of ML scientists and help define Borrowing’s ML roadmap across UK growth, new customer segments, and EU expansion. You’ll work across underwriting, pricing, limits, and lifecycle decisioning — improving today’s models while helping build the next generation of capability for Monzo.</p>\n<p>This role combines <strong>near-term commercial impact</strong> with <strong>long-term strategic advantage</strong>:</p>\n<ul>\n<li>improving performance across our range of products</li>\n<li>unlocking new data and faster model development</li>\n<li>helping Monzo build underwriting that scales into new markets</li>\n<li>shaping how advanced ML and AI can create real value in Borrowing</li>\n</ul>\n<p>You’ll partner closely with leaders across Credit Strategy, Product, Engineering, Model Validation, Data, and Platform, and influence decisions that shape both business performance and the long-term architecture of credit decisioning at Monzo.&nbsp;</p>\n<h4><strong>What you’ll own</strong></h4>\n<ul>\n<li>Borrowing ML roadmaps across UK optimisation, new customer segments, and EU expansion</li>\n<li>Faster model improvement through new data and feature engineering</li>\n<li>How Monzo uses Open Banking, transaction intelligence, and external data in credit decisioning</li>\n<li>More portable underwriting capabilities across products, customer segments, and markets</li>\n<li>Hiring, leading, and developing a high-performing ML team</li>\n<li>Raising the bar on model quality, governance, tooling, and speed of iteration</li>\n</ul>\n<h4><strong>What you’ll be working on</strong></h4>\n<p>Examples of the challenges you could help lead:</p>\n<ul>\n<li>Improving underwriting models across Loans, Flex, and Overdrafts</li>\n<li>Expand the data we use in our models</li>\n<li>Building better feature engineering and model shipping capability</li>\n<li>Improving transaction intelligence for credit use cases</li>\n<li>Developing underwriting capabilities for new customer segments and EU markets</li>\n<li>Shaping Monzo’s approach to advanced ML and AI</li>\n</ul>\n<h4><strong>Our technology stack</strong></h4>\n<p>We rely heavily on the following tools and technologies, although we do not expect applicants to have prior experience of all of them:</p>\n<ul>\n<li>Google Cloud Platform</li>\n<li>BigQuery SQL and dbt</li>\n<li>Python and the PyData stack</li>\n<li>Google AI Platform</li>\n<li>AWS</li>\n<li>Python for ML services</li>\n<li>Go for backend services</li>\n<li>AI tooling for productivity</li>\n<li>Google Workspace including Gemini</li>\n<li>ChatGPT Enterprise</li>\n<li>Claude Code</li>\n</ul>\n<h4><strong>You should apply if</strong></h4>\n<ul>\n<li>You want to shape the next phase of credit decisioning at one of Europe’s most ambitious fintechs</li>\n<li>You enjoy combining strategic leadership with strong technical judgment</li>\n<li>You’re excited by the intersection of underwriting, data, product, and platform capability</li>\n<li>You like building teams as much as building models</li>\n<li>You care about real customer and business impact</li>\n</ul>\n<h4><strong>You must have</strong></h4>\n<h4><strong>Credit and machine learning</strong></h4>\n<ul>\n<li>Strong knowledge of machine learning, statistics, and decisioning systems</li>\n<li>Deep experience in credit risk and lending</li>\n<li>Experience building, deploying, and iterating credit models in production</li>\n<li>Experience pushing the innovation frontiers of the credit industry</li>\n</ul>\n<h4><strong>Leadership and delivery</strong></h4>\n<ul>\n<li>Experience leading and developing senior ML scientists</li>\n<li>Strong cross-functional leadership with Product, Credit Strategy, Engineering, and Validation</li>\n<li>Track record of turning strategy into practical delivery in a regulated environment</li>\n</ul>\n<h4><strong>It would be great if you also have</strong></h4>\n<ul>\n<li>Experience across more than one market</li>\n<li>Experience with advanced ML methods and AI on structured financial data</li>\n</ul>\n<h4><strong>The interview process</strong></h4>\n<ul>\n<li>30 min Recruiter Call</li>\n<li>45 min Initial Call</li>\n<li>60 min ML technical interview</li>\n<li>60 min People Leadership interview</li>\n<li>60 min Product / Credit ML interview</li>\n</ul>\n<p>All interviews will be conducted through Google Meet.</p>\n<h4><strong>What’s in it for you</strong></h4>\n<p>💰 £138,000 to £176,000 ➕ plus stock options &amp; benefits</p>\n<p>✈️ We can help you relocate to the UK</p>\n<p>✅ We can sponsor visas</p>\n<p>📍This role can be based in our London office with a hybrid working pattern, or fully remote within the UK with occasional travel to London.</p>\n<p>🏡 We’ll set you up to work from home, including support for remote setups.</p>\n<p>⏰ We offer flexible working hours and trust you to work in a way that lets you do your best work.</p>\n<p>📚 Learning budget for books, training courses and conferences</p>\n<p>➕ And much more — see our full list of benefits here<br><br>#LI-DC2&nbsp; #LI-Remote</p><div class=\"content-conclusion\"><hr>\n<p><strong>Equal opportunities for everyone</strong></p>\n<p>Diversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our <a href=\"https://monzo.com/blog/diversity-and-inclusion\">blog</a>, 2026 <a href=\"https://monzo.com/blog/our-2026-diversity-and-inclusion-report\" target=\"_blank\">Diversity and Inclusion Report</a> and 2025 <a href=\"https://monzo.com/blog/gender-pay-gap-report-2025\">Gender Pay Gap Report.</a></p>\n<p>We’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.</p>\n<p>If you have a preferred name, please use it to apply. We don't need full or birth names at application stage.</p></div>",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/7996955",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-17T07:19:03-05:00",
-      "first_seen": "2026-09-14T12:42:55.630148+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "7788552003": {
@@ -63,7 +50,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "7548628003": {
@@ -76,7 +63,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:31:08-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "7539051003": {
@@ -89,7 +76,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-10T05:30:38-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "7784638003": {
@@ -102,7 +89,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-08T06:08:05-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8704662002": {
@@ -115,7 +102,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-15T08:51:48-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8755487002": {
@@ -128,7 +115,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-09-14T13:15:12.819489+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8245625": {
@@ -141,7 +128,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-10-19T03:20:26-04:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8836789002": {
@@ -154,7 +141,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-29T20:17:52-05:00",
       "first_seen": "2026-10-01T14:25:19.232137+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8881592002": {
@@ -167,7 +154,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-10T13:33:35.104582+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8870159002": {
@@ -180,7 +167,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:21:15-05:00",
       "first_seen": "2026-10-15T12:38:08.369853+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8895472002": {
@@ -193,7 +180,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:24:57-05:00",
       "first_seen": "2026-10-19T14:35:07.152630+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8885043002": {
@@ -206,7 +193,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:23:31-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8902111002": {
@@ -219,7 +206,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-10-20T12:42:24.682502+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8324146": {
@@ -232,7 +219,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-30T04:04:08-05:00",
       "first_seen": "2026-10-26T14:08:33.492248+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8916552002": {
@@ -245,7 +232,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:30:12-05:00",
       "first_seen": "2026-10-27T13:09:29.677923+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8327098": {
@@ -258,20 +245,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-04T06:56:40-05:00",
       "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
-      "analysis": {}
-    },
-    "8023162": {
-      "id": "8023162",
-      "title": "Credit Model Validation Manager (Machine Learning & NPV Models)",
-      "company": "Monzo",
-      "location": "Cardiff, London or Remote (UK)",
-      "description": "<div class=\"content-intro\"><p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p>\n<p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p>\n<p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;<a href=\"https://monzo.com/current-account/personal\">personal</a> and <a href=\"https://monzo.com/business-banking\">business</a> bank accounts, we offer <a href=\"https://monzo.com/current-account/joint-account\">joint accounts</a>, <a href=\"https://monzo.com/current-account/16-17\">accounts for 16-17 year olds</a>, a <a href=\"https://monzo.com/current-account/under-16s\">free kids account</a> and <a href=\"https://monzo.com/flex\">credit cards</a> in the UK, with more exciting things to come beyond. Our UK customers can also <a href=\"https://monzo.com/savings\">save</a>, <a href=\"https://monzo.com/investments\">invest </a>and&nbsp;<a href=\"https://monzo.com/pensions\">combine their pensions</a> with us.&nbsp;</p>\n<p>With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!</p>\n<p>We’re not only about selling products - we want to solve problems and change lives through Monzo.</p>\n<hr>\n<p>&nbsp;</p></div><p>📍London or Remote (UK)&nbsp; | 💰 £79,000 - £93,000 + Incentive Awards tied to your performance +<a href=\"https://monzo.com/careers/\"> Benefits</a></p>\n<p><strong>🌟 About the team:</strong></p>\n<p>Our Borrowing (lending) business is growing rapidly across both existing products and with the planned launch of new initiatives. As our lending portfolio grows, our second line of defence Credit Model Validation team is growing with it - and we’re looking for a Credit Model Validation Manager to join us!</p>\n<p>Our Credit Model Validation team is crucial in providing independent oversight and challenge to our model development teams in the first line of defence to help Monzo grow safely and ensure that the models we use deliver good outcomes for our customers. We’re looking for someone (maybe you?!) to join our validation squad and provide expert independent validation and oversight across our suite of credit models, covering critical business disciplines such as credit strategy and impairment.</p>\n<p>You’ll have a particular focus on models used for customer-level decisioning and defining our credit strategies - such as underwriting scorecards, origination PD models and Net Present Value (NPV) / unit economics models - across all our lending products.</p>\n<p>Strong data and analytical skills are a must, as is deep expertise in credit risk modelling. You’ll have hands-on experience in either model validation or model development within a financial services environment, including practical experience using Python to develop, validate or analyse machine learning and statistical models. . In-depth knowledge of credit decisioning models would be a strong plus.&nbsp;</p>\n<p><strong>🔑 You’ll play a key role by…</strong></p>\n<ul>\n<li>Leading hands-on independent validation of models used for credit decisioning within our Borrowing strategies - covering a range of machine learning, decision science and NPV models. You will be ensuring that models are fit for purpose, appropriately governed, explainable and performing as expected</li>\n<li>Supporting oversight and validation of broader credit risk models, including IFRS9, stress testing and economic response models</li>\n<li>Developing deep understanding of Monzo’s credit models, and using this to provide impactful input and challenge to model developers to improve our modelling capabilities</li>\n<li>Reviewing ongoing model performance monitoring to ensure our lending models perform within our risk thresholds, and providing support to our first line of defence teams when action is required</li>\n<li>Performing statistical analyses to independently assess model performance, including developing challenger models where appropriate to test model assumptions and strengthen validation conclusions</li>\n<li>Improving our Model Risk Framework, including overseeing our policies, standards and procedures to help embed best practice across the business. This means making sure we follow up-to-date regulatory guidelines, and adapt our processes to make sure they remain relevant as modelling techniques evolve</li>\n<li>Writing clear and impactful model validation reports, and presenting the findings and actions in relevant committees</li>\n<li>Partnering with colleagues in the first line of defence credit strategy and modelling teams - and wider risk teams across Monzo - to support the embedding of our model risk framework and establishing consistent validation standards across the organisation</li>\n<li>Embracing new and innovative technology, including leading the adoption of AI tools to enhance our model validation approach</li>\n</ul>\n<p><strong>&nbsp;🤩 We’d love to hear from you if…</strong></p>\n<ul>\n<li>Have a strong background and practical experience in credit model development and/or validation - in particular with exposure to machine learning or statistical models used in credit decisioning, such as decision science scorecards, origination / underwriting PD models, and NPV / unit economics modelling</li>\n<li>Are data driven, with strong analytical skills and deep understanding of statistical techniques for credit and model risk. Being able to get hands on with data is critical - so strong SQL and Python skills are essential, and experience with data visualisation tools such as Tableau, Looker or similar is a plus!</li>\n<li>Understand how models are used in real-time decisioning and lending strategies, and how to balance commercial and risk outcomes</li>\n<li>Have strong written and verbal communication skills, and are able to articulate problems and solutions using clear and simple language. This is particularly important for breaking down complex issues and priorities to non-experts</li>\n<li>Have a track record of building and maintaining trusting relationships with stakeholders at all levels, and can provide effective and respectful challenge</li>\n<li>Are impact-driven, and proactive in identifying issues and opportunities to improve outcomes for both our customers and our business</li>\n<li>Are passionate about technology, and what we’re doing here at Monzo excites you!</li>\n</ul>\n<p><strong>Our technology stack</strong></p>\n<p>We rely heavily on the following tools and technologies (note we do not expect applicants to have prior experience of all them):</p>\n<ul>\n<li><a href=\"https://cloud.google.com/\">Google Cloud Platform</a> for all of our analytics infrastructure</li>\n<li><a href=\"https://www.getdbt.com/\">dbt</a> and<a href=\"https://cloud.google.com/bigquery/\"> BigQuery SQL</a> for our data modelling and warehousing</li>\n<li>Python for data science and machine learning</li>\n<li><a href=\"http://golang.org/\">Go</a> to write our application code</li>\n<li><a href=\"http://aws.amazon.com/\">AWS</a> for most of our backend infrastructure</li>\n</ul>\n<p><strong>The interview process:&nbsp;</strong></p>\n<p>Our interview process usually involves up to four main stages via Google Hangouts:&nbsp;</p>\n<ul>\n<li>An initial call with our recruiter</li>\n<li>A call with our Senior Model Validation Manager, the hiring manager for the role&nbsp;</li>\n<li>A role-specific call with colleagues from our credit modelling teams. We’ll share a short case study in advance, but you won’t need to submit a written response; we’ll use it to guide the discussion during the interview.</li>\n<li>A behavioural interview&nbsp;<br><br>\n<p><strong>🙌 What’s in it for you</strong></p>\n</li>\n<ul>\n<li>💰 £79,000 - £93,000 + Incentive Awards tied to your performance benefits.<br><br></li>\n<li>📍 This role can be based in our London office, but we're open to distributed working within the UK (with ad hoc meetings in London).<br><br></li>\n<li>⏰ We offer flexible working hours and trust you to work enough hours to do your job well, and at times that suit you and your team.<br><br></li>\n<li>📚 £1,000 learning budget each year to use on books, training courses and conferences.<br><br></li>\n<li>🏡 We will set you up to work from home; all employees are given MacBooks and for fully remote workers we will provide extra support for your work-from-home setup.<br><br></li>\n<li>➕ Plus lots more! Read our full list of&nbsp;<a href=\"https://monzo.com/careers\">benefits</a>.<br><br></li>\n</ul>\n</ul>\n<p>We have some guidelines on using Artificial Intelligence (AI) to ace an application and interview at Monzo. You can read them <a href=\"https://monzo.com/blog/the-ultimate-guide-on-using-ai-to-ace-an-interview-at-monzo\">here</a>.</p>\n<p>We’ll close this role once we have enough applications for the next stage, so please apply as soon as you can - we don’t want you to miss out!<br><br>LinkedIn Tags: <strong>#LI-TK1</strong></p><div class=\"content-conclusion\"><hr>\n<p><strong>Equal opportunities for everyone</strong></p>\n<p>Diversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our <a href=\"https://monzo.com/blog/diversity-and-inclusion\">blog</a>, 2026 <a href=\"https://monzo.com/blog/our-2026-diversity-and-inclusion-report\" target=\"_blank\">Diversity and Inclusion Report</a> and 2025 <a href=\"https://monzo.com/blog/gender-pay-gap-report-2025\">Gender Pay Gap Report.</a></p>\n<p>We’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.</p>\n<p>If you have a preferred name, please use it to apply. We don't need full or birth names at application stage.</p></div>",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8023162",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-17T07:19:03-05:00",
-      "first_seen": "2026-10-28T14:00:21.834013+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8324610": {
@@ -284,7 +258,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T14:47:25-05:00",
       "first_seen": "2026-10-30T13:59:58.209562+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8237635": {
@@ -297,7 +271,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8345848": {
@@ -310,7 +284,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T09:28:14-05:00",
       "first_seen": "2026-11-02T17:00:10.703102+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8237633": {
@@ -323,7 +297,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8927390002": {
@@ -336,7 +310,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:33:47-05:00",
       "first_seen": "2026-11-03T15:01:01.107603+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8156100": {
@@ -349,7 +323,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-11-23T17:21:58-05:00",
       "first_seen": "2026-11-04T15:21:08.367223+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8018513": {
@@ -362,7 +336,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8018517": {
@@ -375,7 +349,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T10:21:20-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "7996584": {
@@ -388,7 +362,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T06:25:32-05:00",
       "first_seen": "2026-11-16T16:57:31.403555+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8937275002": {
@@ -401,7 +375,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-22T11:46:51-05:00",
       "first_seen": "2026-11-24T18:50:30.068222+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8963908002": {
@@ -414,7 +388,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8963925002": {
@@ -427,7 +401,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-18T08:55:37-05:00",
       "first_seen": "2026-11-27T17:24:34.126470+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8965091002": {
@@ -440,7 +414,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-16T04:48:56-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8965086002": {
@@ -453,7 +427,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8965088002": {
@@ -466,7 +440,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-11T04:44:12-05:00",
       "first_seen": "2026-11-30T20:09:25.391572+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8958318002": {
@@ -479,7 +453,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:40:40-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8229886003": {
@@ -492,7 +466,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T03:32:36-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8229893003": {
@@ -505,7 +479,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T03:32:37-05:00",
       "first_seen": "2026-12-09T22:17:48.113292+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8960960002": {
@@ -518,20 +492,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-21T04:41:05-05:00",
       "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
-      "analysis": {}
-    },
-    "8331328": {
-      "id": "8331328",
-      "title": "Credit Model Validation Manager",
-      "company": "Monzo",
-      "location": "Cardiff, London or Remote (UK)",
-      "description": "<div class=\"content-intro\"><p><strong><em>🚀 We’re on a mission to make money work for everyone.</em></strong></p>\n<p>We’re waving goodbye to the complicated and confusing ways of traditional banking.</p>\n<p>After starting as a prepaid card, our product offering has grown a lot in the last 10 years in the UK. As well as&nbsp;<a href=\"https://monzo.com/current-account/personal\">personal</a> and <a href=\"https://monzo.com/business-banking\">business</a> bank accounts, we offer <a href=\"https://monzo.com/current-account/joint-account\">joint accounts</a>, <a href=\"https://monzo.com/current-account/16-17\">accounts for 16-17 year olds</a>, a <a href=\"https://monzo.com/current-account/under-16s\">free kids account</a> and <a href=\"https://monzo.com/flex\">credit cards</a> in the UK, with more exciting things to come beyond. Our UK customers can also <a href=\"https://monzo.com/savings\">save</a>, <a href=\"https://monzo.com/investments\">invest </a>and&nbsp;<a href=\"https://monzo.com/pensions\">combine their pensions</a> with us.&nbsp;</p>\n<p>With our hot coral cards and get-paid-early feature, combined with financial education on social media and our award winning customer service, we have a long history of creating magical moments for our customers!</p>\n<p>We’re not only about selling products - we want to solve problems and change lives through Monzo.</p>\n<hr>\n<p>&nbsp;</p></div><p>📍London or Remote (UK)&nbsp; | 💰£79,000 - £93,000 + Incentive Awards tied to your performance + <a href=\"https://monzo.com/careers/\">Benefits</a></p>\n<p><strong>About the team:</strong></p>\n<p>Our Borrowing (lending) business is growing rapidly across both existing products and with the planned launch of new initiatives. As our lending portfolio grows, our second line of defence Credit Model Validation team is growing with it - and we’re looking for a Credit Model Validation Manager to join us!</p>\n<p>Our Credit Model Validation team provides independent oversight and challenge to our model development teams in the first line of defence. We help Monzo grow safely and make sure the models we use are fit for purpose, appropriately governed and deliver good outcomes for our customers. You’ll join our validation squad and provide expert independent validation and oversight across a broad suite of credit models.</p>\n<p>This is a generalist role rather than one focused on a particular model type. You’ll work across models used for impairment, capital, stress testing, forecasting and credit decisioning, including IFRS 9 PD, LGD, EAD and economic response models; decision science scorecards and origination PD models; and Net Present Value (NPV) / unit economics models.</p>\n<p>Strong data and analytical skills are a must, as is broad expertise in credit risk modelling and model risk management. You’ll have hands-on experience in model validation and/or development within financial services, and be comfortable getting into the data and code to form an independent view across different model types.</p>\n<p><strong>Your day-to-day&nbsp;&nbsp;&nbsp;</strong></p>\n<ul>\n<li>Leading hands-on independent validation across Monzo’s credit model portfolio - covering models used for IFRS 9 impairment, capital and stress testing, forecasting, credit decisioning and unit economics - and making sure they are fit for purpose, appropriately governed and performing as expected</li>\n<li>Reviewing and challenging key model-led credit risk assessments, including impairment adequacy, ICAAP and stress testing, using independent analysis to assess assumptions, limitations and impacts</li>\n<li>Developing a deep understanding of Monzo’s credit models and how they are used, and using this to provide impactful input and challenge to model developers and users</li>\n<li>Contributing to making model validation more consistent, scalable and technology-enabled - building reusable analytical tools and tests, experimenting with AI-assisted approaches and helping the team embed them safely</li>\n<li>Reviewing ongoing model performance monitoring to ensure our lending models perform within our risk thresholds, and providing support to our first line of defence teams when action is required</li>\n<li>Performing statistical analyses, model replication and challenger work where appropriate to test assumptions, assess performance and strengthen validation conclusions</li>\n<li>Improving and helping to embed our Model Risk Framework, including our policies, standards, model inventory, governance and validation approach. This means making sure we follow up-to-date regulatory expectations and that our processes remain proportionate and relevant as modelling techniques evolve</li>\n<li>Writing clear and impactful model validation reports, and presenting the findings and actions in relevant committees</li>\n<li>Partnering with colleagues in first line of defence credit strategy, modelling and finance teams - and with wider risk teams across Monzo - to support effective model governance and consistent validation standards across the organisation</li>\n</ul>\n<h3><strong>You should apply if you:</strong></h3>\n<ul>\n<li>Have a strong background and practical experience in credit model development and/or validation across a range of model types. You’ll have meaningful experience with IFRS 9 impairment, Internal Ratings Based (IRB) or other capital models, alongside broader exposure to several areas such as stress testing, economic response, forecasting, decision science scorecards or NPV / unit economics modelling</li>\n<li>Understand model risk management in practice, including independent validation, model governance, ongoing monitoring, model change and issue management, and how regulatory expectations apply across the model lifecycle</li>\n<li>Are impact-driven and want to improve how validation is done, not only complete individual reviews. You can turn repeatable work into practical methods, tools or guidance that improve quality and consistency across the team.</li>\n<li>Are curious about AI and automation, and can assess where they add value, the risks they introduce, and the controls and human oversight needed. Experience with AI-assisted analytical or coding tools is useful, but not essential</li>\n<li>Are data driven, with strong analytical skills and deep knowledge of statistical techniques for credit and model risk. Strong SQL and Python skills are essential. You can produce clear, reusable and tested code, using collaborative practices such as version control, peer review and documentation. Experience with Tableau, Looker or similar is a plus.</li>\n<li>Can assess models in the context of how they are used - including accounting, capital, credit strategy, risk appetite and customer outcomes - and can distinguish technical model performance from the wider risks of relying on the model</li>\n<li>Have strong written and verbal communication skills, and are able to articulate problems and solutions using clear and simple language. This is particularly important for breaking down complex issues and priorities to non-experts</li>\n<li>Have a track record of building and maintaining trusting relationships with stakeholders at all levels, and can provide effective and respectful challenge</li>\n</ul>\n<p><strong>Our technology stack</strong></p>\n<p>We rely heavily on the following tools and technologies (note we do not expect applicants to have prior experience of all them):</p>\n<ul>\n<li><a href=\"https://cloud.google.com/\">Google Cloud Platform</a> for all of our analytics infrastructure</li>\n<li><a href=\"https://www.getdbt.com/\">dbt</a> and<a href=\"https://cloud.google.com/bigquery/\"> BigQuery SQL</a> for our data modelling and warehousing</li>\n<li>Python for data science and machine learning</li>\n<li><a href=\"http://golang.org/\">Go</a> to write our application code</li>\n<li><a href=\"http://aws.amazon.com/\">AWS</a> for most of our backend infrastructure</li>\n</ul>\n<h3><strong>The interview process:</strong></h3>\n<p>Our interview process usually involves up to four main stages via Google Meet:&nbsp;</p>\n<ul>\n<li>An initial call with our recruiter</li>\n<li>A call with our Senior Model Validation Manager, the hiring manager for the role&nbsp;</li>\n<li>A role-specific call with colleagues from our credit modelling and model risk teams. We’ll share a short case study in advance, but you won’t need to submit a written response; we’ll use it to guide the discussion during the interview.</li>\n<li>A behavioural interview<br><br>\n<ul>\n<li>\n<p><strong>🙌 What’s in it for you</strong></p>\n</li>\n<ul>\n<li>💰 £79,000 - £93,000 + Incentive Awards tied to your performance benefits.<br><br></li>\n<li>📍 This role can be based in our London office, but we're open to distributed working within the UK (with ad hoc meetings in London).<br><br></li>\n<li>⏰ We offer flexible working hours and trust you to work enough hours to do your job well, and at times that suit you and your team.<br><br></li>\n<li>📚 £1,000 learning budget each year to use on books, training courses and conferences.<br><br></li>\n<li>🏡 We will set you up to work from home; all employees are given MacBooks and for fully remote workers we will provide extra support for your work-from-home setup.<br><br></li>\n<li>➕ Plus lots more! Read our full list of&nbsp;<a href=\"https://monzo.com/careers\">benefits</a>.<br><br></li>\n</ul>\n</ul>\n<p>We have some guidelines on using Artificial Intelligence (AI) to ace an application and interview at Monzo. You can read them <a href=\"https://monzo.com/blog/the-ultimate-guide-on-using-ai-to-ace-an-interview-at-monzo\">here</a>.</p>\n<p>We’ll close this role once we have enough applications for the next stage, so please apply as soon as you can - we don’t want you to miss out!<br><strong>#LI-TK1</strong></p>\n</li>\n</ul><div class=\"content-conclusion\"><hr>\n<p><strong>Equal opportunities for everyone</strong></p>\n<p>Diversity and inclusion are a priority for us and we’re making sure we have lots of support for all of our people to grow at Monzo. At Monzo, we’re embracing diversity by fostering an inclusive environment for all people to do the best work of their lives with us. This is integral to our mission of making money work for everyone. You can read more in our <a href=\"https://monzo.com/blog/diversity-and-inclusion\">blog</a>, 2026 <a href=\"https://monzo.com/blog/our-2026-diversity-and-inclusion-report\" target=\"_blank\">Diversity and Inclusion Report</a> and 2025 <a href=\"https://monzo.com/blog/gender-pay-gap-report-2025\">Gender Pay Gap Report.</a></p>\n<p>We’re an equal opportunity employer. All applicants will be considered for employment without attention to age, ethnicity, religion, sex, sexual orientation, gender identity, family or parental status, national origin, or veteran, neurodiversity or disability status.</p>\n<p>If you have a preferred name, please use it to apply. We don't need full or birth names at application stage.</p></div>",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8331328",
-      "source": "Greenhouse",
-      "posted_at": "2026-12-17T07:19:03-05:00",
-      "first_seen": "2026-12-10T23:58:45.828561+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8990212002": {
@@ -544,7 +505,7 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-17T04:18:53-05:00",
       "first_seen": "2026-12-17T14:09:57.549995+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
     "8288690": {
@@ -557,85 +518,33 @@
       "source": "Greenhouse",
       "posted_at": "2026-12-24T04:14:00-05:00",
       "first_seen": "2026-12-24T14:47:19.148116+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741",
-      "title": "Founding Senior Software Engineer (Netherlands)",
-      "company": "Clipbook",
-      "location": "Netherlands",
-      "description": "About Clipbook Clipbook’s mission: reinvent how leaders listen to and engage with the world of information that comes out every day. Our platform ingests, comprehends, summarizes, and surfaces insights and actions from traditional news, TV, podcast, social media, and internet data at scale—across text, audio, and video in real time. We launched in 2023 and have grown to 200+ clients including BCG, Weber Shandwick, and dozens of government agencies. We bootstrapped to seven-figures in ARR before raising a $3.3M seed round (co-led by Mark Cuban and a host of prominent angels and VCs). Our founding team has backgrounds at BCG, Bain, Harvard, Stanford, Oxford, the White House, and Congress, and has previously built startups backed by Sequoia, Tiger Global, Insight Partners, Coatue, and NFX. The Role You'd be a key contributor at Clipbook — joining a small but mighty engineering team with engineers from Meta, Stripe, and AWS. You'll have the opportunity to develop new features and capabilities, and what you build will ship to 200+ customers quickly. What You'll Do Architect & build core systems. Drive key decisions across our stack and own feature development end-to-end. Integrate AI into real-world workflows. Put LLMs and ML models into production for real workflows: RAG pipelines, embeddings, prompt execution, agentic systems, fine-tuned models. Design systems that scale. Build systems that will hold up as we grow 10x, while being practical about what to invest in now vs. what can wait. Develop performant APIs and services. Create robust interfaces and internal services that power our product end-to-end, ensuring reliability, security, and a seamless experience for customers. What We're Looking For 3+ years building and scaling production systems. Strong across backend fundamentals (services, data models, distributed systems), with deeper expertise in one or more areas — and a desire to keep expanding your breadth over time. Genuine excitement to build quickly & ship fast. We care about getting things into users' hands and iterating from there. Experience with cloud infrastructure, containerization, and CI/CD. Familiarity with AWS/GCP, containerization (Docker/K8s), and CI/CD pipelines. Excellent communication skills Technical Areas Where Depth Matters (one or more) Data Engineering: Spark, Kafka, Flink, BigQuery, streaming pipelines, ETL at scale. Distributed Systems: High-volume scaling, fault tolerance, eventual consistency. AI/ML: LLMs in production, RAG, embeddings, fine-tuning, inference optimization. Backend: Python, TypeScript, PostgreSQL, high-concurrency systems. Find Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/clipbook/founding-senior-software-engineer-netherlands-amsterdam-312741",
+    "https://www.arbeitnow.nl/jobs/companies/manychat/staff-backend-engineer-amsterdam-netherlands-240202": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/manychat/staff-backend-engineer-amsterdam-netherlands-240202",
+      "title": "Staff Backend Engineer",
+      "company": "Manychat",
+      "location": "Amsterdam, Netherlands",
+      "description": "WHO WE ARE 🌍 Creating content that resonates is great — turning that attention into growth is even better. That's what Manychat does. Our AI-powered automations help creators and brands engage with audiences across Instagram, Messenger, WhatsApp, and TikTok — at the right moment, with the right message, minus the manual work. We're 400+ people across three continents behind the leading platform for conversational growth, with AI skills shaping how we build, how we work, and how we grow. WHO WE'RE LOOKING FOR 🌟 Your decisions here won't get lost in a big system. They'll define it. As Staff Backend Engineer for Manychat for Brands, you’ll own the technical side of a new product. You’ll set the architecture and technical priorities with the team, and decide what lives in our Python services and what stays in the PHP-based Manychat platform. It’s an individual contributor role with a lot of room to make an impact. The product fills a real gap. Brands pay influencers to post but then can’t see what happens next. We’re building the first view that shows it: who asked for the link, who opened the DM, who clicked, for every campaign, creator and post. You’ll work with Product as a partner and stay close to brands and creators, so feedback reaches you fast and helps you shape Manychat for Brands. Sound like you? Let’s talk! YOUR FUTURE TEAMMATES 👋 Meet the Engineering team: We keep Manychat running smoothly under high load every single day and make sure it's ready to scale even further. We do it by combining strong engineering foundations with AI tools that let us move faster without cutting corners. And we're the ones who shape and own what gets built. AI accelerates. Humans own the thinking. WHAT YOU'LL DO 🚀 Set the architecture and technical priorities for Brands together with the Engineering Manager and the team: service boundaries, data models, authentication, access control, and integration with the core Manychat platform. Decide which logic belongs in the Python-based Brands services and which stays in the PHP-based Manychat platform. Think about data ownership, reliability, and long-term maintenance. Lead big system-level changes when the path isn't clear yet. Explore options, split the work into measurable milestones, and plan data migrations, gradual rollouts, and rollbacks. Define reliability and performance requirements for key Brands workflows. Set metrics and observability, and check the impact of your changes on production data. Find the root causes of slowdowns and repeated incidents across service boundaries, using metrics, logs, and distributed tracing. Work with Security, Infrastructure, and Platform teams on solutions. Decide what to fix in the application and what needs other teams, and explain the trade-offs clearly. Work with Product on the approach and scope of solutions, and suggest simpler options when you see them. Make technical decisions easy to follow: document key choices and the reasons behind them, do thorough design and code reviews, and share your knowledge in complex areas. TO SHINE IN THIS ROLE 💥 You'll need: Deep expertise in Python backend development and a broad view of backend architecture beyond one language. You can understand existing systems, even when the technology is new to you. A strong product mindset. You work closely with Product Managers, challenge assumptions, and explain technical trade-offs in terms of user experience, timelines, and product capabilities. Experience owning the architecture and production operations of a product or a large technical area, not only delivering separate features. A solid understanding of distributed systems and data flows: API contracts, async processing, data consistency, retries, idempotency, and failure handling. Knowledge of how backend applications are deployed and run in production: configuration, networking, and external dependencies. Knowledge of application security basics: authentication, authorization, data isolation, and access management. Comfort in a fast-changing environment. Things can shift quickly here, and the team relies on everyone's proactivity and ownership. Strong English for technical and product discussions and for documentation. It would be great if you have: Hands-on PHP experience, on top of understanding how our Python and PHP systems work together. Experience with ETL/DWH pipelines and analytics systems. Experience with environment configuration, CI/CD, and Infrastructure as Code. Experience improving AI-assisted software development practices. Our tech stack: Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL, Redis, and Celery. Our services integrate with Manychat's PHP-based platform. Everything runs on AWS and Kubernetes, with Terraform/Terragrunt for infrastructure. You don't need hands-on experience with every tool. Technical depth and the ability to reason about complex systems matter most. WHAT WE OFFER 🤗 We care deeply about your growth, well-being, and comfort: 🌍 Hybrid onboarding to start work remotely and relocation support for you and your family. 💙 Comprehensive health insurance for both you and your family. 📚 Professional development budget for conference tickets, online courses, and other relevant resources to help you grow. 🫶 Flexible benefits package: no one-size-fits-all perks here. You get a budget and you decide where it goes, from health and wellbeing to family and setting up your home office. 🪴 Hybrid work and generous, flexible time off — planned with your team, not rationed by a rigid quota. 🍽️ In-office perks, including free meals and snacks. 🤝 Company-funded sport activities, annual offsites and team-building events. 🤖 AI isn't a perk here — it's how we work. Claude, OpenAI, and more are on by default from day one, and we back teams in adopting whatever makes them faster. Manychat is an Equal Opportunity Employer. We’re committed to building a diverse and inclusive team. We do not discriminate against qualified employees or applicants because of race, color, religion, gender identity, sex, sexual preference, sexual identity, pregnancy, national origin, ancestry, citizenship, age, marital status, physical disability, mental disability, medical condition, military status, or any other characteristic protected by local law or ordinance. This commitment is also reflected through our candidate experience. If you have individual needs that may require an accommodation during the interview process, please indicate this in your application. We will do our best to provide assistance throughout your interview process to ensure you’re set up for success. By submitting my application I acknowledge that I have read and understood the company’s Candidate Privacy Statement available at Candidate Privacy Statement Find more English Speaking Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/manychat/staff-backend-engineer-amsterdam-netherlands-240202",
       "source": "www.arbeitnow.com",
-      "posted_at": "1798548012",
-      "first_seen": "2026-12-29T15:44:24.594825+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "posted_at": "1798677619",
+      "first_seen": "2026-12-31T15:14:27.376482+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     },
-    "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003": {
-      "id": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003",
-      "title": "Data Engineering Lead / Manager",
-      "company": "Manygroup",
-      "location": "London",
-      "description": "<div class=\"content-intro\"><h2>About us</h2>\n<p>We love pets - which is why we’re on a mission to make the world a better place for pets and their parents.&nbsp; We offer pet insurance policies with generous pet health benefits that are designed with their needs in mind. We’ve helped half a million pets stay happy and healthy since 2017 - and many more customers throughout the world are joining us every day.&nbsp; Our company is respectful, fun-loving and passionate about pets and their wellbeing.&nbsp; Throughout our business you'll meet people who think differently, aim for impact, and love to try new things.&nbsp; Want to join our pack?&nbsp; Join us. Love every moment. Love ManyPets.</p></div><p>&nbsp;</p>\n<p>We are seeking a highly capable Senior Data Engineering Lead / Manager to guide and develop our Data Platform team within a dynamic UK insurance company. This role blends hands on technical leadership with emerging people management responsibilities, making it ideal for someone looking to progress into a full Engineering Manager role.</p>\n<p>You will lead a team of four data engineers (2 Senior, 2 Data Engineers), shaping the technical direction of our GCP based platform while ensuring high quality delivery across multiple workstreams. You will design and implement scalable systems, frameworks and processes that improve the long term reliability and simplicity of our data estate.</p>\n<p>You will work closely with cross functional teams including other data teams, Product and Engineering to ensure alignment, reduce coordination cost and deliver a platform that enables high quality insights and innovation.</p>\n<p><span style=\"font-size: 14pt;\"><strong>Key Responsibilities</strong></span></p>\n<p><strong>· Team Leadership &amp; Management</strong></p>\n<p>o Lead the Data Platform team, ensuring smooth delivery across multiple engineers and workstreams.</p>\n<p>o Run daily stand-ups using agile methodologies to maintain high team engagement and efficient project execution.</p>\n<p>o Set individual objectives and develop personal development plans for the team, supporting a culture of continuous improvement.</p>\n<p>· Platform Strategy &amp; Technical Leadership</p>\n<p>o Provide hands on technical contribution across GCP, BigQuery, dbt, Airflow and Python, supporting the team in designing and building scalable, reliable data pipelines and models.</p>\n<p>o Ensure the team maintains a clear technical roadmap, outlining future development direction, platform improvements and long-term sustainability.</p>\n<p>o Drive core engineering processes (code reviews, design discussions, incident reviews, quality standards) to ensure consistent, high quality delivery.</p>\n<p>o Identify opportunities to simplify and improve the technical estate.</p>\n<p>o Collaborate with upstream engineering teams to ensure high quality data ingestion and alignment on architectural patterns.</p>\n<p>o Champion platform observability, ensuring robust monitoring, alerting and data quality practices.</p>\n<p>o Stay updated on emerging trends and technologies in data engineering and the pet insurance industry, implementing new methodologies, tools and frameworks to enhance data processes.<br><br></p>\n<p>· <span style=\"font-size: 14pt;\"><strong>Stakeholder Engagement &amp; Communication</strong></span></p>\n<p>o Work closely with Data Analytics, Data Science and Product teams to ensure the platform supports their needs and that cross team dependencies are well understood.</p>\n<p>o Communicate technical risks, trade-offs and dependencies clearly, helping the organisation prioritise effectively and reduce unnecessary work.</p>\n<p>o Support data literacy and adoption by contributing to training, demos and knowledge sharing sessions across the organisation.</p>\n<p>o Maintain clear documentation of platform architecture, the data warehouse, processes and standards.</p>\n<p>o Contribute to a fast-paced, scale-up environment by adapting to changing business needs and providing innovative data-driven solutions.</p>\n<p>· Governance, Reliability &amp; Compliance</p>\n<p>o Champion strong data governance practices, including data quality, lineage, access controls and retention policies.</p>\n<p>o Ensure platform reliability and operational excellence, contributing to monitoring, alerting, and incident response processes.</p>\n<p>o Maintain compliance with data privacy, security and regulatory requirements to ensure safe and responsible data use.</p>\n<p>Key Requirements &amp; Qualifications<br><br></p>\n<p>· <span style=\"font-size: 14pt;\"><strong>Experience &amp; Expertise</strong></span></p>\n<p>o Strong background in data engineering within cloud‑based environments (GCP/AWS/Azure).</p>\n<p>o Demonstrable experience in key data software and technologies (e.g. SQL, Python, BigQuery, Snowflake, dBT, Airflow, etc.).</p>\n<p>o Proven ability to design and optimise scalable data pipelines and dimensional models.</p>\n<p>o Experience leading and mentoring engineers and running agile ceremonies.</p>\n<p>o Proficient in implementing data governance practices, including data ownership, lineage and quality monitoring.</p>\n<p>o Track record of leading data driven transformation and delivering fit for purpose, cost optimised data solutions.</p>\n<p>o Experience identifying and framing broad technical problems and driving sustainable solutions across multiple squads.</p>\n<p>o Experience using Python libraries such as Vantrel to define and validate data contracts between upstream services and BigQuery<br><br></p>\n<p>·<span style=\"font-size: 14pt;\"><strong> Skills &amp; Competencies</strong></span></p>\n<p>o Strong leadership and people development skills, with the ability to guide engineers at different levels.</p>\n<p>o Excellent communication skills, able to translate technical concepts into business friendly language.</p>\n<p>o Strategic mindset with strong problem solving and architectural thinking.</p>\n<p>o Ability to balance hands on delivery with team leadership.</p>\n<p>o A commitment to fostering a high performance engineering culture and continuous improvement in data governance and product maintenance.</p>\n<p>&nbsp;</p>\n<p><strong>The Interview Process</strong></p>\n<p>This position has a three-step interview process, which will be held via Zoom.</p>\n<p>· Stage 1 – an informal 30 minute meeting with our People team. We’ll explain more about the role and how your experience matches up with what we need.</p>\n<p>· Stage 2 – you’ll meet our Analytics Director and another senior team member. This will be a longer interview up to an hour and we’ll ask you both technical and competency questions.</p>\n<p>· Stage 3 – we’ll share a task with you to present back at the final round. You’ll meet our Analytics Director again and we’ll include up to two senior team members. We expect this meeting to last for 1 hour.</p>\n<p>&nbsp;</p><div class=\"content-pay-transparency\"><div class=\"pay-input\"><div class=\"title\">Salary range:</div><div class=\"pay-range\"><span>£80,000</span><span class=\"divider\">&mdash;</span><span>£90,000 GBP</span></div></div></div><div class=\"content-conclusion\"><h2>Ways of working</h2>\n<p>On a typical day you’ll be working from a laptop with a screen, mouse, keyboard, and headset.&nbsp; You’ll be meeting your colleagues on Zoom and keeping in touch regularly via email and Slack too – we’d expect you to be using your computer for around seven hours a day.&nbsp; We’d ask that you have a distraction-free work area and a reliable internet connection with a speed of 25Mbps so you can work effectively.&nbsp; We’ll make sure you have the right home set-up that supports you in the role by providing best-in-class technology, money towards a desk, and vision support.</p>\n<h2>Inclusion at ManyPets</h2>\n<p>We promise to give you the same opportunities as everyone else and we won’t discriminate against you at any point in the process. This includes how we source talent, our interview process, our conditions of employment (including pay) and feedback. &nbsp;If you'd like to read more about this, please download our <a href=\"https://www.dropbox.com/scl/fi/6htm7c3glth8e7x3sm5xe/Our-Approach-to-Inclusion-Policy-ManyPets-May-24.pdf?rlkey=d0fjswa0v1h6r582kn9mubl9j&amp;st=no0ket4o&amp;dl=0\">Approach to Inclusion</a> policy.&nbsp;</p>\n<h2>Reasonable adjustments and support</h2>\n<p>If you need any help, support, or advice at any point during the hiring process please email <a ---------- If you want to ask any questions or request an adjustment, please let us know and we'll do what we can to flex our approach.</p>\n<h2>Connect with us!</h2>\n<p><a href=\"https://www.linkedin.com/company/manypets\">LinkedIn</a> |&nbsp;<a href=\"https://www.glassdoor.co.uk/Overview/Working-at-ManyPets-EI_IE2165347.11,19.htm\">Glassdoor</a> | <a href=\"https://uk.indeed.com/cmp/Manypets/about\">Indeed</a> | <a href=\"https://www.feefo.com/en-GB/reviews/bought-by-many?displayFeedbackType=SERVICE&amp;timeFrame=YEAR\">FeeFo</a> | <a href=\"https://uk.trustpilot.com/review/boughtbymany.com\">Trustpilot</a> | <a href=\"https://www.youtube.com/c/ManyPetsUK\">YouTube</a> |&nbsp;<a href=\"https://www.instagram.com/manypets_UK\">Instagram</a> |&nbsp;<a href=\"https://www.facebook.com/manypetsuk\">Facebook</a> | <a href=\"https://twitter.com/manypets_uk\">Twitter</a> | <a href=\"https://www.tiktok.com/@manypets_UK\">TikTok</a> |&nbsp;</p></div> Find Jobs in United Kingdom on Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/data-engineering-lead-manager-london-64003",
+    "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-china-research-analyst-eindhoven-273222": {
+      "id": "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-china-research-analyst-eindhoven-273222",
+      "title": "(Senior) China Research Analyst",
+      "company": "Datenna BV",
+      "location": "Eindhoven, Noord-Brabant, Netherlands",
+      "description": "Datenna is a fast-growing tech scale-up combining cutting-edge OSINT and AI technologies to provide governments with critical insights into China's techno-economic landscape. Our platform transforms open-source intelligence into actionable insights through advanced data processing and analysis. The Role: Do you enjoy turning complex data into strategic insights that drive critical decisions? As a Senior China Research Analyst, you will lead analytical research projects for our government clients. You'll turn their most pressing questions about China's technology, industrial, and defence-industrial landscape into data-driven reports and the datasets behind them. You'll work with Datenna's data on patents, procurement, research funding, and companies, and go beyond it when a question demands, to find the patterns and connections that inform high-stakes policy and security decisions. You'll independently manage several client research projects at a time, from scoping through final delivery, using both qualitative and quantitative analysis across China's corporate, academic, defence, and technology sectors. Client questions often start ambiguous and open-ended, and topics range widely, from advanced materials to semiconductors and aerospace. You'll work through uncertainty, get up to speed quickly on unfamiliar technologies, design creative analytical approaches when the path isn't obvious, and refine your research direction as new information emerges. The role needs strong China expertise, Chinese-language research skills, the ability to work autonomously, and clear communication with senior government stakeholders. This role can be filled at Senior Analyst or Analyst level, depending on your experience. Your mission at Datenna: Lead end-to-end research delivery: Take full ownership of research projects, from initial scoping and analysis through to final deliverables. Design the research: Turn open-ended client questions into sound research design, and build new analytical frameworks when standard methods don't fit. Build and analyse the evidence base: Work directly with Chinese-language sources and Datenna's data on entities, patents, procurement, and research funding to map the actors, links, and trends that answer the client's question. Set the quality bar: Review colleagues' deliverables independently, verify findings against the underlying data, and guide Analysts on their research approach. Work with AI, with judgement: Use AI-assisted research tools to work faster and at greater scale. You own the interpretation and verify every output. Contribute to the China Research Lab: The Lab is our exploratory research track. It develops the methods, tools, and data sources that shape where China research at Datenna is heading, and tests them through internal R&D. You will dedicate part of your time to Lab initiatives, such as prototyping a new analytical approach, scouting and testing new sources, or contributing to webinars and publications. Strengthen the data and product: Turn what you learn on client projects into data and product improvements, working with the Product and Data teams. What makes you a great candidate: Core requirements Experience: 5–8 years of professional experience in China-focused research, analysis, or related fields. Deep China expertise: Strong knowledge of Chinese industry, economy, policy, the defence-industrial base, and the technology and research landscape. Analytical excellence: Exceptional pattern recognition and analytical skills to connect the dots between corporate, state, and military actors in China's techno-economic landscape. Comfort with ambiguity: Proven ability to tackle research questions where the analytical path isn't predetermined, designing creative approaches and adapting as you learn. Chinese language proficiency: Professional reading proficiency in Chinese (minimum HSK5, HSK6 preferred) to work directly with Chinese-language sources such as technical literature, patents, procurement notices, and policy documents, and to build and verify Chinese technical terminology for data retrieval. Self-directed project management: Proven ability to independently break down complex research questions, run several multi-week projects in parallel against fixed client deadlines, and deliver high-quality output with minimal oversight. Quality ownership: An evidence-first approach. You trace every claim back to its source records, catch inconsistencies in data and drafts, and review others' work independently and constructively. Communication skills: Strong written and verbal communication, including precise, concise English writing for an international readership. You are comfortable presenting complex analysis to senior government stakeholders and refining requirements through client dialogue. Methodological versatility: Proficiency in both qualitative and quantitative research methods. Technical skills Working proficiency in SQL and/or Python to query, clean, and structure large datasets, plus advanced Excel. Hands-on experience using LLM-based tools in research, with a clear sense of where their output needs human verification. Familiarity with data-quality work such as deduplication and entity resolution. Nice to have Experience in the technology, science, and research sector within governmental organisations, think tanks, or international corporate settings. Background conducting research for external clients or stakeholders. Experience analysing patents, public procurement, research funding, or corporate registry data. Experience collecting web data from Chinese-language sources, or with BI tools such as Metabase. A technical or scientific background (for example materials science, engineering, or physics) relevant to dual-use technology topics. *Please know that applicants may be subject to a screening process.* Work on globally impactful projects in geopolitical intelligence Lead innovation in OSINT and AI technologies Competitive compensation and benefits Dynamic, international team environment Significant growth opportunities in a scale-up When you apply to this position, we will process your personal data according to our Recruitment Privacy Notice . Find Jobs in Netherlands on Arbeitnow",
+      "url": "https://www.arbeitnow.nl/jobs/companies/datenna-bv/senior-china-research-analyst-eindhoven-273222",
       "source": "www.arbeitnow.com",
-      "posted_at": "1798602918",
-      "first_seen": "2026-12-30T15:01:11.205866+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-devops-engineer-london-395442": {
-      "id": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-devops-engineer-london-395442",
-      "title": "Senior DevOps Engineer",
-      "company": "Xyz Reality",
-      "location": "London Office",
-      "description": "About XYZ Reality XYZ Reality created the world’s first engineering-grade augmented reality for construction. Our site-safe hardhat, The Atom, overlays the design model onto the live build, so our engineers can verify work as it goes in on some of the most complex mission-critical projects in the world. Growing fast across the US, UK and Europe, we’re a driven, passionate team changing how the industry builds. If you want your work to shape how the world gets built, we’d like to hear from you. Build the infrastructure powering the future of construction THE ROLE You'll join us as a Senior DevOps Engineer, taking ownership of the cloud infrastructure and DevOps practices that power our platform. You'll work across cloud, container and CI/CD platforms, observability, security and developer tooling. This is a hands-on senior engineering role with broad ownership across our cloud and platform infrastructure. You'll work closely with our technical teams to build reliable, scalable infrastructure while improving how our developers deploy, monitor and troubleshoot their services. We want DevOps to be an enabler rather than a gatekeeper, so you'll build the tooling, automation and self-service capabilities that allow engineering teams to move quickly and safely without creating unnecessary dependencies on DevOps. You'll have the autonomy to identify where our infrastructure and engineering practices can improve and take ownership of making those improvements happen. The role is based in our London office on a hybrid basis, with 3 days per week in the office. KEY RESPONSIBILITIES Architect, maintain and evolve our cloud infrastructure and container platforms. Build and maintain Infrastructure-as-Code and configuration management. Design and improve CI/CD pipelines for fast, safe and repeatable deployments. Build observability across infrastructure and services: monitoring, logging, alerting and distributed tracing. Improve reliability, scalability and performance through capacity planning, autoscaling and resource optimisation. Own resilience, including backup, recovery and failover. Own infrastructure security across our platform. Evolve incident response, on-call practices, runbooks and blameless post-mortems. Support reliable, scalable databases. Build self-service tooling, templates and documentation that reduce reliance on DevOps. Support infrastructure for data pipelines and AI/ML model deployment. Partner directly with developers on deployment, troubleshooting and infrastructure best practices. REQUIRED QUALIFICATIONS Demonstrable in-depth experience in DevOps, Infrastructure or Cloud Engineering. Strong hands-on experience with a major public cloud (Azure, AWS or GCP). Deep experience running container orchestration platforms in production. Strong Infrastructure-as-Code experience with modern tooling. Experience designing and operating CI/CD pipelines (e.g. GitHub Actions, GitLab CI, Azure DevOps). Strong experience with containers and Docker. Experience with monitoring, logging, alerting and observability in production. Good knowledge of infrastructure security best practice. Experience building automation in Python, Go, Bash or TypeScript. Strong troubleshooting skills and ownership of production infrastructure and incidents. The ability to make pragmatic decisions and explain infrastructure trade-offs. EXPERIENCE WE'D LOVE TO SEE Experience designing or operating high-availability infrastructure. Familiarity with relational and/or document databases. Exposure to AI/ML infrastructure and workloads. Experience building or maintaining ETL processes and data pipelines. Knowledge of FinOps principles and cloud cost optimisation. Experience working within regulated environments or those subject to formal security and compliance standards. BENEFITS 🏝️ 25 days annual leave + public holidays 🎄 Christmas shutdown days on top of your leave allowance 🩺 Private healthcare with Vitality 🏠 Hybrid working 🪙 Biannual salary reviews 🥳 Summer & Christmas staff parties 🍣 Free Thursday lunch and drinks after work 🚇 Office a 5 minute walk from Angel station 🚲 Cycle to Work scheme 💰 Employee referral scheme Want to see The Atom in action? Watch our videos on YouTube ( ) or visit www.xyzreality.com .our YouTube and Website Find Jobs in United Kingdom on Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/xyz-reality/senior-devops-engineer-london-395442",
-      "source": "www.arbeitnow.com",
-      "posted_at": "1798602017",
-      "first_seen": "2026-12-30T15:01:11.205866+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643",
-      "title": "Senior Applied Scientist",
-      "company": "Tomtom",
-      "location": "Amsterdam, The Netherlands",
-      "description": "You’ll join the Traffic Control Features team within TomTom’s Automated Driving organization . The team builds the technology that turns real-world observations into reliable map information about traffic signs, traffic lights, stop lines and road markings . You’ll work with applied scientists and software engineers to develop algorithms and machine-learning solutions that detect, position and connect these features to the right roads and driving directions. The goal is to deliver accurate, scalable map content that supports navigation and advanced driving experiences. TomTom measures these features using quality dimensions such as recall, precision, and road-relation accuracy. What you will do: Develop algorithms and ML solutions for traffic signs, traffic lights, road markings, and other traffic-control features, including projects with Computer Vision and Image Recognition. Design and productionize solutions that extract reliable map information from diverse, large-scale and noisy real-world data sources, including car sensor data and unstructured information. Improve how features are detected, positioned, and associated with the correct road/lane and driving direction. Drive measurable improvements in recall, precision, and overall map quality against customer-facing targets. Own components of production pipelines, from input data and feature extraction through evaluation and validated map output. Solve complex problems involving geospatial geometry, map matching, computer vision, image recognition, noisy observations, ground-truth quality, and large-scale evaluation. Run experiments, translate successful approaches into production solutions, and clearly document outcomes. Use AI tools, such as Claude Code, to support problem solving, data analysis, implementation, and engineering productivity. Mentor junior colleagues, provide insightful code reviews, and contribute to hiring. What you will need: 4+ years of professional experience in Applied Science, Machine Learning, algorithm development, computer vision or related field. Bachelor’s degree or higher in Computer Science, Machine Learning, Computer Vision, Geospatial Science, Statistics or another quantitative field. Master’s or PhD is a plus. Strong fundamentals in algorithms and machine learning , including model development, evaluation, statistics and experimental design. Proficiency in Python , an ML framework such as PyTorch or TensorFlow, and large-scale data processing tools such as Spark or Databricks. Experience taking algorithms, ML models or data pipelines from experimentation into production . Experience leading well-scoped technical projects and mentoring junior colleagues. Ability to work across data, algorithms, modeling, ground truth and evaluation rather than operating within only one area of expertise. Strong problem-solving skills and the ability to independently approach complex and ambiguous problems. Proficient written and verbal communication skills in English. You already live in the Netherlands. We cannot offer relocation for this role. What we offer A competitive compensation package, of course. Time and resources to grow and develop, including a personal development budget and paid leave for learning days, as well as paid access to e-learning resources such as O’Reilly and LinkedIn Learning. Time to support life outside of work, with enhanced parental leave plus paid leave to care for loved ones and volunteer in local communities. Work flexibility, where TomTom’ers, in agreement with their manager and team, use both the office and home to focus, collaborate, learn and socialize. It’s all about getting the best out of both worlds – we ask TomTom’ers to come to the office two days a week, and the remaining three are free to be worked in either location. Improve your home office with a setup budget and get extra support with a monthly allowance. Enjoy options to work from your home country and abroad for a set number of days each year, to visit family and friends, or to simply explore the world we’re mapping. Take the holidays you want with a competitive holiday plan, plus an extra day off to celebrate your birthday. Join annual events like our Hackathon and DevDays to bring your ideas to life with talented teammates from around the world. Become a part of our inclusive global culture and have the chance to collaborate with a diverse community – we have over 80 nationalities at TomTom! Find out more about our global benefits and enjoy additional local benefits tailored to your location. Meet your team We're Automated Driving Maps. We build the lane-level maps that automated vehicles drive on, and keep them true to the road even as the road changes. Alongside applied scientists, engineers, data scientists and more, you'll turn billions of real-world observations into production-grade map content, and make it fresher with every release. Our maps help carmakers and automated driving companies reach more roads with fewer disengagements, and make automated driving safer for everyone. Join us to shape the map layer every automated vehicle can build on. At TomTom... TomTom interprets global mobility, transforming billions of real-world movements into location intelligence that grounds AI in reality. It gives people, machines and agentic systems the context to understand the world, make safe decisions and act with confidence. Builders and developers use TomTom's technology to create machine learning workflows, geospatial analytics and location-aware applications across automotive, insurtech, public sector, on-demand and logistics. With TomTom, innovators can bring location intelligence into production faster, build smarter and be ready for what's next. Headquartered in Amsterdam, with over 3,000 employees around the globe and more than three decades of technology expertise, TomTom provides the location intelligence that moves the world. After you apply Our recruitment team will work hard to give you a meaningful experience throughout your journey with us, no matter the outcome. Your application will be screened closely and you can rest assured that all follow-up actions will be thorough, from assessments and interviews all the way through onboarding. To find out more about our application process, check out our hiring FAQs . TomTom is an equal opportunity employer TomTom is where you can find your place in the world. Every day we welcome, nurture and celebrate differences. Why? Because your uniqueness is what makes you, you . No matter your culture or background, you’ll find your impact at TomTom. Research also shows that sometimes women and underrepresented communities can be hesitant to apply for positions unless they believe they meet 100% of the criteria. If you can relate to this, please know that we’d love to hear from you. Find more English Speaking Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-applied-scientist-amsterdam-the-netherlands-109643",
-      "source": "www.arbeitnow.com",
-      "posted_at": "1798600078",
-      "first_seen": "2026-12-30T15:01:11.205866+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060",
-      "title": "Senior AI Engineer",
-      "company": "Tomtom",
-      "location": "Amsterdam, The Netherlands",
-      "description": "We’re looking for a Software Engineer to join our team and help us build a production-ready AI/data product for TomTom. The work is covering everything from new feature development to infrastructure, and data Engineering. Responsibilities: Build AI systems: Design, develop and maintain production AI solutions, including LLM-based applications, retrieval-augmented generation (RAG) pipelines, agentic workflows and ML model services. Productionize models: Take models and prototypes from applied scientists and turn them into robust, low-latency, cost-efficient services that scale to global traffic. Evaluation and quality: Define and automate evaluation frameworks, benchmarks and guardrails that measure accuracy, safety, latency and cost, and monitor models once they're in production. Data and pipelines: Build and optimize data pipelines for training, fine-tuning, embedding and inference, making sure data is high quality, traceable and handled in line with privacy requirements. MLOps and infrastructure: Implement CI/CD for ML, model versioning, experiment tracking and observability on cloud platforms. Cross-functional collaboration: Work with product, engineering and science stakeholders to understand requirements, weigh trade-offs and deliver AI solutions that meet customer needs. Continuous improvement: Keep up with the fast-moving AI ecosystem, evaluate new models, tools and techniques, and share what you learn with the wider engineering community. Qualifications Bachelor's degree in Computer Science, Engineering, AI/ML or a related field, or equivalent professional experience. Strong proficiency in one or more high-level programming languages such as C++, Java, Python, or similar languages. Hands-on experience with LLMs and their ecosystem: prompt engineering, RAG, embeddings and vector databases, tool use and agent frameworks, and fine-tuning is preferred. Solid understanding of software architecture, API design, design patterns and best practices for maintainable, scalable systems. Experience with cloud service providers (e.g., Azure, AWS, GCP), containerization (Docker, Kubernetes) and CI/CD tools. Knowledge of version control systems, preferably Git. Excellent problem-solving and communication skills, with the ability to work effectively in a cross-functional team. Experience with ML frameworks and libraries such as PyTorch, TensorFlow or Hugging Face is preferred. Familiarity with MLOps practices and tools (e.g., MLflow, experiment tracking, model monitoring) is preferred. Experience with geospatial, mapping or location data is a plus, but not required. What we offer A competitive compensation package, of course. Time and resources to grow and develop, including a personal development budget and paid leave for learning days, as well as paid access to e-learning resources such as O’Reilly and LinkedIn Learning. Time to support life outside of work, with enhanced parental leave plus paid leave to care for loved ones and volunteer in local communities. Work flexibility, where TomTom’ers, in agreement with their manager and team, use both the office and home to focus, collaborate, learn and socialize. It’s all about getting the best out of both worlds – we ask TomTom’ers to come to the office two days a week, and the remaining three are free to be worked in either location. Improve your home office with a setup budget and get extra support with a monthly allowance. Enjoy options to work from your home country and abroad for a set number of days each year, to visit family and friends, or to simply explore the world we’re mapping. Take the holidays you want with a competitive holiday plan, plus an extra day off to celebrate your birthday. Join annual events like our Hackathon and DevDays to bring your ideas to life with talented teammates from around the world. Become a part of our inclusive global culture and have the chance to collaborate with a diverse community – we have over 80 nationalities at TomTom! Find out more about our global benefits and enjoy additional local benefits tailored to your location. At TomTom... TomTom interprets global mobility, transforming billions of real-world movements into location intelligence that grounds AI in reality. It gives people, machines and agentic systems the context to understand the world, make safe decisions and act with confidence. Builders and developers use TomTom's technology to create machine learning workflows, geospatial analytics and location-aware applications across automotive, insurtech, public sector, on-demand and logistics. With TomTom, innovators can bring location intelligence into production faster, build smarter and be ready for what's next. Headquartered in Amsterdam, with over 3,000 employees around the globe and more than three decades of technology expertise, TomTom provides the location intelligence that moves the world. After you apply Our recruitment team will work hard to give you a meaningful experience throughout your journey with us, no matter the outcome. Your application will be screened closely and you can rest assured that all follow-up actions will be thorough, from assessments and interviews all the way through onboarding. To find out more about our application process, check out our hiring FAQs . TomTom is an equal opportunity employer TomTom is where you can find your place in the world. Every day we welcome, nurture and celebrate differences. Why? Because your uniqueness is what makes you, you . No matter your culture or background, you’ll find your impact at TomTom. Research also shows that sometimes women and underrepresented communities can be hesitant to apply for positions unless they believe they meet 100% of the criteria. If you can relate to this, please know that we’d love to hear from you. Find more English Speaking Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/tomtom/senior-ai-engineer-amsterdam-the-netherlands-447060",
-      "source": "www.arbeitnow.com",
-      "posted_at": "1798600078",
-      "first_seen": "2026-12-30T15:01:11.205866+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
-      "analysis": {}
-    },
-    "https://www.arbeitnow.nl/jobs/companies/optics11/senior-system-test-validation-engineer-amsterdam-236285": {
-      "id": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-system-test-validation-engineer-amsterdam-236285",
-      "title": "Senior System Test & Validation Engineer",
-      "company": "Optics11",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "description": "As a Senior System Test & Validation Engineer at Optics11, you are responsible for defining and driving system-level verification and validation for complex multidisciplinary products. You develop a strong understanding of the product, customer use cases, system architecture, operating environment, and technical risks, and translate these into effective validation strategies, test setups, and test campaigns. The systems you validate combine sensing hardware, embedded software, Edge computing, networking, cloud software, data processing, algorithms, and customer-facing applications. Your role is therefore focused on validating the complete system and ensuring that critical customer workflows work reliably before release. You work closely with Product, Systems Engineering, Software, Embedded, Hardware, Algorithms, Operations, Manufacturing, and other IVVQ engineers. This is a senior hands-on individual contributor role, combining system-level thinking, test design, technical investigation, and practical validation. Qualifications BSc or MSc in Systems Engineering, Electrical Engineering, Software Engineering, Embedded Systems, Physics, or a related technical discipline. 7+ years of relevant experience in system testing, verification & validation, integration testing, or product qualification. Experience validating complex multidisciplinary products combining hardware and software. Strong understanding of system-level test strategy, risk-based testing, requirements verification, and product qualification. Experience translating requirements and customer use cases into practical validation approaches. Experience designing system test setups and representative test environments. Strong troubleshooting and root-cause analysis skills across subsystem boundaries. Working knowledge of Linux and networking. Experience with automated testing, CI/CD, and modern engineering workflows. Experience with requirements traceability and verification evidence. Strong communication skills in English and a collaborative working style. Eligible for required EU/NATO/security screening or clearance, where applicable. Nice to have Python experience for test automation, analysis, or tooling. Hardware-in-the-Loop or automated system-level testing experience. Experience with Edge systems, Docker, or cloud-connected products. Experience with environmental, reliability, lifetime, or mechanical testing. Experience with industrial sensing, condition monitoring, photonics, energy systems, or similar technologies. Experience with FAT, commissioning, or field validation. Experience with requirements-management tools such as Jira, Polarion. Why Join Us? Join one of Europe’s most promising deep-tech scale-ups. Work on complex multidisciplinary products combining photonics, hardware, software, cloud, and algorithms. Shape how system-level validation is done within a growing R&D organization. Competitive salary and benefits package. Regular team activities, company events, and fresh team lunches. Find Jobs in Netherlands on Arbeitnow",
-      "url": "https://www.arbeitnow.nl/jobs/companies/optics11/senior-system-test-validation-engineer-amsterdam-236285",
-      "source": "www.arbeitnow.com",
-      "posted_at": "1798559508",
-      "first_seen": "2026-12-30T15:01:11.205866+00:00",
-      "last_seen": "2026-12-30T15:01:11.205866+00:00",
+      "posted_at": "1798677092",
+      "first_seen": "2026-12-31T15:14:27.376482+00:00",
+      "last_seen": "2026-12-31T15:14:27.376482+00:00",
       "analysis": {}
     }
   }
